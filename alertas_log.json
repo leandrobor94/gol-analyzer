@@ -1,242 +1,5 @@
 [
   {
-    "match": "HNK Hajduk Split vs Ajax",
-    "league": "UEFA Conference League",
-    "tier": "AVISO",
-    "probability": 0.5302236389295131,
-    "minute": 76,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido ajustado, muchas llegadas y xG estimado alto. No hay razón para rechazar.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      37,
-      53,
-      55
-    ],
-    "timestamp": "2026-10-15T18:30:30.369Z",
-    "alertTimestamp": "2026-10-15T16:50:32.591Z"
-  },
-  {
-    "match": "Al Ahli Benghazi vs Tahaddy Benghazi",
-    "league": "Premier League - Fase de grupos",
-    "tier": "AVISO",
-    "probability": 0.9044584637715252,
-    "minute": 20,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido 0-0, minuto 20, alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-15T18:41:01.975Z",
-    "alertTimestamp": "2026-10-15T16:41:39.022Z"
-  },
-  {
-    "match": "Torreense vs Sunderland",
-    "league": "UEFA Europa League",
-    "tier": "AVISO",
-    "probability": 0.5176616072769239,
-    "minute": 76,
-    "scoreAtAlert": "1-2",
-    "finalScore": "1-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      37,
-      67,
-      93
-    ],
-    "timestamp": "2026-10-15T18:50:29.795Z",
-    "alertTimestamp": "2026-10-15T16:50:32.591Z"
-  },
-  {
-    "match": "Muglaspor vs Bursaspor",
-    "league": "1. Lig",
-    "tier": "AVISO",
-    "probability": 0.8503279589331633,
-    "minute": 21,
-    "scoreAtAlert": "0-3",
-    "finalScore": "0-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido igualado sin goles, con alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      51,
-      58,
-      83
-    ],
-    "timestamp": "2026-10-15T19:01:07.406Z",
-    "alertTimestamp": "2026-10-15T17:01:05.925Z"
-  },
-  {
-    "match": "FC ML Vitebsk vs Torpedo-BelAZ Zhodino",
-    "league": "Vysshaya Liga",
-    "tier": "AVISO",
-    "probability": 0.8984307138536459,
-    "minute": 20,
-    "scoreAtAlert": "2-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido 0-0, xG estimado no real, sin datos de ocasiones claras. No hay razón para rechazar.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      38,
-      73
-    ],
-    "timestamp": "2026-10-15T19:21:09.149Z",
-    "alertTimestamp": "2026-10-15T17:41:34.974Z"
-  },
-  {
-    "match": "AS Holon vs Beitar Petah Tikva",
-    "league": "Division 4 - Regular Season",
-    "tier": "AVISO",
-    "probability": 0.8505616396976473,
-    "minute": 21,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-2",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido en etapa temprana, sin goles y con alta probabilidad de gol según el modelo.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      26,
-      36,
-      92
-    ],
-    "timestamp": "2026-10-15T19:30:29.885Z",
-    "alertTimestamp": "2026-10-15T17:30:32.577Z"
-  },
-  {
-    "match": "Rodina Moscow vs Spartak Moscú",
-    "league": "Copa de Rusia - Grupo A",
-    "tier": "AVISO",
-    "probability": 0.8990923512663107,
-    "minute": 21,
-    "scoreAtAlert": "2-3",
-    "finalScore": "2-4",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido 0-0, xG estimado no es real, sin remates a puerta. No hay razón concreta para rechazar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      25,
-      40,
-      42,
-      48,
-      64,
-      98
-    ],
-    "timestamp": "2026-10-15T19:50:29.365Z",
-    "alertTimestamp": "2026-10-15T17:50:32.098Z"
-  },
-  {
-    "match": "Club Xelaju vs Deportivo Malacateco",
-    "league": "Liga Nacional - Apertura",
-    "tier": "AVISO",
-    "probability": 0.8546788090192667,
-    "minute": 20,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado sin goles, con alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      17,
-      32,
-      51
-    ],
-    "timestamp": "2026-10-15T20:10:29.809Z",
-    "alertTimestamp": "2026-10-15T18:10:31.330Z"
-  },
-  {
-    "match": "Bournemouth vs Sturm Graz",
-    "league": "UEFA Europa League",
-    "tier": "AVISO",
-    "probability": 0.8575544701030299,
-    "minute": 20,
-    "scoreAtAlert": "2-0",
-    "finalScore": "3-0",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido con alta probabilidad de gol según el modelo, sin razones concretas para rechazar.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      43,
-      76,
-      92
-    ],
-    "timestamp": "2026-10-15T21:00:56.390Z",
-    "alertTimestamp": "2026-10-15T19:10:29.456Z"
-  },
-  {
-    "match": "STVV vs FC Iberia 1999",
-    "league": "UEFA Conference League",
-    "tier": "AVISO",
-    "probability": 0.8633862470535819,
-    "minute": 20,
-    "scoreAtAlert": "2-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido con alta probabilidad de gol según el modelo, sin razones claras para rechazar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      11,
-      88
-    ],
-    "timestamp": "2026-10-15T21:00:56.474Z",
-    "alertTimestamp": "2026-10-15T19:10:29.456Z"
-  },
-  {
     "match": "Ferencvaros vs Viktoria Plzen",
     "league": "UEFA Europa League",
     "tier": "AVISO",
@@ -22519,5 +22282,226 @@
     ],
     "timestamp": "2026-11-28T21:56:15.688Z",
     "alertTimestamp": "2026-11-28T20:06:32.292Z"
+  },
+  {
+    "match": "Lota Schwager vs Real San Joaquín",
+    "league": "Liga de Segunda - Fase 2",
+    "tier": "AVISO",
+    "probability": 0.8699689931204967,
+    "minute": 25,
+    "scoreAtAlert": "5-0",
+    "finalScore": "5-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido igualado sin goles, con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-11-28T22:56:12.593Z",
+    "alertTimestamp": "2026-11-28T21:06:15.060Z"
+  },
+  {
+    "match": "Deportivo Malacateco vs Deportivo Marquense",
+    "league": "Liga Nacional - Apertura",
+    "tier": "AVISO",
+    "probability": 0.5125468926547792,
+    "minute": 76,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido empatado sin goles, con 17 minutos restantes y xG estimado. No hay razón concreta para rechazar.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-11-28T22:56:13.185Z",
+    "alertTimestamp": "2026-11-28T21:06:15.060Z"
+  },
+  {
+    "match": "Suchitepequez vs CSD Municipal",
+    "league": "Liga Nacional - Apertura",
+    "tier": "AVISO",
+    "probability": 0.5149026212260939,
+    "minute": 76,
+    "scoreAtAlert": "0-2",
+    "finalScore": "0-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido no resuelto, ambos equipos con chances de gol. xG estimado no es fiable.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      8,
+      47
+    ],
+    "timestamp": "2026-11-28T23:06:17.155Z",
+    "alertTimestamp": "2026-11-28T21:06:15.060Z"
+  },
+  {
+    "match": "Magallanes vs San Marcos",
+    "league": "Liga de Ascenso - Cuartos de Final",
+    "tier": "AVISO",
+    "probability": 0.521896475300555,
+    "minute": 79,
+    "scoreAtAlert": "0-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido de cuartos de final, marcador 0-0, minutos finales. Alta probabilidad de gol.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      75,
+      86
+    ],
+    "timestamp": "2026-11-28T23:06:17.481Z",
+    "alertTimestamp": "2026-11-28T21:06:15.060Z"
+  },
+  {
+    "match": "Aurora FC vs Coban Imperial",
+    "league": "Liga Nacional - Apertura",
+    "tier": "AVISO",
+    "probability": 0.5130819005235249,
+    "minute": 76,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido empatado, minutos finales, y ambos equipos con chances de gol.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      53,
+      69
+    ],
+    "timestamp": "2026-11-28T23:06:17.642Z",
+    "alertTimestamp": "2026-11-28T21:06:15.060Z"
+  },
+  {
+    "match": "Provincial Osorno vs Colchagua",
+    "league": "Liga de Segunda - Fase 2",
+    "tier": "AVISO",
+    "probability": 0.8836679554679574,
+    "minute": 26,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido igualado sin goles, con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-11-28T23:06:17.793Z",
+    "alertTimestamp": "2026-11-28T21:16:15.210Z"
+  },
+  {
+    "match": "Guabirá vs FC Universitario",
+    "league": "División Profesional",
+    "tier": "AVISO",
+    "probability": 0.5054899043978217,
+    "minute": 77,
+    "scoreAtAlert": "0-2",
+    "finalScore": "0-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto, marcador ajustado y xG estimado no confiable. Guabirá busca el empate.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      12,
+      79
+    ],
+    "timestamp": "2026-11-28T23:16:13.714Z",
+    "alertTimestamp": "2026-11-28T21:16:15.210Z"
+  },
+  {
+    "match": "CD Olimpico Litoral vs CD UES Pumas",
+    "league": "Liga de Ascenso - Cuartos de Final",
+    "tier": "AVISO",
+    "probability": 0.887184657147128,
+    "minute": 25,
+    "scoreAtAlert": "0-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido de cuartos de final, marcador 0-0, sin datos de xG reales para desestimar.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      30
+    ],
+    "timestamp": "2026-11-28T23:36:34.239Z",
+    "alertTimestamp": "2026-11-28T21:06:15.060Z"
+  },
+  {
+    "match": "Zacatepec vs Los Cabos United",
+    "league": "Primera Premier - Grupo A",
+    "tier": "AVISO",
+    "probability": 0.8836679554679574,
+    "minute": 26,
+    "scoreAtAlert": "1-0",
+    "finalScore": "3-0",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido igualado sin goles, con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-11-28T23:36:34.396Z",
+    "alertTimestamp": "2026-11-28T21:36:16.625Z"
+  },
+  {
+    "match": "Mexico (F) vs Haiti (F)",
+    "league": "Campeonato CONCACAF W - Cuartos de Final",
+    "tier": "AVISO",
+    "probability": 0.8797846575467465,
+    "minute": 26,
+    "scoreAtAlert": "4-2",
+    "finalScore": "4-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido en desarrollo, marcador ajustado y sin evidencia de juego estéril.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      13,
+      31,
+      42,
+      47,
+      59,
+      73
+    ],
+    "timestamp": "2026-11-28T23:36:34.860Z",
+    "alertTimestamp": "2026-11-28T21:46:13.825Z"
   }
 ]
