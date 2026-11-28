@@ -1,148 +1,5 @@
 [
   {
-    "match": "Club Atletico Barinas vs Real Frontera",
-    "league": "Copa Venezuela",
-    "tier": "AVISO",
-    "probability": 0.5266130714206325,
-    "minute": 76,
-    "scoreAtAlert": "3-0",
-    "finalScore": "3-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido 1-0, xG estimado no fiable, pero el modelo da alta probabilidad de gol.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      67,
-      79
-    ],
-    "timestamp": "2026-10-14T21:23:31.050Z",
-    "alertTimestamp": "2026-10-14T19:33:39.506Z"
-  },
-  {
-    "match": "Atletico Ávila FC vs Anzoategui Futbol Club",
-    "league": "Copa Venezuela",
-    "tier": "AVISO",
-    "probability": 0.5161352014318573,
-    "minute": 76,
-    "scoreAtAlert": "1-2",
-    "finalScore": "1-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado, con minutos restantes y xG estimado, no hay razón para rechazar.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      43,
-      50,
-      71
-    ],
-    "timestamp": "2026-10-14T21:33:30.727Z",
-    "alertTimestamp": "2026-10-14T19:43:33.816Z"
-  },
-  {
-    "match": "Marte Soyapango vs AD FORFUT",
-    "league": "Liga de Ascenso - Centro Occidente",
-    "tier": "AVISO",
-    "probability": 0.5719403632683109,
-    "minute": 78,
-    "scoreAtAlert": "3-0",
-    "finalScore": "3-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido con marcador ajustado y minutos restantes, sin datos que sugieran juego estéril.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-15T16:41:39.771Z",
-    "alertTimestamp": "2026-10-15T02:34:40.836Z"
-  },
-  {
-    "match": "Al Hazm vs Al Fateh",
-    "league": "Liga Profesional Saudí",
-    "tier": "AVISO",
-    "probability": 0.5593888011365952,
-    "minute": 76,
-    "scoreAtAlert": "2-3",
-    "finalScore": "2-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido abierto con xG estimado alto y muchas ocasiones claras para ambos equipos.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      17,
-      27,
-      49,
-      88,
-      95
-    ],
-    "timestamp": "2026-10-15T17:21:03.231Z",
-    "alertTimestamp": "2026-10-15T16:41:39.022Z"
-  },
-  {
-    "match": "Dinamo Minsk vs Slavia Mozyr",
-    "league": "Vysshaya Liga",
-    "tier": "AVISO",
-    "probability": 0.66534616817508,
-    "minute": 63,
-    "scoreAtAlert": "3-0",
-    "finalScore": "3-1",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido abierto, xG estimado no fiable, y un solo gol de diferencia.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      53,
-      65,
-      78,
-      93
-    ],
-    "timestamp": "2026-10-15T17:30:33.157Z",
-    "alertTimestamp": "2026-10-15T16:41:39.022Z"
-  },
-  {
-    "match": "Pogon Siedlce vs Puszcza Niepolomice",
-    "league": "I Liga",
-    "tier": "AVISO",
-    "probability": 0.8422528545917743,
-    "minute": 20,
-    "scoreAtAlert": "1-3",
-    "finalScore": "1-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido 0-0, xG estimado no es real, sin remates a puerta. No hay razón para rechazar.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      48,
-      67,
-      76,
-      78
-    ],
-    "timestamp": "2026-10-15T18:30:30.324Z",
-    "alertTimestamp": "2026-10-15T16:41:39.022Z"
-  },
-  {
     "match": "HNK Hajduk Split vs Ajax",
     "league": "UEFA Conference League",
     "tier": "AVISO",
@@ -22520,5 +22377,147 @@
     "goalMinutes": [],
     "timestamp": "2026-11-28T21:26:18.541Z",
     "alertTimestamp": "2026-11-28T19:46:21.108Z"
+  },
+  {
+    "match": "Le Mans vs Lille",
+    "league": "Ligue 1",
+    "tier": "AVISO",
+    "probability": 0.8663475601228886,
+    "minute": 22,
+    "scoreAtAlert": "2-1",
+    "finalScore": "2-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido en desarrollo, marcador 0-0, sin razones concretas para rechazar la alerta.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      47,
+      61,
+      88
+    ],
+    "timestamp": "2026-11-28T21:46:14.767Z",
+    "alertTimestamp": "2026-11-28T19:46:21.108Z"
+  },
+  {
+    "match": "Niza vs Troyes",
+    "league": "Ligue 1",
+    "tier": "AVISO",
+    "probability": 0.8464333463463067,
+    "minute": 21,
+    "scoreAtAlert": "4-1",
+    "finalScore": "4-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido en curso, marcador ajustado y sin razones concretas para rechazar la alerta.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      8,
+      24,
+      36,
+      65,
+      69
+    ],
+    "timestamp": "2026-11-28T21:46:15.077Z",
+    "alertTimestamp": "2026-11-28T19:46:21.108Z"
+  },
+  {
+    "match": "Lommel United vs Zulte Waregem",
+    "league": "Jupiler Pro League",
+    "tier": "AVISO",
+    "probability": 0.8410190708074753,
+    "minute": 21,
+    "scoreAtAlert": "0-1",
+    "finalScore": "0-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido igualado, sin goles, y con xG estimado. No hay razón concreta para no alertar.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      48
+    ],
+    "timestamp": "2026-11-28T21:46:15.234Z",
+    "alertTimestamp": "2026-11-28T19:46:21.108Z"
+  },
+  {
+    "match": "Inter Milan vs Genoa",
+    "league": "Serie A",
+    "tier": "AVISO",
+    "probability": 0.8472089327982215,
+    "minute": 20,
+    "scoreAtAlert": "4-0",
+    "finalScore": "4-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido en curso, marcador 0-0, y el modelo indica alta probabilidad de gol.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      30,
+      40,
+      48,
+      54
+    ],
+    "timestamp": "2026-11-28T21:46:15.390Z",
+    "alertTimestamp": "2026-11-28T19:56:15.449Z"
+  },
+  {
+    "match": "Charleroi vs SK Beveren",
+    "league": "Jupiler Pro League",
+    "tier": "AVISO",
+    "probability": 0.8330498575477965,
+    "minute": 20,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido igualado, sin goles, y el modelo predice alta probabilidad de gol.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-11-28T21:46:15.564Z",
+    "alertTimestamp": "2026-11-28T19:56:15.449Z"
+  },
+  {
+    "match": "Cambuur vs Sparta Rotterdam",
+    "league": "Eredivisie",
+    "tier": "AVISO",
+    "probability": 0.4959867114852235,
+    "minute": 77,
+    "scoreAtAlert": "2-2",
+    "finalScore": "2-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado, alta probabilidad de gol en los próximos 15 minutos y xG parejo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      16,
+      47,
+      50,
+      64
+    ],
+    "timestamp": "2026-11-28T21:56:15.688Z",
+    "alertTimestamp": "2026-11-28T20:06:32.292Z"
   }
 ]
