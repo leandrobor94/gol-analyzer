@@ -1,59 +1,5 @@
 [
   {
-    "match": "Real Betis vs FC Porto",
-    "league": "UEFA Champions League",
-    "tier": "AVISO",
-    "probability": 0.896543058267859,
-    "minute": 23,
-    "scoreAtAlert": "3-2",
-    "finalScore": "3-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido igualado, sin goles, y con oportunidades claras para ambos equipos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      47,
-      54,
-      61,
-      74,
-      84
-    ],
-    "timestamp": "2026-10-14T21:03:59.124Z",
-    "alertTimestamp": "2026-10-14T19:03:33.139Z"
-  },
-  {
-    "match": "AS Roma vs Real Madrid",
-    "league": "UEFA Champions League",
-    "tier": "AVISO",
-    "probability": 0.8996579875480799,
-    "minute": 23,
-    "scoreAtAlert": "3-4",
-    "finalScore": "3-4",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido con alta probabilidad de gol, marcador ajustado y sin señales de juego estéril.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      20,
-      25,
-      51,
-      57,
-      83,
-      85,
-      90
-    ],
-    "timestamp": "2026-10-14T21:03:59.277Z",
-    "alertTimestamp": "2026-10-14T19:03:33.139Z"
-  },
-  {
     "match": "Club Atletico Barinas vs Real Frontera",
     "league": "Copa Venezuela",
     "tier": "AVISO",
@@ -22534,5 +22480,45 @@
     ],
     "timestamp": "2026-11-28T01:35:58.986Z",
     "alertTimestamp": "2026-11-27T23:35:59.094Z"
+  },
+  {
+    "match": "Raja Casablanca vs ASKO Kara",
+    "league": "CAF Confederation Cup",
+    "tier": "AVISO",
+    "probability": 0.5036332657856598,
+    "minute": 76,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido empatado sin goles, con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-11-28T21:06:16.184Z",
+    "alertTimestamp": "2026-11-28T19:46:21.108Z"
+  },
+  {
+    "match": "Servette FC vs FC Lausanne-Sport",
+    "league": "Superliga",
+    "tier": "AVISO",
+    "probability": 0.6330941214715682,
+    "minute": 60,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado sin goles, con un equipo dominando las oportunidades de gol.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-11-28T21:26:18.541Z",
+    "alertTimestamp": "2026-11-28T19:46:21.108Z"
   }
 ]
