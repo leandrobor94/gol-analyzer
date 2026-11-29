@@ -1,187 +1,5 @@
 [
   {
-    "match": "Taran Liptovsky Mikulas vs Baník Lehota P.Vtáčnikom",
-    "league": "2. Liga",
-    "tier": "AVISO",
-    "probability": 0.5373553007112317,
-    "minute": 79,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido ajustado, xG estimado no es fiable, pero 9 tiros a puerta local sugieren peligro.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      76
-    ],
-    "timestamp": "2026-10-16T16:53:33.117Z",
-    "alertTimestamp": "2026-10-16T16:23:37.781Z"
-  },
-  {
-    "match": "Graffin Vlasim vs Slavia Kromeriz",
-    "league": "Division 2",
-    "tier": "AVISO",
-    "probability": 0.5388263554191716,
-    "minute": 76,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido ajustado, con un gol de ventaja y minutos restantes. El xG es estimado.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      51
-    ],
-    "timestamp": "2026-10-16T16:53:33.307Z",
-    "alertTimestamp": "2026-10-16T16:23:37.781Z"
-  },
-  {
-    "match": "Otelul Galati vs Csíkszereda Miercurea Ciuc",
-    "league": "Liga1",
-    "tier": "AVISO",
-    "probability": 0.5292068453370093,
-    "minute": 76,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado, muchas ocasiones claras y un expulsado. Alta probabilidad de gol.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      23,
-      52
-    ],
-    "timestamp": "2026-10-16T17:03:36.377Z",
-    "alertTimestamp": "2026-10-16T16:23:37.781Z"
-  },
-  {
-    "match": "Warta Poznan vs Skierniewice",
-    "league": "I Liga",
-    "tier": "AVISO",
-    "probability": 0.5150525940834707,
-    "minute": 77,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido apretado, xG estimado no es fiable, y ambos equipos tienen tiros a puerta.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      8
-    ],
-    "timestamp": "2026-10-16T17:53:36.000Z",
-    "alertTimestamp": "2026-10-16T16:23:37.781Z"
-  },
-  {
-    "match": "Wieczysta Krakow vs Rakow Czestochowa",
-    "league": "Ekstraklasa",
-    "tier": "AVISO",
-    "probability": 0.5085369784933619,
-    "minute": 76,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-2",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido abierto, marcador ajustado y alto volumen de remates a puerta del visitante.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      69,
-      79,
-      88
-    ],
-    "timestamp": "2026-10-16T17:53:37.130Z",
-    "alertTimestamp": "2026-10-16T16:23:37.781Z"
-  },
-  {
-    "match": "Bodo Glimt (W) vs Lyn (W)",
-    "league": "Toppserien",
-    "tier": "AVISO",
-    "probability": 0.5814049427203277,
-    "minute": 77,
-    "scoreAtAlert": "1-4",
-    "finalScore": "1-4",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido no resuelto, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      54,
-      70,
-      76,
-      79
-    ],
-    "timestamp": "2026-10-16T17:53:37.500Z",
-    "alertTimestamp": "2026-10-16T16:53:32.184Z"
-  },
-  {
-    "match": "Rotor Volgograd vs FK Sochi",
-    "league": "Russian First League",
-    "tier": "AVISO",
-    "probability": 0.6016562938080097,
-    "minute": 76,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido ajustado, xG estimado no fiable, y el equipo local necesita un gol.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      16
-    ],
-    "timestamp": "2026-10-16T18:03:39.073Z",
-    "alertTimestamp": "2026-10-16T16:23:37.781Z"
-  },
-  {
-    "match": "Armée Patriotique Rwandaise FC vs Zamalek SC",
-    "league": "CAF Champions League - Clasificación",
-    "tier": "AVISO",
-    "probability": 0.8706783783168894,
-    "minute": 23,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido igualado, sin goles, y el modelo predice alta probabilidad de gol.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      91
-    ],
-    "timestamp": "2026-10-16T18:03:39.287Z",
-    "alertTimestamp": "2026-10-16T16:23:37.781Z"
-  },
-  {
     "match": "Ittifaq Maqaba vs Manama Club",
     "league": "Premier League",
     "tier": "AVISO",
@@ -22493,6 +22311,187 @@
       94
     ],
     "timestamp": "2026-11-29T21:02:39.731Z",
+    "alertTimestamp": "2026-11-29T20:12:58.214Z"
+  },
+  {
+    "match": "Al Ansar vs Tripoli SC",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.503883845289134,
+    "minute": 76,
+    "scoreAtAlert": "4-1",
+    "finalScore": "5-1",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido no resuelto, ambos equipos con chances de gol. xG estimado no es fiable.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      12,
+      29,
+      47,
+      56,
+      71,
+      84
+    ],
+    "timestamp": "2026-11-29T21:12:39.184Z",
+    "alertTimestamp": "2026-11-29T20:12:58.214Z"
+  },
+  {
+    "match": "Coritiba vs Flamengo",
+    "league": "Brasileirão",
+    "tier": "AVISO",
+    "probability": 0.5024354678554116,
+    "minute": 76,
+    "scoreAtAlert": "2-2",
+    "finalScore": "2-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado, muchos remates al arco y chances claras. El xG es estimado, no se considera.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      19,
+      48,
+      63,
+      65
+    ],
+    "timestamp": "2026-11-29T21:12:39.221Z",
+    "alertTimestamp": "2026-11-29T20:12:58.214Z"
+  },
+  {
+    "match": "Ibis vs América-PE",
+    "league": "Pernambucano - Cuadrangulares",
+    "tier": "AVISO",
+    "probability": 0.4976856631908662,
+    "minute": 76,
+    "scoreAtAlert": "2-0",
+    "finalScore": "2-1",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido empatado sin goles, minutos finales y alta probabilidad de gol según el modelo.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-11-29T21:12:39.257Z",
+    "alertTimestamp": "2026-11-29T20:12:58.214Z"
+  },
+  {
+    "match": "Berazategui vs Sportivo Barracas",
+    "league": "Primera C Metropolitana - Reducido - Semifinales",
+    "tier": "AVISO",
+    "probability": 0.5263493104976589,
+    "minute": 76,
+    "scoreAtAlert": "2-1",
+    "finalScore": "2-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido empatado en semifinales, con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      32,
+      59,
+      83
+    ],
+    "timestamp": "2026-11-29T22:02:40.841Z",
+    "alertTimestamp": "2026-11-29T20:12:58.214Z"
+  },
+  {
+    "match": "Cipolletti vs Sarmiento De La Banda",
+    "league": "Federal A - Revalida - Quinta etapa",
+    "tier": "AVISO",
+    "probability": 0.8526107987023592,
+    "minute": 20,
+    "scoreAtAlert": "4-0",
+    "finalScore": "4-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido igualado, sin goles y con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      46,
+      47,
+      68,
+      78
+    ],
+    "timestamp": "2026-11-29T22:02:40.910Z",
+    "alertTimestamp": "2026-11-29T20:12:58.214Z"
+  },
+  {
+    "match": "Humble Lions vs Montego Bay Utd",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8318899280817839,
+    "minute": 21,
+    "scoreAtAlert": "1-5",
+    "finalScore": "1-5",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido en desarrollo, marcador ajustado y sin evidencia de partido resuelto.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-11-29T22:02:40.941Z",
+    "alertTimestamp": "2026-11-29T20:12:58.214Z"
+  },
+  {
+    "match": "Sport Huancayo vs Universitario",
+    "league": "Liga 1 - Semifinales",
+    "tier": "AVISO",
+    "probability": 0.527620579162786,
+    "minute": 76,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado sin goles, alta probabilidad de gol según el modelo, y 3 tarjetas rojas indican tensión.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-11-29T22:02:41.101Z",
+    "alertTimestamp": "2026-11-29T20:12:58.214Z"
+  },
+  {
+    "match": "Deportivo Armenio vs Arsenal de Sarandí",
+    "league": "Primera B Metropolitana - Reducido - Semifinales",
+    "tier": "AVISO",
+    "probability": 0.8367987015318404,
+    "minute": 21,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido de semifinales, marcador 0-0, y el modelo predice alta probabilidad de gol.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-11-29T22:02:41.133Z",
     "alertTimestamp": "2026-11-29T20:12:58.214Z"
   }
 ]
