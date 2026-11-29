@@ -1,77 +1,5 @@
 [
   {
-    "match": "Ferencvaros vs Viktoria Plzen",
-    "league": "UEFA Europa League",
-    "tier": "AVISO",
-    "probability": 0.8486465346919279,
-    "minute": 20,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado, con chances claras para ambos equipos. No hay razón para rechazar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      49,
-      81,
-      90
-    ],
-    "timestamp": "2026-10-15T21:00:56.766Z",
-    "alertTimestamp": "2026-10-15T19:10:29.456Z"
-  },
-  {
-    "match": "N.E.C. Nijmegen vs Levski Sofia",
-    "league": "UEFA Europa League",
-    "tier": "AVISO",
-    "probability": 0.8595746451132993,
-    "minute": 20,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido con alta probabilidad de gol, sin razones concretas para rechazar la alerta.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      35,
-      64
-    ],
-    "timestamp": "2026-10-15T21:00:56.841Z",
-    "alertTimestamp": "2026-10-15T19:10:29.456Z"
-  },
-  {
-    "match": "Jagiellonia vs FC Ararat-Armenia",
-    "league": "UEFA Europa League",
-    "tier": "AVISO",
-    "probability": 0.8554843043093706,
-    "minute": 20,
-    "scoreAtAlert": "3-1",
-    "finalScore": "3-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido empatado, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      11,
-      13,
-      38,
-      51
-    ],
-    "timestamp": "2026-10-15T21:00:56.884Z",
-    "alertTimestamp": "2026-10-15T19:10:29.456Z"
-  },
-  {
     "match": "Cumbaya vs 22 de Julio",
     "league": "Serie B - Fase de grupos - Grupo Descenso",
     "tier": "AVISO",
@@ -22503,5 +22431,67 @@
     ],
     "timestamp": "2026-11-28T23:36:34.860Z",
     "alertTimestamp": "2026-11-28T21:46:13.825Z"
+  },
+  {
+    "match": "Deportivo Lara vs Barquisimeto SC",
+    "league": "Liga FUTVE 2 - Final",
+    "tier": "AVISO",
+    "probability": 0.5076411957023109,
+    "minute": 76,
+    "scoreAtAlert": "0-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado 0-0 en la final, con un jugador menos. Alta tensión y urgencia.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      90
+    ],
+    "timestamp": "2026-11-28T23:56:13.718Z",
+    "alertTimestamp": "2026-11-28T22:06:14.360Z"
+  },
+  {
+    "match": "Acámbaro F.C. vs Real Refineros",
+    "league": "Premier A - Grupo B",
+    "tier": "AVISO",
+    "probability": 0.4905050253675238,
+    "minute": 79,
+    "scoreAtAlert": "3-1",
+    "finalScore": "4-1",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido no resuelto, ambos equipos con tiros a puerta. No hay razón concreta para rechazar.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-11-29T00:06:12.629Z",
+    "alertTimestamp": "2026-11-28T22:06:14.360Z"
+  },
+  {
+    "match": "Guerreros de Autlán vs Saltillo Soccer",
+    "league": "Premier A - Grupo A",
+    "tier": "AVISO",
+    "probability": 0.8703796378610692,
+    "minute": 26,
+    "scoreAtAlert": "2-2",
+    "finalScore": "2-2",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido igualado sin goles, el modelo predice alta probabilidad de gol.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-11-29T00:16:13.187Z",
+    "alertTimestamp": "2026-11-28T22:16:30.926Z"
   }
 ]
