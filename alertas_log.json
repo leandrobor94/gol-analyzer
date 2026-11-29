@@ -1,147 +1,5 @@
 [
   {
-    "match": "Ittifaq Maqaba vs Manama Club",
-    "league": "Premier League",
-    "tier": "AVISO",
-    "probability": 0.5303636587486189,
-    "minute": 76,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-2",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido no resuelto, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      27,
-      40,
-      54,
-      90
-    ],
-    "timestamp": "2026-10-16T18:03:39.495Z",
-    "alertTimestamp": "2026-10-16T16:23:37.781Z"
-  },
-  {
-    "match": "SC Freiburg (F) vs Rb Leipzig (F)",
-    "league": "Frauen Bundesliga",
-    "tier": "AVISO",
-    "probability": 0.5277358342061796,
-    "minute": 76,
-    "scoreAtAlert": "0-3",
-    "finalScore": "0-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Leipzig con 10 jugadoras y ventaja mínima, Freiburg buscará el empate.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      68,
-      78,
-      84
-    ],
-    "timestamp": "2026-10-16T18:23:38.157Z",
-    "alertTimestamp": "2026-10-16T16:33:35.182Z"
-  },
-  {
-    "match": "Holstein Kiel vs Hertha Berlin",
-    "league": "2. Bundesliga",
-    "tier": "AVISO",
-    "probability": 0.5144213906482648,
-    "minute": 76,
-    "scoreAtAlert": "0-0",
-    "finalScore": "0-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado sin goles, con oportunidades claras y xG estimado alto para el visitante.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-16T18:23:38.402Z",
-    "alertTimestamp": "2026-10-16T16:33:35.182Z"
-  },
-  {
-    "match": "Austria Vienna (AM) vs FC Hertha Wels",
-    "league": "2º División de Austria",
-    "tier": "AVISO",
-    "probability": 0.90385690911334,
-    "minute": 21,
-    "scoreAtAlert": "2-2",
-    "finalScore": "2-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido 0-0, minuto 21, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      25,
-      40,
-      51,
-      83
-    ],
-    "timestamp": "2026-10-16T18:33:43.726Z",
-    "alertTimestamp": "2026-10-16T16:33:35.182Z"
-  },
-  {
-    "match": "Wattenscheid vs FC Gutersloh",
-    "league": "Regionalliga - West",
-    "tier": "AVISO",
-    "probability": 0.9011994334194586,
-    "minute": 23,
-    "scoreAtAlert": "0-2",
-    "finalScore": "1-2",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido en desarrollo, marcador ajustado y alta probabilidad de gol según el modelo.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      9,
-      62,
-      88
-    ],
-    "timestamp": "2026-10-16T18:53:40.104Z",
-    "alertTimestamp": "2026-10-16T17:03:34.534Z"
-  },
-  {
-    "match": "Corum FK vs Rizespor",
-    "league": "Superliga",
-    "tier": "AVISO",
-    "probability": 0.545767796755006,
-    "minute": 76,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      32,
-      38,
-      80
-    ],
-    "timestamp": "2026-10-16T18:53:40.950Z",
-    "alertTimestamp": "2026-10-16T17:03:34.534Z"
-  },
-  {
     "match": "SC Fortuna Koln vs Stuttgart II",
     "league": "3. Liga - Regular Season",
     "tier": "AVISO",
@@ -22493,5 +22351,144 @@
     "goalMinutes": [],
     "timestamp": "2026-11-29T22:02:41.133Z",
     "alertTimestamp": "2026-11-29T20:12:58.214Z"
+  },
+  {
+    "match": "Dunbeholden Fc vs Racing United",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8339711435596409,
+    "minute": 20,
+    "scoreAtAlert": "1-2",
+    "finalScore": "2-2",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido en desarrollo, marcador ajustado y modelo indica alta probabilidad de gol.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-11-29T22:12:41.323Z",
+    "alertTimestamp": "2026-11-29T20:12:58.214Z"
+  },
+  {
+    "match": "Cañuelas vs Estrella del Sur",
+    "league": "Primera C Metropolitana - Reducido - Semifinales",
+    "tier": "AVISO",
+    "probability": 0.5019291462514354,
+    "minute": 76,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido empatado sin goles en semifinales, con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      85
+    ],
+    "timestamp": "2026-11-29T22:32:41.482Z",
+    "alertTimestamp": "2026-11-29T20:12:58.214Z"
+  },
+  {
+    "match": "FC Porto vs Sporting CP",
+    "league": "Primeira Liga",
+    "tier": "AVISO",
+    "probability": 0.515142639146359,
+    "minute": 76,
+    "scoreAtAlert": "2-0",
+    "finalScore": "2-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido no resuelto, alta probabilidad de gol según el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      13,
+      17
+    ],
+    "timestamp": "2026-11-29T22:42:39.982Z",
+    "alertTimestamp": "2026-11-29T20:33:00.808Z"
+  },
+  {
+    "match": "Rosario Central vs Barracas Central",
+    "league": "Liga Profesional Argentina - Cuartos de Final",
+    "tier": "AVISO",
+    "probability": 0.8571858809286115,
+    "minute": 22,
+    "scoreAtAlert": "2-2",
+    "finalScore": "2-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido de cuartos de final, marcador ajustado y minutos restantes considerables.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      15,
+      35,
+      67,
+      89,
+      122,
+      123,
+      123,
+      124,
+      124
+    ],
+    "timestamp": "2026-11-29T22:52:39.982Z",
+    "alertTimestamp": "2026-11-29T20:12:58.214Z"
+  },
+  {
+    "match": "Universidad Católica vs Huachipato",
+    "league": "Liga de Primera",
+    "tier": "AVISO",
+    "probability": 0.8532876117799677,
+    "minute": 22,
+    "scoreAtAlert": "2-1",
+    "finalScore": "2-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido en desarrollo, marcador ajustado y sin razones concretas para rechazar la alerta.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      20,
+      58,
+      81
+    ],
+    "timestamp": "2026-11-29T23:02:40.559Z",
+    "alertTimestamp": "2026-11-29T21:02:38.754Z"
+  },
+  {
+    "match": "INCA-Aruba (Reserva) vs Platense Municipal Reserva",
+    "league": "Torneo Reservas - Cuartos de Final",
+    "tier": "AVISO",
+    "probability": 0.5243693875201353,
+    "minute": 76,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido de cuartos de final, marcador ajustado y un jugador menos. La probabilidad de gol es alta.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-11-29T23:02:40.625Z",
+    "alertTimestamp": "2026-11-29T21:12:38.803Z"
   }
 ]
