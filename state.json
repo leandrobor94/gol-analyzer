@@ -1,10 +1,5 @@
 {
   "alertedMatches": {
-    "4894757_AVISO": {
-      "timestamp": 1795983763993,
-      "minute": 20,
-      "tier": "AVISO"
-    },
     "4898855_AVISO": {
       "timestamp": 1795987964370,
       "minute": 76,
@@ -12,41 +7,6 @@
     },
     "4899976_AVISO": {
       "timestamp": 1795987964370,
-      "minute": 76,
-      "tier": "AVISO"
-    },
-    "4853208_AVISO": {
-      "timestamp": 1795983763993,
-      "minute": 20,
-      "tier": "AVISO"
-    },
-    "4853207_AVISO": {
-      "timestamp": 1795983763993,
-      "minute": 21,
-      "tier": "AVISO"
-    },
-    "4632578_AVISO": {
-      "timestamp": 1795984380808,
-      "minute": 76,
-      "tier": "AVISO"
-    },
-    "4632579_AVISO": {
-      "timestamp": 1795984380808,
-      "minute": 76,
-      "tier": "AVISO"
-    },
-    "4895345_AVISO": {
-      "timestamp": 1795984380808,
-      "minute": 76,
-      "tier": "AVISO"
-    },
-    "4865978_AVISO": {
-      "timestamp": 1795984380808,
-      "minute": 76,
-      "tier": "AVISO"
-    },
-    "4895346_AVISO": {
-      "timestamp": 1795984380808,
       "minute": 76,
       "tier": "AVISO"
     },
@@ -96,21 +56,41 @@
       "tier": "AVISO"
     },
     "4891645_AVISO": {
-      "timestamp": 1795992759677,
-      "minute": 21,
+      "timestamp": 1795997010005,
+      "minute": 76,
       "tier": "AVISO"
     },
     "4632583_AVISO": {
       "timestamp": 1795993360255,
       "minute": 76,
       "tier": "AVISO"
+    },
+    "4764250_AVISO": {
+      "timestamp": 1795994560199,
+      "minute": 20,
+      "tier": "AVISO"
+    },
+    "4785139_AVISO": {
+      "timestamp": 1795995160586,
+      "minute": 76,
+      "tier": "AVISO"
+    },
+    "4650548_AVISO": {
+      "timestamp": 1795996360912,
+      "minute": 21,
+      "tier": "AVISO"
+    },
+    "4651085_AVISO": {
+      "timestamp": 1795996360912,
+      "minute": 21,
+      "tier": "AVISO"
     }
   },
   "counters": {
-    "total": 12209,
-    "verified": 12190,
-    "withGoalTimeline": 8948,
+    "total": 12215,
+    "verified": 12193,
+    "withGoalTimeline": 8950,
     "modelVersion": 5
   },
-  "lastUpdated": "2026-11-29T23:02:40.909Z"
+  "lastUpdated": "2026-11-30T00:03:30.785Z"
 }

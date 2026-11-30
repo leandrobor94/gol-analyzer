@@ -1,119 +1,5 @@
 [
   {
-    "match": "SC Fortuna Koln vs Stuttgart II",
-    "league": "3. Liga - Regular Season",
-    "tier": "AVISO",
-    "probability": 0.51643151999139,
-    "minute": 76,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido 0-0, con un jugador menos, y alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      80
-    ],
-    "timestamp": "2026-10-16T18:53:41.205Z",
-    "alertTimestamp": "2026-10-16T17:03:34.534Z"
-  },
-  {
-    "match": "Horsens vs Randers FC",
-    "league": "Superliga",
-    "tier": "AVISO",
-    "probability": 0.5362728104544735,
-    "minute": 76,
-    "scoreAtAlert": "0-0",
-    "finalScore": "0-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado 0-0, con un jugador menos y muchas chances de gol creadas.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-16T18:53:41.435Z",
-    "alertTimestamp": "2026-10-16T17:03:34.534Z"
-  },
-  {
-    "match": "Emiratos Árabes Sub17 vs Bahrain U17",
-    "league": "GFF U17 Gulf Cup",
-    "tier": "AVISO",
-    "probability": 0.9014806493889114,
-    "minute": 21,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido de copa juvenil, sin goles, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      48,
-      73,
-      84
-    ],
-    "timestamp": "2026-10-16T19:03:41.984Z",
-    "alertTimestamp": "2026-10-16T17:03:34.534Z"
-  },
-  {
-    "match": "FC Schalke 04 II vs Westfalia Rhynern",
-    "league": "Regionalliga - West",
-    "tier": "AVISO",
-    "probability": 0.9011994334194586,
-    "minute": 23,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido con goles, marcador ajustado y alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      8,
-      73
-    ],
-    "timestamp": "2026-10-16T19:03:42.718Z",
-    "alertTimestamp": "2026-10-16T17:03:34.534Z"
-  },
-  {
-    "match": "Welwalo Adigrat Uni vs Al Ahli Tripoli",
-    "league": "CAF Confederation Cup - Clasificación",
-    "tier": "AVISO",
-    "probability": 0.9044584637715252,
-    "minute": 20,
-    "scoreAtAlert": "0-3",
-    "finalScore": "0-4",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido 0-0, xG estimado no fiable, sin remates a puerta. No hay razón concreta para rechazar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      14,
-      21,
-      51,
-      92
-    ],
-    "timestamp": "2026-10-16T19:03:43.511Z",
-    "alertTimestamp": "2026-10-16T17:13:34.567Z"
-  },
-  {
     "match": "IF Brommapojkarna vs Djurgårdens IF",
     "league": "Allsvenskan",
     "tier": "AVISO",
@@ -22490,5 +22376,114 @@
     "goalMinutes": [],
     "timestamp": "2026-11-29T23:02:40.625Z",
     "alertTimestamp": "2026-11-29T21:12:38.803Z"
+  },
+  {
+    "match": "Deportivo Mictlan vs Nueva Santa Rosa CDF",
+    "league": "Primera Division - Final",
+    "tier": "AVISO",
+    "probability": 0.8510465512139737,
+    "minute": 23,
+    "scoreAtAlert": "0-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido de final, 0-0, con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      95
+    ],
+    "timestamp": "2026-11-29T23:12:39.253Z",
+    "alertTimestamp": "2026-11-29T21:12:38.803Z"
+  },
+  {
+    "match": "Internacional vs Bragantino",
+    "league": "Brasileirão",
+    "tier": "AVISO",
+    "probability": 0.8621196061405664,
+    "minute": 22,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido en desarrollo, marcador ajustado y sin razones concretas para rechazar la alerta.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      9
+    ],
+    "timestamp": "2026-11-29T23:32:40.983Z",
+    "alertTimestamp": "2026-11-29T21:32:44.370Z"
+  },
+  {
+    "match": "Corinthians vs Grêmio",
+    "league": "Brasileirão",
+    "tier": "AVISO",
+    "probability": 0.51315928740429,
+    "minute": 76,
+    "scoreAtAlert": "3-1",
+    "finalScore": "3-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido con 4 goles, un expulsado y xG estimado. No hay razón para no alertar.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      9,
+      14,
+      17,
+      47
+    ],
+    "timestamp": "2026-11-29T23:42:39.168Z",
+    "alertTimestamp": "2026-11-29T21:42:39.342Z"
+  },
+  {
+    "match": "CD Trasandino vs Santiago City",
+    "league": "Liga de Segunda - Fase 2",
+    "tier": "AVISO",
+    "probability": 0.8426424499610632,
+    "minute": 22,
+    "scoreAtAlert": "5-2",
+    "finalScore": "5-2",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido empatado con alta probabilidad de gol según el modelo, sin razones concretas para rechazar.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-11-30T00:03:30.404Z",
+    "alertTimestamp": "2026-11-29T22:02:40.549Z"
+  },
+  {
+    "match": "Deportes Rengo vs Provincial Ovalle",
+    "league": "Liga de Segunda - Fase 2",
+    "tier": "AVISO",
+    "probability": 0.5139452485083864,
+    "minute": 76,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado sin goles, con un jugador menos y alta probabilidad de gol según el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-11-30T00:03:30.438Z",
+    "alertTimestamp": "2026-11-29T22:02:40.549Z"
   }
 ]
