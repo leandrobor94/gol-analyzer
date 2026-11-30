@@ -1,28 +1,5 @@
 [
   {
-    "match": "IF Brommapojkarna vs Djurgårdens IF",
-    "league": "Allsvenskan",
-    "tier": "AVISO",
-    "probability": 0.8881199400343682,
-    "minute": 23,
-    "scoreAtAlert": "0-2",
-    "finalScore": "0-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido en desarrollo, marcador ajustado, y Djurgårdens ya tuvo una gran ocasión.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      9,
-      75
-    ],
-    "timestamp": "2026-10-16T19:03:43.711Z",
-    "alertTimestamp": "2026-10-16T17:13:34.567Z"
-  },
-  {
     "match": "Shooting Stars vs Ranchers Bees",
     "league": "NPFL - Temporada Regular",
     "tier": "AVISO",
@@ -22485,5 +22462,29 @@
     "goalMinutes": [],
     "timestamp": "2026-11-30T00:03:30.438Z",
     "alertTimestamp": "2026-11-29T22:02:40.549Z"
+  },
+  {
+    "match": "Deportivo Táchira vs Carabobo FC",
+    "league": "Liga FUTVE - Final",
+    "tier": "AVISO",
+    "probability": 0.841448697828335,
+    "minute": 21,
+    "scoreAtAlert": "2-1",
+    "finalScore": "2-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido de final, marcador 0-0, y el modelo predice alta probabilidad de gol.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      30,
+      73,
+      81
+    ],
+    "timestamp": "2026-11-30T00:32:40.223Z",
+    "alertTimestamp": "2026-11-29T22:32:41.202Z"
   }
 ]
