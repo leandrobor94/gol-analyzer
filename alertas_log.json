@@ -1,102 +1,5 @@
 [
   {
-    "match": "Shooting Stars vs Ranchers Bees",
-    "league": "NPFL - Temporada Regular",
-    "tier": "AVISO",
-    "probability": 0.5473739175460972,
-    "minute": 76,
-    "scoreAtAlert": "3-1",
-    "finalScore": "3-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido apretado, alta probabilidad de gol en los últimos minutos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      14,
-      38,
-      48
-    ],
-    "timestamp": "2026-10-16T19:03:43.901Z",
-    "alertTimestamp": "2026-10-16T17:13:34.567Z"
-  },
-  {
-    "match": "Weiche Flensburg vs Drochtersen / Assel",
-    "league": "Regionalliga - Norte",
-    "tier": "AVISO",
-    "probability": 0.9012635638067265,
-    "minute": 22,
-    "scoreAtAlert": "2-0",
-    "finalScore": "3-0",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido 0-0 en minuto 22, alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      33,
-      43,
-      85
-    ],
-    "timestamp": "2026-10-16T19:23:39.634Z",
-    "alertTimestamp": "2026-10-16T17:33:40.934Z"
-  },
-  {
-    "match": "Ac Bellinzona vs Collina D'oro",
-    "league": "Partido Amistoso",
-    "tier": "AVISO",
-    "probability": 0.8886412598389809,
-    "minute": 25,
-    "scoreAtAlert": "1-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido amistoso con alta probabilidad de gol según el modelo, sin datos que contradigan.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      27,
-      93
-    ],
-    "timestamp": "2026-10-16T19:23:39.824Z",
-    "alertTimestamp": "2026-10-16T17:33:40.934Z"
-  },
-  {
-    "match": "SV Rödinghausen vs Koln II",
-    "league": "Regionalliga - West",
-    "tier": "AVISO",
-    "probability": 0.8983910771792516,
-    "minute": 22,
-    "scoreAtAlert": "2-3",
-    "finalScore": "2-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido igualado, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      1,
-      17,
-      28,
-      63,
-      88
-    ],
-    "timestamp": "2026-10-16T19:33:43.770Z",
-    "alertTimestamp": "2026-10-16T17:33:40.934Z"
-  },
-  {
     "match": "Rapid Vienna vs TSV Hartberg",
     "league": "Bundesliga",
     "tier": "AVISO",
@@ -22486,5 +22389,101 @@
     ],
     "timestamp": "2026-11-30T00:32:40.223Z",
     "alertTimestamp": "2026-11-29T22:32:41.202Z"
+  },
+  {
+    "match": "CS San Lorenzo vs Sportivo Ameliano",
+    "league": "Copa de Primera - Clausura",
+    "tier": "AVISO",
+    "probability": 0.843443016488922,
+    "minute": 20,
+    "scoreAtAlert": "4-1",
+    "finalScore": "4-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido en desarrollo, marcador ajustado y sin razones concretas para rechazar la alerta.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      19,
+      27,
+      45,
+      56,
+      73
+    ],
+    "timestamp": "2026-12-01T01:33:20.061Z",
+    "alertTimestamp": "2026-11-29T23:12:39.003Z"
+  },
+  {
+    "match": "U. La Calera vs U. de Concepción",
+    "league": "Liga de Primera",
+    "tier": "AVISO",
+    "probability": 0.843008408249276,
+    "minute": 21,
+    "scoreAtAlert": "1-1",
+    "finalScore": "2-1",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido igualado, sin goles y con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      22,
+      42,
+      77
+    ],
+    "timestamp": "2026-12-01T01:33:20.645Z",
+    "alertTimestamp": "2026-11-29T23:32:40.586Z"
+  },
+  {
+    "match": "Independiente Medellín vs Once Caldas",
+    "league": "Liga BetPlay Dimayor - Cuadrangulares",
+    "tier": "AVISO",
+    "probability": 0.613095883116501,
+    "minute": 63,
+    "scoreAtAlert": "0-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado sin goles, con alta probabilidad de gol según el modelo y remates a puerta.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      80
+    ],
+    "timestamp": "2026-12-01T01:33:20.902Z",
+    "alertTimestamp": "2026-11-29T23:32:40.586Z"
+  },
+  {
+    "match": "Audax Italiano vs Palestino",
+    "league": "Liga de Primera",
+    "tier": "AVISO",
+    "probability": 0.8414071232246367,
+    "minute": 21,
+    "scoreAtAlert": "2-0",
+    "finalScore": "2-1",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido en desarrollo, marcador ajustado, y el modelo predice alta probabilidad de gol.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      7,
+      35,
+      67
+    ],
+    "timestamp": "2026-12-01T01:33:21.204Z",
+    "alertTimestamp": "2026-11-29T23:32:40.586Z"
   }
 ]
