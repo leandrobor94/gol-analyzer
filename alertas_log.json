@@ -1,48 +1,5 @@
 [
   {
-    "match": "Drogheda Utd vs Derry City",
-    "league": "Liga de Irlanda",
-    "tier": "AVISO",
-    "probability": 0.6698212759416059,
-    "minute": 62,
-    "scoreAtAlert": "2-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido abierto, marcador ajustado y xG estimado no fiable para rechazar.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      7,
-      83
-    ],
-    "timestamp": "2026-10-16T20:43:27.187Z",
-    "alertTimestamp": "2026-10-16T18:53:38.734Z"
-  },
-  {
-    "match": "Ards FC vs Institute FC",
-    "league": "NIFL Championship",
-    "tier": "AVISO",
-    "probability": 0.884313419769901,
-    "minute": 20,
-    "scoreAtAlert": "0-2",
-    "finalScore": "0-2",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido en etapa temprana, sin goles, y el modelo predice alta probabilidad de gol.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-16T20:43:27.563Z",
-    "alertTimestamp": "2026-10-16T18:53:38.734Z"
-  },
-  {
     "match": "Frosinone vs Sassuolo",
     "league": "Serie A",
     "tier": "AVISO",
@@ -22475,5 +22432,51 @@
     ],
     "timestamp": "2026-12-02T17:12:57.663Z",
     "alertTimestamp": "2026-12-02T15:12:57.463Z"
+  },
+  {
+    "match": "OFK Beograd vs Fk Tekstilac Odžaci",
+    "league": "Kup - Octavos de final",
+    "tier": "AVISO",
+    "probability": 0.8814405546502733,
+    "minute": 21,
+    "scoreAtAlert": "4-1",
+    "finalScore": "4-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Minuto 21 con 1-0 y buena actividad ofensiva local. Alta probabilidad segun modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      17,
+      24,
+      39,
+      41,
+      85
+    ],
+    "timestamp": "2026-12-02T18:02:58.788Z",
+    "alertTimestamp": "2026-12-02T16:02:57.826Z"
+  },
+  {
+    "match": "Sporting Cristal (Reserva) vs Alianza Lima (Reserva)",
+    "league": "Liga 3 - Semifinales",
+    "tier": "AVISO",
+    "probability": 0.8489144941704897,
+    "minute": 21,
+    "scoreAtAlert": "0-1",
+    "finalScore": "0-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido en empate temprano con alta probabilidad modelada de gol.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-02T18:02:58.824Z",
+    "alertTimestamp": "2026-12-02T16:02:57.826Z"
   }
 ]

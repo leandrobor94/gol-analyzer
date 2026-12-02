@@ -1,40 +1,5 @@
 {
   "alertedMatches": {
-    "4811912_AVISO": {
-      "timestamp": 1796221384043,
-      "minute": 22,
-      "tier": "AVISO"
-    },
-    "4891625_AVISO": {
-      "timestamp": 1796221978182,
-      "minute": 76,
-      "tier": "AVISO"
-    },
-    "4900424_AVISO": {
-      "timestamp": 1796223179237,
-      "minute": 21,
-      "tier": "AVISO"
-    },
-    "4900427_AVISO": {
-      "timestamp": 1796223179237,
-      "minute": 24,
-      "tier": "AVISO"
-    },
-    "4898162_AVISO": {
-      "timestamp": 1796223780119,
-      "minute": 76,
-      "tier": "AVISO"
-    },
-    "4892443_AVISO": {
-      "timestamp": 1796223780119,
-      "minute": 76,
-      "tier": "AVISO"
-    },
-    "4898161_AVISO": {
-      "timestamp": 1796223780119,
-      "minute": 76,
-      "tier": "AVISO"
-    },
     "4782053_AVISO": {
       "timestamp": 1796229228349,
       "minute": 76,
@@ -56,8 +21,8 @@
       "tier": "AVISO"
     },
     "4900724_AVISO": {
-      "timestamp": 1796228578657,
-      "minute": 21,
+      "timestamp": 1796232180435,
+      "minute": 66,
       "tier": "AVISO"
     },
     "4903674_AVISO": {
@@ -69,13 +34,38 @@
       "timestamp": 1796229228349,
       "minute": 76,
       "tier": "AVISO"
+    },
+    "4762745_AVISO": {
+      "timestamp": 1796232180435,
+      "minute": 23,
+      "tier": "AVISO"
+    },
+    "4823799_AVISO": {
+      "timestamp": 1796232180435,
+      "minute": 22,
+      "tier": "AVISO"
+    },
+    "4823793_AVISO": {
+      "timestamp": 1796232180435,
+      "minute": 23,
+      "tier": "AVISO"
+    },
+    "4899400_AVISO": {
+      "timestamp": 1796233979057,
+      "minute": 22,
+      "tier": "AVISO"
+    },
+    "4770227_AVISO": {
+      "timestamp": 1796233979057,
+      "minute": 21,
+      "tier": "AVISO"
     }
   },
   "counters": {
     "total": 11941,
-    "verified": 11913,
-    "withGoalTimeline": 8747,
+    "verified": 11899,
+    "withGoalTimeline": 8739,
     "modelVersion": 5
   },
-  "lastUpdated": "2026-12-02T17:12:57.928Z"
+  "lastUpdated": "2026-12-02T18:12:58.233Z"
 }
