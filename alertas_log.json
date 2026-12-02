@@ -1,169 +1,5 @@
 [
   {
-    "match": "Corinthians/Sp Youth vs Portuguesa Santista/Sp Youth",
-    "league": "Paulista U20 - Octavos de final",
-    "tier": "AVISO",
-    "probability": 0.8930175353574247,
-    "minute": 23,
-    "scoreAtAlert": "6-1",
-    "finalScore": "6-1",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido de octavos de final, marcador igualado y alta probabilidad de gol según el modelo.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-16T20:03:36.388Z",
-    "alertTimestamp": "2026-10-16T18:03:37.886Z"
-  },
-  {
-    "match": "RB Bragantino/Sp Youth vs Flamengo/Sp Youth",
-    "league": "Paulista U20 - Octavos de final",
-    "tier": "AVISO",
-    "probability": 0.8954692760671159,
-    "minute": 24,
-    "scoreAtAlert": "9-0",
-    "finalScore": "9-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido de octavos de final, marcador ajustado y alta probabilidad de gol.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-16T20:03:36.575Z",
-    "alertTimestamp": "2026-10-16T18:03:37.886Z"
-  },
-  {
-    "match": "MTK Budapest vs Vasas",
-    "league": "OTP Bank Liga",
-    "tier": "AVISO",
-    "probability": 0.5108273893684562,
-    "minute": 76,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido ajustado, xG estimado no fiable, y volumen de juego en el área visitante.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      26
-    ],
-    "timestamp": "2026-10-16T20:03:37.558Z",
-    "alertTimestamp": "2026-10-16T18:03:37.886Z"
-  },
-  {
-    "match": "Grenoble vs Boulogne",
-    "league": "Ligue 2",
-    "tier": "AVISO",
-    "probability": 0.510008828659878,
-    "minute": 76,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-2",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado sin goles, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      79,
-      92
-    ],
-    "timestamp": "2026-10-16T20:03:38.341Z",
-    "alertTimestamp": "2026-10-16T18:03:37.886Z"
-  },
-  {
-    "match": "Eintracht Frankfurt vs 1. FC Köln",
-    "league": "Bundesliga",
-    "tier": "AVISO",
-    "probability": 0.8784469398009696,
-    "minute": 24,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido igualado, sin goles, y con xG estimado. No hay razón concreta para rechazar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      77
-    ],
-    "timestamp": "2026-10-16T20:33:31.572Z",
-    "alertTimestamp": "2026-10-16T18:33:42.748Z"
-  },
-  {
-    "match": "KVC Westerlo vs Patro Eisden",
-    "league": "Copa de Bélgica - 16avos de final",
-    "tier": "AVISO",
-    "probability": 0.5319361407150315,
-    "minute": 76,
-    "scoreAtAlert": "2-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      45,
-      75
-    ],
-    "timestamp": "2026-10-16T20:33:31.764Z",
-    "alertTimestamp": "2026-10-16T18:33:42.748Z"
-  },
-  {
-    "match": "Widzew Lodz vs Wisła Cracovia",
-    "league": "Ekstraklasa",
-    "tier": "AVISO",
-    "probability": 0.5327042933347209,
-    "minute": 76,
-    "scoreAtAlert": "0-0",
-    "finalScore": "0-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido empatado sin goles, alto xG del visitante y 3 grandes ocasiones. Urgencia alta.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-16T20:33:32.144Z",
-    "alertTimestamp": "2026-10-16T18:33:42.748Z"
-  },
-  {
-    "match": "Le Mans vs Toulouse",
-    "league": "Ligue 1",
-    "tier": "AVISO",
-    "probability": 0.6939241191433836,
-    "minute": 61,
-    "scoreAtAlert": "0-3",
-    "finalScore": "0-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      46,
-      59,
-      87
-    ],
-    "timestamp": "2026-10-16T20:43:26.856Z",
-    "alertTimestamp": "2026-10-16T18:53:38.734Z"
-  },
-  {
     "match": "Drogheda Utd vs Derry City",
     "league": "Liga de Irlanda",
     "tier": "AVISO",
@@ -22457,5 +22293,187 @@
     "goalMinutes": [],
     "timestamp": "2026-12-02T16:02:58.334Z",
     "alertTimestamp": "2026-12-02T14:23:04.043Z"
+  },
+  {
+    "match": "Macva vs Novi Pazar",
+    "league": "Kup - Octavos de final",
+    "tier": "AVISO",
+    "probability": 0.8796180318433862,
+    "minute": 24,
+    "scoreAtAlert": "0-2",
+    "finalScore": "0-3",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado en fase de eliminacion directa con suficiente tiempo por delante.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      67,
+      81,
+      93
+    ],
+    "timestamp": "2026-12-02T16:22:58.995Z",
+    "alertTimestamp": "2026-12-02T14:32:58.182Z"
+  },
+  {
+    "match": "FK Cukaricki vs Javor Matis",
+    "league": "Kup - Octavos de final",
+    "tier": "AVISO",
+    "probability": 0.8978068087797563,
+    "minute": 21,
+    "scoreAtAlert": "3-2",
+    "finalScore": "3-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido en fase temprana con alta probabilidad estimada de gol por el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      28,
+      68,
+      79,
+      81,
+      83
+    ],
+    "timestamp": "2026-12-02T16:33:49.622Z",
+    "alertTimestamp": "2026-12-02T14:32:58.182Z"
+  },
+  {
+    "match": "Radnik Surdulica vs Graficar Beograd",
+    "league": "Kup - Octavos de final",
+    "tier": "AVISO",
+    "probability": 0.6163785357422258,
+    "minute": 63,
+    "scoreAtAlert": "2-1",
+    "finalScore": "2-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con ventaja minima en copa y tiempo suficiente para goles",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      46,
+      64,
+      70
+    ],
+    "timestamp": "2026-12-02T16:33:49.662Z",
+    "alertTimestamp": "2026-12-02T14:32:58.182Z"
+  },
+  {
+    "match": "Upington City vs Pretoria University",
+    "league": "Nedbank Cup",
+    "tier": "AVISO",
+    "probability": 0.5883404635943824,
+    "minute": 76,
+    "scoreAtAlert": "2-3",
+    "finalScore": "3-3",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Empate tardio en copa con alta probabilidad modelada de gol pendiente.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-02T16:42:56.943Z",
+    "alertTimestamp": "2026-12-02T14:32:58.182Z"
+  },
+  {
+    "match": "FK Arsenal Dzerzhinsk vs FC Slutsk",
+    "league": "Vysshaya Liga - Repechaje descenso",
+    "tier": "AVISO",
+    "probability": 0.8900473493339635,
+    "minute": 22,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado en fase muy temprana con alta probabilidad estadística de gol.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      77
+    ],
+    "timestamp": "2026-12-02T17:02:57.214Z",
+    "alertTimestamp": "2026-12-02T15:03:00.119Z"
+  },
+  {
+    "match": "Estrela Sub23 vs Rio Ave Sub23",
+    "league": "Liga de Portugal Sub23",
+    "tier": "AVISO",
+    "probability": 0.9023433178050496,
+    "minute": 20,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido en fase temprana con alta probabilidad de gol estimada por el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      25,
+      43
+    ],
+    "timestamp": "2026-12-02T17:02:57.374Z",
+    "alertTimestamp": "2026-12-02T15:12:57.463Z"
+  },
+  {
+    "match": "Sumqayit vs Qarabag Agdam",
+    "league": "Cup - Octavos de final",
+    "tier": "AVISO",
+    "probability": 0.5154761833906509,
+    "minute": 76,
+    "scoreAtAlert": "2-3",
+    "finalScore": "2-3",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con alta probabilidad de gol y tarjeta roja influyendo en el cierre.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-02T17:12:57.623Z",
+    "alertTimestamp": "2026-12-02T15:12:57.463Z"
+  },
+  {
+    "match": "El Gounah vs ENPPI",
+    "league": "Copa de la Liga",
+    "tier": "AVISO",
+    "probability": 0.8208717504618104,
+    "minute": 20,
+    "scoreAtAlert": "0-1",
+    "finalScore": "0-2",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto en primera mitad con margen de tiempo suficiente para goles.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      6,
+      94
+    ],
+    "timestamp": "2026-12-02T17:12:57.663Z",
+    "alertTimestamp": "2026-12-02T15:12:57.463Z"
   }
 ]
