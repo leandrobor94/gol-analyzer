@@ -1,30 +1,5 @@
 [
   {
-    "match": "Rapid Vienna vs TSV Hartberg",
-    "league": "Bundesliga",
-    "tier": "AVISO",
-    "probability": 0.8673815240304688,
-    "minute": 23,
-    "scoreAtAlert": "3-1",
-    "finalScore": "3-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido con goles, marcador ajustado y chances claras a favor del local.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      6,
-      46,
-      49,
-      81
-    ],
-    "timestamp": "2026-10-16T19:33:44.010Z",
-    "alertTimestamp": "2026-10-16T17:33:40.934Z"
-  },
-  {
     "match": "FC Annecy vs Nancy",
     "league": "Ligue 2",
     "tier": "AVISO",
@@ -22485,5 +22460,25 @@
     ],
     "timestamp": "2026-12-01T01:33:21.204Z",
     "alertTimestamp": "2026-11-29T23:32:40.586Z"
+  },
+  {
+    "match": "Foolad Khuzestan vs Tractor FC",
+    "league": "Persian Gulf Pro League",
+    "tier": "AVISO",
+    "probability": 0.5789621597025179,
+    "minute": 76,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Alta probabilidad estimada por el modelo en tramo final de partido empatado.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-02T15:03:00.541Z",
+    "alertTimestamp": "2026-12-02T14:23:04.043Z"
   }
 ]
