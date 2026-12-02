@@ -1,83 +1,5 @@
 [
   {
-    "match": "FC Annecy vs Nancy",
-    "league": "Ligue 2",
-    "tier": "AVISO",
-    "probability": 0.524773351186537,
-    "minute": 76,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-2",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado, muchas llegadas al área y grandes ocasiones para el visitante.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      41,
-      59,
-      89
-    ],
-    "timestamp": "2026-10-16T19:53:37.042Z",
-    "alertTimestamp": "2026-10-16T18:03:37.886Z"
-  },
-  {
-    "match": "Rotkreuz vs Servette FC",
-    "league": "Copa Suiza - Tercera Ronda",
-    "tier": "AVISO",
-    "probability": 0.6194225773302379,
-    "minute": 76,
-    "scoreAtAlert": "0-4",
-    "finalScore": "0-4",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Aunque el marcador es 0-2, la Copa Suiza tiene un alto promedio de goles y aún quedan 17 minutos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      18,
-      39,
-      74,
-      80
-    ],
-    "timestamp": "2026-10-16T19:53:37.805Z",
-    "alertTimestamp": "2026-10-16T18:13:34.561Z"
-  },
-  {
-    "match": "VVV-Venlo vs Jong AZ Alkmaar",
-    "league": "Eerste Divisie",
-    "tier": "AVISO",
-    "probability": 0.8840674888460087,
-    "minute": 21,
-    "scoreAtAlert": "4-3",
-    "finalScore": "4-4",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido en desarrollo, marcador ajustado, y sin datos que sugieran juego estéril.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      13,
-      22,
-      33,
-      49,
-      55,
-      66,
-      70,
-      93
-    ],
-    "timestamp": "2026-10-16T20:03:36.192Z",
-    "alertTimestamp": "2026-10-16T18:03:37.886Z"
-  },
-  {
     "match": "Corinthians/Sp Youth vs Portuguesa Santista/Sp Youth",
     "league": "Paulista U20 - Octavos de final",
     "tier": "AVISO",
@@ -22479,6 +22401,61 @@
     },
     "goalMinutes": [],
     "timestamp": "2026-12-02T15:03:00.541Z",
+    "alertTimestamp": "2026-12-02T14:23:04.043Z"
+  },
+  {
+    "match": "The Bees vs Leicesterfield City",
+    "league": "Nedbank Cup",
+    "tier": "AVISO",
+    "probability": 0.5447865446229299,
+    "minute": 76,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con marcador ajustado y alta probabilidad del modelo en los minutos finales.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-02T15:32:58.396Z",
+    "alertTimestamp": "2026-12-02T14:23:04.043Z"
+  },
+  {
+    "match": "Leiria U23 vs FC Felgueiras 1932 U23",
+    "league": "Liga de Portugal Sub23 - Regular Season",
+    "tier": "AVISO",
+    "probability": 0.8961474465970837,
+    "minute": 22,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": null,
+    "goalMinutes": [],
+    "timestamp": "2026-12-02T16:02:58.249Z",
+    "alertTimestamp": "2026-12-02T14:23:04.043Z"
+  },
+  {
+    "match": "Al-Athad Misrata vs Al Bashaer",
+    "league": "Premier League - Fase de grupos",
+    "tier": "AVISO",
+    "probability": 0.5789621597025179,
+    "minute": 76,
+    "scoreAtAlert": "0-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado a cero en recta final con alta probabilidad estadística del modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-02T16:02:58.334Z",
     "alertTimestamp": "2026-12-02T14:23:04.043Z"
   }
 ]
