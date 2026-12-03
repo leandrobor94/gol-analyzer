@@ -1,75 +1,5 @@
 [
   {
-    "match": "Fulham vs Hull City",
-    "league": "Premier League",
-    "tier": "AVISO",
-    "probability": 0.7089944011163527,
-    "minute": 61,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido con alta probabilidad de gol, a pesar de xG estimado. Fulham domina con 3 grandes chances.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      33
-    ],
-    "timestamp": "2026-10-17T15:57:54.737Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
-    "match": "Bengaluru FC vs Chennaiyin FC",
-    "league": "Indian Super League",
-    "tier": "AVISO",
-    "probability": 0.5110818653628674,
-    "minute": 80,
-    "scoreAtAlert": "2-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 70,
-      "reason": "Partido no resuelto, aunque el marcador es 2-0, el xG estimado es alto.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      24,
-      52
-    ],
-    "timestamp": "2026-10-17T15:57:54.890Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
-    "match": "Dinamo Brest vs Gomel",
-    "league": "Vysshaya Liga",
-    "tier": "AVISO",
-    "probability": 0.6719464266204241,
-    "minute": 63,
-    "scoreAtAlert": "2-2",
-    "finalScore": "2-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido abierto con un gol de diferencia y tiempo restante. xG estimado, no relevante.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      6,
-      12,
-      37,
-      77
-    ],
-    "timestamp": "2026-10-17T15:57:55.691Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
     "match": "Peterhead vs Cove Rangers",
     "league": "League One Escocia",
     "tier": "AVISO",
@@ -22513,5 +22443,67 @@
     "goalMinutes": [],
     "timestamp": "2026-12-03T17:19:12.866Z",
     "alertTimestamp": "2026-12-03T15:29:04.322Z"
+  },
+  {
+    "match": "Ironi Nir Ramat HaSharon vs FC Jerusalem",
+    "league": "Division 3",
+    "tier": "AVISO",
+    "probability": 0.8396721644522098,
+    "minute": 21,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido en empate temprano con suficiente tiempo restante y actividad ofensiva inicial.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-03T17:59:04.878Z",
+    "alertTimestamp": "2026-12-03T15:59:04.684Z"
+  },
+  {
+    "match": "Libyan Stadium vs Al Madina",
+    "league": "Premier League - Fase de grupos",
+    "tier": "AVISO",
+    "probability": 0.8845573788432327,
+    "minute": 26,
+    "scoreAtAlert": "0-1",
+    "finalScore": "0-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con alta probabilidad de gol según el modelo en fase temprana.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-03T18:09:05.050Z",
+    "alertTimestamp": "2026-12-03T16:09:04.705Z"
+  },
+  {
+    "match": "Aris Limasol vs Omonia 29th May",
+    "league": "Cyta Championship",
+    "tier": "AVISO",
+    "probability": 0.6181321675466107,
+    "minute": 62,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Aris domina con 6 remates a puerta y ventaja numerica por roja, justificando la alerta.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      16
+    ],
+    "timestamp": "2026-12-03T18:09:05.093Z",
+    "alertTimestamp": "2026-12-03T16:09:04.705Z"
   }
 ]
