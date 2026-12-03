@@ -1,97 +1,5 @@
 [
   {
-    "match": "Guadalupe vs Cariari",
-    "league": "Liga de Ascenso - Apertura",
-    "tier": "AVISO",
-    "probability": 0.5131237629059238,
-    "minute": 76,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado sin goles, con alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      85
-    ],
-    "timestamp": "2026-10-17T02:54:35.442Z",
-    "alertTimestamp": "2026-10-17T02:04:36.007Z"
-  },
-  {
-    "match": "UMECIT FC Sub20 vs Sporting San Miguelito Sub20",
-    "league": "Liga Prom - Apertura - Conferencia Este - Zona Norte",
-    "tier": "AVISO",
-    "probability": 0.5341241009293244,
-    "minute": 78,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-2",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido no resuelto, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-17T15:18:05.819Z",
-    "alertTimestamp": "2026-10-17T02:04:36.007Z"
-  },
-  {
-    "match": "Gimnasia y Tiro vs Atlanta",
-    "league": "Primera Nacional",
-    "tier": "AVISO",
-    "probability": 0.5227720004716333,
-    "minute": 78,
-    "scoreAtAlert": "2-1",
-    "finalScore": "3-1",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado, alta probabilidad de gol en los últimos 15 minutos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      15,
-      29,
-      77,
-      92
-    ],
-    "timestamp": "2026-10-17T15:18:06.036Z",
-    "alertTimestamp": "2026-10-17T02:04:36.007Z"
-  },
-  {
-    "match": "Thor Akureyri vs Stjarnan",
-    "league": "Besta-deild karla",
-    "tier": "AVISO",
-    "probability": 0.5540606617095112,
-    "minute": 78,
-    "scoreAtAlert": "3-1",
-    "finalScore": "3-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido con alto ritmo de goles, muchas llegadas al área y chances claras para ambos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      3,
-      11,
-      19,
-      58
-    ],
-    "timestamp": "2026-10-17T15:57:54.206Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
     "match": "Fulham vs Hull City",
     "league": "Premier League",
     "tier": "AVISO",
@@ -22513,5 +22421,97 @@
     ],
     "timestamp": "2026-12-03T16:29:19.733Z",
     "alertTimestamp": "2026-12-03T14:49:12.467Z"
+  },
+  {
+    "match": "Al Taawoun vs Abha Club",
+    "league": "Liga Profesional Saudí",
+    "tier": "AVISO",
+    "probability": 0.5008393640652736,
+    "minute": 76,
+    "scoreAtAlert": "2-1",
+    "finalScore": "2-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con ventaja minima, buena actividad ofensiva y alta probabilidad del modelo.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      22,
+      62,
+      67
+    ],
+    "timestamp": "2026-12-03T16:49:07.075Z",
+    "alertTimestamp": "2026-12-03T14:49:12.467Z"
+  },
+  {
+    "match": "Brasil Sub17 vs Marruecos Sub17",
+    "league": "Mundial Sub17 - Octavos de final",
+    "tier": "AVISO",
+    "probability": 0.6446855712713405,
+    "minute": 63,
+    "scoreAtAlert": "2-0",
+    "finalScore": "2-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Alta cantidad de remates al arco (11 totales) y alta probabilidad del modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      74,
+      89
+    ],
+    "timestamp": "2026-12-03T16:59:04.846Z",
+    "alertTimestamp": "2026-12-03T15:09:04.791Z"
+  },
+  {
+    "match": "Ankaragucu vs Genclerbirligi",
+    "league": "Copa de Turquía",
+    "tier": "AVISO",
+    "probability": 0.8218021654231801,
+    "minute": 20,
+    "scoreAtAlert": "1-3",
+    "finalScore": "1-3",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 20 con gol tempranero y tiempo suficiente para mantener alta probabilidad de goles.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      7,
+      48,
+      70,
+      81
+    ],
+    "timestamp": "2026-12-03T16:59:04.899Z",
+    "alertTimestamp": "2026-12-03T15:09:04.791Z"
+  },
+  {
+    "match": "Fanja Club vs Al Seeb SC",
+    "league": "Professional League",
+    "tier": "AVISO",
+    "probability": 0.8300090037250034,
+    "minute": 20,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido en empate temprano con alta probabilidad de gol restante segun el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-03T17:19:12.866Z",
+    "alertTimestamp": "2026-12-03T15:29:04.322Z"
   }
 ]
