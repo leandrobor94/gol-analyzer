@@ -1,20 +1,5 @@
 [
   {
-    "match": "Alcorcón vs Huesca",
-    "league": "Primera División RFEF",
-    "tier": "AVISO",
-    "probability": 0.5255592860785345,
-    "minute": 77,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": null,
-    "goalMinutes": [],
-    "timestamp": "2026-10-17T02:04:37.377Z",
-    "alertTimestamp": "2026-10-16T19:23:38.496Z"
-  },
-  {
     "match": "Guadalupe vs Cariari",
     "league": "Liga de Ascenso - Apertura",
     "tier": "AVISO",
@@ -22506,5 +22491,27 @@
     ],
     "timestamp": "2026-12-03T14:49:13.353Z",
     "alertTimestamp": "2026-12-02T18:02:58.115Z"
+  },
+  {
+    "match": "Canon Yaounde vs Aigle Moungo",
+    "league": "Premier Division",
+    "tier": "AVISO",
+    "probability": 0.8577085147486799,
+    "minute": 21,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido en fase temprana con marcador abierto y alta probabilidad estimada de gol.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      12
+    ],
+    "timestamp": "2026-12-03T16:29:19.733Z",
+    "alertTimestamp": "2026-12-03T14:49:12.467Z"
   }
 ]
