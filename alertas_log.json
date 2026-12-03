@@ -1,83 +1,5 @@
 [
   {
-    "match": "RC Deportivo vs Levante UD",
-    "league": "LaLiga",
-    "tier": "AVISO",
-    "probability": 0.8979692504893632,
-    "minute": 21,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido en fase inicial, marcador 0-0, y el modelo predice alta probabilidad de gol.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      63,
-      82
-    ],
-    "timestamp": "2026-10-16T21:03:25.690Z",
-    "alertTimestamp": "2026-10-16T19:03:40.734Z"
-  },
-  {
-    "match": "Magpies vs Europa Point",
-    "league": "Premier Division",
-    "tier": "AVISO",
-    "probability": 0.8896524447959927,
-    "minute": 23,
-    "scoreAtAlert": "6-1",
-    "finalScore": "6-1",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido con alta probabilidad de gol en los próximos 15 minutos según el modelo.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-16T21:03:25.914Z",
-    "alertTimestamp": "2026-10-16T19:03:40.734Z"
-  },
-  {
-    "match": "ABB vs Real Potosí",
-    "league": "División Profesional",
-    "tier": "AVISO",
-    "probability": 0.540318130705371,
-    "minute": 76,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      10
-    ],
-    "timestamp": "2026-10-16T21:03:26.373Z",
-    "alertTimestamp": "2026-10-16T19:03:40.734Z"
-  },
-  {
-    "match": "Chaves vs Os Marialvas",
-    "league": "Copa de Portugal - Tercera Ronda",
-    "tier": "AVISO",
-    "probability": 0.5395122052057476,
-    "minute": 76,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      14,
-      70
-    ],
-    "timestamp": "2026-10-16T21:03:26.572Z",
-    "alertTimestamp": "2026-10-16T19:03:40.734Z"
-  },
-  {
     "match": "Alcorcón vs Huesca",
     "league": "Primera División RFEF",
     "tier": "AVISO",
@@ -22490,5 +22412,99 @@
     ],
     "timestamp": "2026-12-02T19:02:59.529Z",
     "alertTimestamp": "2026-12-02T17:02:56.933Z"
+  },
+  {
+    "match": "Ceuta vs Cádiz",
+    "league": "Copa del Rey - Segunda Ronda",
+    "tier": "AVISO",
+    "probability": 0.8670638518673858,
+    "minute": 22,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-2",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido abierto temprano, marcador ajustado y buena actividad en remates a puerta.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      20,
+      76,
+      119
+    ],
+    "timestamp": "2026-12-03T14:49:12.979Z",
+    "alertTimestamp": "2026-12-02T17:32:59.126Z"
+  },
+  {
+    "match": "Teuta Durres vs Vllaznia",
+    "league": "Abissnet Superiore",
+    "tier": "AVISO",
+    "probability": 0.8302190031918271,
+    "minute": 21,
+    "scoreAtAlert": "1-0",
+    "finalScore": "2-0",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 21 con empate a cero, tiempo suficiente y alta probabilidad estimada de gol.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      45,
+      70
+    ],
+    "timestamp": "2026-12-03T14:49:13.109Z",
+    "alertTimestamp": "2026-12-02T17:32:59.126Z"
+  },
+  {
+    "match": "El Salvador (F) vs Costa Rica (F)",
+    "league": "Campeonato CONCACAF W - Repesca",
+    "tier": "AVISO",
+    "probability": 0.8929225504376094,
+    "minute": 23,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-1",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Alta probabilidad estimada por el modelo en la primera mitad sin factores adversos.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      11,
+      96,
+      121
+    ],
+    "timestamp": "2026-12-03T14:49:13.239Z",
+    "alertTimestamp": "2026-12-02T18:02:58.115Z"
+  },
+  {
+    "match": "Petrojet vs Abo Qir Semad",
+    "league": "Copa de la Liga",
+    "tier": "AVISO",
+    "probability": 0.8895753788939006,
+    "minute": 24,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-2",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado en fase temprana con alta probabilidad de gol segun el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      70,
+      94
+    ],
+    "timestamp": "2026-12-03T14:49:13.353Z",
+    "alertTimestamp": "2026-12-02T18:02:58.115Z"
   }
 ]
