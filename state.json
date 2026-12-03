@@ -1,25 +1,5 @@
 {
   "alertedMatches": {
-    "4898276_AVISO": {
-      "timestamp": 1796312349264,
-      "minute": 20,
-      "tier": "AVISO"
-    },
-    "4900111_AVISO": {
-      "timestamp": 1796314751000,
-      "minute": 21,
-      "tier": "AVISO"
-    },
-    "4903469_AVISO": {
-      "timestamp": 1796314751000,
-      "minute": 63,
-      "tier": "AVISO"
-    },
-    "4789412_AVISO": {
-      "timestamp": 1796314751000,
-      "minute": 76,
-      "tier": "AVISO"
-    },
     "4892445_AVISO": {
       "timestamp": 1796315359473,
       "minute": 26,
@@ -34,13 +14,23 @@
       "timestamp": 1796320165019,
       "minute": 20,
       "tier": "AVISO"
+    },
+    "4789419_AVISO": {
+      "timestamp": 1796323747590,
+      "minute": 60,
+      "tier": "AVISO"
+    },
+    "4820991_AVISO": {
+      "timestamp": 1796325556580,
+      "minute": 61,
+      "tier": "AVISO"
     }
   },
   "counters": {
-    "total": 11827,
-    "verified": 11800,
-    "withGoalTimeline": 8677,
+    "total": 11792,
+    "verified": 11770,
+    "withGoalTimeline": 8657,
     "modelVersion": 5
   },
-  "lastUpdated": "2026-12-03T18:39:05.603Z"
+  "lastUpdated": "2026-12-03T19:29:04.923Z"
 }

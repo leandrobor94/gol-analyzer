@@ -1,48 +1,5 @@
 [
   {
-    "match": "Peterhead vs Cove Rangers",
-    "league": "League One Escocia",
-    "tier": "AVISO",
-    "probability": 0.6685040743606473,
-    "minute": 60,
-    "scoreAtAlert": "2-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido con marcador ajustado y xG estimado, sin evidencia clara de esterilidad.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      53,
-      78
-    ],
-    "timestamp": "2026-10-17T15:57:56.095Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
-    "match": "Radnik Bijeljina vs FK Sarajevo",
-    "league": "Premier League",
-    "tier": "AVISO",
-    "probability": 0.6461166045462536,
-    "minute": 60,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido con marcador ajustado y xG estimado, no hay razón concreta para rechazar la alerta.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-17T15:57:57.750Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
     "match": "Manchester City vs Ipswich",
     "league": "Premier League",
     "tier": "AVISO",
@@ -22505,5 +22462,51 @@
     ],
     "timestamp": "2026-12-03T18:09:05.093Z",
     "alertTimestamp": "2026-12-03T16:09:04.705Z"
+  },
+  {
+    "match": "Al Hilal Riyadh vs Diriyah",
+    "league": "Liga Profesional Saudí",
+    "tier": "AVISO",
+    "probability": 0.6239897473011804,
+    "minute": 60,
+    "scoreAtAlert": "3-0",
+    "finalScore": "3-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Superioridad local evidente con alto volumen de llegadas y ocasiones claras.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      39,
+      52,
+      69
+    ],
+    "timestamp": "2026-12-03T19:29:04.617Z",
+    "alertTimestamp": "2026-12-03T17:39:05.180Z"
+  },
+  {
+    "match": "Af Elbasani vs KF Tirana",
+    "league": "Abissnet Superiore",
+    "tier": "AVISO",
+    "probability": 0.8357107879370975,
+    "minute": 20,
+    "scoreAtAlert": "0-1",
+    "finalScore": "0-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido en empate temprano con alta probabilidad de gol segun el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      79
+    ],
+    "timestamp": "2026-12-03T19:29:04.651Z",
+    "alertTimestamp": "2026-12-03T17:39:05.180Z"
   }
 ]
