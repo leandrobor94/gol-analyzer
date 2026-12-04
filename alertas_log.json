@@ -1,128 +1,5 @@
 [
   {
-    "match": "Petrolul Ploiesti vs Sepsi",
-    "league": "Liga1",
-    "tier": "AVISO",
-    "probability": 0.5378820660922621,
-    "minute": 76,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      26,
-      34
-    ],
-    "timestamp": "2026-10-17T16:17:56.230Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
-    "match": "CD Lugo vs RC Deportivo B",
-    "league": "Primera División RFEF",
-    "tier": "AVISO",
-    "probability": 0.7032357828338442,
-    "minute": 60,
-    "scoreAtAlert": "2-0",
-    "finalScore": "3-0",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido con marcador ajustado y xG estimado, sin evidencia de juego estéril.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-17T16:27:54.849Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
-    "match": "Kwara United vs Abia Warriors",
-    "league": "NPFL - Temporada Regular",
-    "tier": "AVISO",
-    "probability": 0.8919957106769264,
-    "minute": 24,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido en curso, marcador 0-0, alta probabilidad de gol según el modelo.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-17T16:57:51.958Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
-    "match": "Toluca Sub21 vs Atlético San Luis Sub21",
-    "league": "Liga MX Sub21 - Apertura",
-    "tier": "AVISO",
-    "probability": 0.6496761337221951,
-    "minute": 61,
-    "scoreAtAlert": "3-1",
-    "finalScore": "4-1",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Aunque el xG es estimado, el alto número de tiros a puerta del visitante sugiere peligro.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-17T16:57:52.201Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
-    "match": "Portugalete vs Eibar B",
-    "league": "Segunda RFEF",
-    "tier": "AVISO",
-    "probability": 0.6337288651524018,
-    "minute": 60,
-    "scoreAtAlert": "0-0",
-    "finalScore": "0-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido 0-0, xG estimado no fiable, pero 2 tiros a puerta locales sugieren actividad.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-17T16:57:52.464Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
-    "match": "Austria Lustenau vs LASK Linz",
-    "league": "Bundesliga",
-    "tier": "AVISO",
-    "probability": 0.6246337378013302,
-    "minute": 62,
-    "scoreAtAlert": "0-3",
-    "finalScore": "0-4",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": null,
-    "goalMinutes": [
-      56,
-      64,
-      88,
-      94
-    ],
-    "timestamp": "2026-10-17T16:57:52.928Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
     "match": "Doma United vs Kun Khalifat",
     "league": "NPFL - Temporada Regular",
     "tier": "AVISO",
@@ -22509,6 +22386,145 @@
       77
     ],
     "timestamp": "2026-12-04T21:23:23.480Z",
+    "alertTimestamp": "2026-12-04T20:33:36.598Z"
+  },
+  {
+    "match": "Zaglebie Lubin vs Wisła Cracovia",
+    "league": "Ekstraklasa",
+    "tier": "AVISO",
+    "probability": 0.5090496856826766,
+    "minute": 76,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con marcador ajustado y tiempo suficiente para cambios.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      7
+    ],
+    "timestamp": "2026-12-04T21:33:44.395Z",
+    "alertTimestamp": "2026-12-04T20:33:36.598Z"
+  },
+  {
+    "match": "Vitesse vs VVV-Venlo",
+    "league": "Eerste Divisie",
+    "tier": "AVISO",
+    "probability": 0.5284083518595832,
+    "minute": 76,
+    "scoreAtAlert": "0-1",
+    "finalScore": "2-3",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con marcador ajustado y alta probabilidad del modelo en los minutos finales.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      8,
+      61,
+      70,
+      76,
+      86
+    ],
+    "timestamp": "2026-12-04T21:43:21.167Z",
+    "alertTimestamp": "2026-12-04T20:33:36.598Z"
+  },
+  {
+    "match": "Lincoln Red Imps vs Glacis United",
+    "league": "Premier Division",
+    "tier": "AVISO",
+    "probability": 0.5791241615045931,
+    "minute": 76,
+    "scoreAtAlert": "2-0",
+    "finalScore": "2-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Probabilidad alta del modelo y tiempo suficiente para cambios en el marcador.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-04T21:53:18.709Z",
+    "alertTimestamp": "2026-12-04T20:33:36.598Z"
+  },
+  {
+    "match": "Fica vs Tempete",
+    "league": "Ligue Haitienne",
+    "tier": "AVISO",
+    "probability": 0.5809582629856416,
+    "minute": 76,
+    "scoreAtAlert": "1-2",
+    "finalScore": "1-2",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido abierto con marcador ajustado y alta probabilidad modelada de goles restantes.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-04T22:03:17.625Z",
+    "alertTimestamp": "2026-12-04T20:33:36.598Z"
+  },
+  {
+    "match": "Alavés vs RCD Espanyol",
+    "league": "LaLiga",
+    "tier": "AVISO",
+    "probability": 0.5183149595662595,
+    "minute": 76,
+    "scoreAtAlert": "1-2",
+    "finalScore": "2-2",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado a falta de 17 minutos con alta probabilidad de gol del modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      11,
+      43,
+      76,
+      94
+    ],
+    "timestamp": "2026-12-04T22:13:17.241Z",
+    "alertTimestamp": "2026-12-04T20:33:36.598Z"
+  },
+  {
+    "match": "Sporting CP vs Maritimo",
+    "league": "Primeira Liga",
+    "tier": "AVISO",
+    "probability": 0.6369379710602888,
+    "minute": 61,
+    "scoreAtAlert": "3-2",
+    "finalScore": "3-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Local perdiendo en casa con superioridad ofensiva y expulsion rival, alta probabilidad de gol.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      21,
+      35,
+      46,
+      54,
+      60
+    ],
+    "timestamp": "2026-12-04T22:23:17.317Z",
     "alertTimestamp": "2026-12-04T20:33:36.598Z"
   }
 ]
