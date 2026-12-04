@@ -1,28 +1,5 @@
 [
   {
-    "match": "Doma United vs Kun Khalifat",
-    "league": "NPFL - Temporada Regular",
-    "tier": "AVISO",
-    "probability": 0.8816780323326331,
-    "minute": 24,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado sin goles, xG estimado bajo, pero sin razones concretas para rechazar.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      54,
-      58
-    ],
-    "timestamp": "2026-10-17T17:07:51.483Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
     "match": "Heart of Lions vs Berekum Chelsea",
     "league": "Premier League",
     "tier": "AVISO",
@@ -22525,6 +22502,31 @@
       60
     ],
     "timestamp": "2026-12-04T22:23:17.317Z",
+    "alertTimestamp": "2026-12-04T20:33:36.598Z"
+  },
+  {
+    "match": "Olimpia vs CS San Lorenzo",
+    "league": "Copa de Primera - Clausura",
+    "tier": "AVISO",
+    "probability": 0.880376578795015,
+    "minute": 23,
+    "scoreAtAlert": "3-1",
+    "finalScore": "3-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado y temprano con volumen de juego ofensivo aceptable.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      65,
+      79,
+      81,
+      92
+    ],
+    "timestamp": "2026-12-04T22:33:18.423Z",
     "alertTimestamp": "2026-12-04T20:33:36.598Z"
   }
 ]
