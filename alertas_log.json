@@ -1,31 +1,5 @@
 [
   {
-    "match": "Manchester City vs Ipswich",
-    "league": "Premier League",
-    "tier": "AVISO",
-    "probability": 0.567515734548753,
-    "minute": 78,
-    "scoreAtAlert": "3-1",
-    "finalScore": "3-2",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido abierto con goles, xG estimado no es factor decisivo.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      19,
-      21,
-      34,
-      69,
-      90
-    ],
-    "timestamp": "2026-10-17T16:08:10.121Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
     "match": "Brentford vs Liverpool",
     "league": "Premier League",
     "tier": "AVISO",
@@ -22508,5 +22482,29 @@
     ],
     "timestamp": "2026-12-03T19:29:04.651Z",
     "alertTimestamp": "2026-12-03T17:39:05.180Z"
+  },
+  {
+    "match": "CS Universitatea Craiova vs Dinamo Bucuresti",
+    "league": "Copa rumana",
+    "tier": "AVISO",
+    "probability": 0.6261415967080843,
+    "minute": 61,
+    "scoreAtAlert": "1-0",
+    "finalScore": "3-0",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido abierto en copa con alta media goleadora de liga y margen estrecho.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      22,
+      76,
+      86
+    ],
+    "timestamp": "2026-12-04T00:30:25.916Z",
+    "alertTimestamp": "2026-12-03T18:09:04.793Z"
   }
 ]
