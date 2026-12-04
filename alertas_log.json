@@ -1,49 +1,5 @@
 [
   {
-    "match": "Brentford vs Liverpool",
-    "league": "Premier League",
-    "tier": "AVISO",
-    "probability": 0.7085673215402769,
-    "minute": 61,
-    "scoreAtAlert": "1-2",
-    "finalScore": "1-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido con un gol de diferencia, un expulsado y xG estimado. Aún hay urgencia.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      44,
-      62,
-      70
-    ],
-    "timestamp": "2026-10-17T16:08:11.919Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
-    "match": "Villarreal CF vs Elche CF",
-    "league": "LaLiga",
-    "tier": "AVISO",
-    "probability": 0.6615229134124369,
-    "minute": 64,
-    "scoreAtAlert": "0-0",
-    "finalScore": "0-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado sin goles, Villarreal con muchas ocasiones claras y tiros a puerta.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-17T16:17:56.199Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
     "match": "Petrolul Ploiesti vs Sepsi",
     "league": "Liga1",
     "tier": "AVISO",
@@ -22506,5 +22462,53 @@
     ],
     "timestamp": "2026-12-04T00:30:25.916Z",
     "alertTimestamp": "2026-12-03T18:09:04.793Z"
+  },
+  {
+    "match": "Stal Mielec vs Arka Gdynia",
+    "league": "I Liga",
+    "tier": "AVISO",
+    "probability": 0.5091915617508422,
+    "minute": 76,
+    "scoreAtAlert": "2-2",
+    "finalScore": "2-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado a falta de 17 minutos con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      41,
+      46,
+      78,
+      84
+    ],
+    "timestamp": "2026-12-04T21:23:23.286Z",
+    "alertTimestamp": "2026-12-04T20:33:36.598Z"
+  },
+  {
+    "match": "Wimborne Town vs Bradford",
+    "league": "FA Cup - Segunda Ronda",
+    "tier": "AVISO",
+    "probability": 0.4998166979674418,
+    "minute": 76,
+    "scoreAtAlert": "0-2",
+    "finalScore": "0-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido abierto con alta superioridad visitante y ocasiones claras de gol, marcador ajustado.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      46,
+      77
+    ],
+    "timestamp": "2026-12-04T21:23:23.480Z",
+    "alertTimestamp": "2026-12-04T20:33:36.598Z"
   }
 ]
