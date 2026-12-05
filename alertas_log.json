@@ -1,117 +1,5 @@
 [
   {
-    "match": "Estrasburgo vs PSG",
-    "league": "Ligue 1",
-    "tier": "AVISO",
-    "probability": 0.8762992842373599,
-    "minute": 23,
-    "scoreAtAlert": "1-3",
-    "finalScore": "1-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido con goles, marcador ajustado, y PSG con una gran ocasión. No hay razón para rechazar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      17,
-      77,
-      85,
-      93
-    ],
-    "timestamp": "2026-10-17T17:17:52.251Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
-    "match": "FC Ajka vs Bvsc-Zuglo",
-    "league": "NB II - Regular Season",
-    "tier": "AVISO",
-    "probability": 0.5521429771964472,
-    "minute": 79,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-2",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      19,
-      21,
-      53
-    ],
-    "timestamp": "2026-10-17T17:17:52.323Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
-    "match": "Sanat Naft Abadan vs Aluminium Arak",
-    "league": "Persian Gulf Pro League",
-    "tier": "AVISO",
-    "probability": 0.8869700432608167,
-    "minute": 26,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido no resuelto, liga de bajo scoring pero con gol ya. No hay datos de xG reales.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      17,
-      56,
-      82
-    ],
-    "timestamp": "2026-10-17T17:37:58.676Z",
-    "alertTimestamp": "2026-10-17T15:38:24.641Z"
-  },
-  {
-    "match": "Magallanes vs San Luis de Quillota",
-    "league": "Liga de Ascenso",
-    "tier": "AVISO",
-    "probability": 0.6427915485155521,
-    "minute": 61,
-    "scoreAtAlert": "0-0",
-    "finalScore": "0-1",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado sin goles, un equipo con 10 jugadores y remates a puerta. Alta probabilidad de gol.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      92
-    ],
-    "timestamp": "2026-10-17T17:37:58.762Z",
-    "alertTimestamp": "2026-10-17T15:38:24.641Z"
-  },
-  {
-    "match": "NEOM SC vs Al Ettifaq",
-    "league": "Liga Profesional Saudí",
-    "tier": "AVISO",
-    "probability": 0.6502809444527535,
-    "minute": 60,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado sin goles, xG estimado alto para el equipo local, y 30 minutos restantes.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      82
-    ],
-    "timestamp": "2026-10-17T17:37:58.833Z",
-    "alertTimestamp": "2026-10-17T15:48:11.886Z"
-  },
-  {
     "match": "Al Naft vs Zakho",
     "league": "Liga Iraquí",
     "tier": "AVISO",
@@ -22543,6 +22431,122 @@
       94
     ],
     "timestamp": "2026-12-05T20:59:12.294Z",
+    "alertTimestamp": "2026-12-05T20:09:16.252Z"
+  },
+  {
+    "match": "Maghreb Fès vs Al Hilal Omdurman",
+    "league": "CAF Champions League - Fase de grupos",
+    "tier": "AVISO",
+    "probability": 0.6694885026506765,
+    "minute": 62,
+    "scoreAtAlert": "2-2",
+    "finalScore": "2-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con ventaja corta y buena produccion ofensiva local.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      12,
+      16,
+      37,
+      59
+    ],
+    "timestamp": "2026-12-05T21:09:13.942Z",
+    "alertTimestamp": "2026-12-05T20:09:16.252Z"
+  },
+  {
+    "match": "AZ Alkmaar vs PSV Eindhoven",
+    "league": "Eredivisie",
+    "tier": "AVISO",
+    "probability": 0.6538105730261112,
+    "minute": 62,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-2",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido abierto con AZ perdiendo por la mínima y buscando el empate activamente.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      9,
+      91,
+      98
+    ],
+    "timestamp": "2026-12-05T21:19:14.369Z",
+    "alertTimestamp": "2026-12-05T20:09:16.252Z"
+  },
+  {
+    "match": "Lens vs Le Havre",
+    "league": "Ligue 1",
+    "tier": "AVISO",
+    "probability": 0.49876878803580527,
+    "minute": 77,
+    "scoreAtAlert": "0-1",
+    "finalScore": "0-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Local domina con 2.03 xG, 13 toques en área y busca el empate desesperadamente.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      10
+    ],
+    "timestamp": "2026-12-05T21:39:29.369Z",
+    "alertTimestamp": "2026-12-05T20:09:16.252Z"
+  },
+  {
+    "match": "Estados Unidos (F) vs Mexico (F)",
+    "league": "Campeonato CONCACAF W - 3er puesto",
+    "tier": "AVISO",
+    "probability": 0.6893135423355297,
+    "minute": 60,
+    "scoreAtAlert": "3-1",
+    "finalScore": "3-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Empate avanzado en partido competitivo con alto volumen ofensivo y tiros a puerta.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      9,
+      28,
+      73,
+      78
+    ],
+    "timestamp": "2026-12-05T21:59:11.338Z",
+    "alertTimestamp": "2026-12-05T20:09:16.252Z"
+  },
+  {
+    "match": "Cartagena vs Hércules",
+    "league": "Primera División RFEF",
+    "tier": "AVISO",
+    "probability": 0.8424910252101702,
+    "minute": 22,
+    "scoreAtAlert": "2-0",
+    "finalScore": "3-0",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 22 con empate sin goles, partido abierto y temprano para descartar emociones.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-05T21:59:11.400Z",
     "alertTimestamp": "2026-12-05T20:09:16.252Z"
   }
 ]
