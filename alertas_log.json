@@ -1,37 +1,5 @@
 [
   {
-    "match": "Tiszakecske vs Csakvari TK",
-    "league": "NB II - Regular Season",
-    "tier": "AVISO",
-    "probability": 0.6000692025732428,
-    "minute": 77,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      14
-    ],
-    "timestamp": "2026-10-17T17:07:51.580Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
-    "match": "Awassa Kenema vs Ethiopian Insurance",
-    "league": "Premier League",
-    "tier": "AVISO",
-    "probability": 0.5461304908723571,
-    "minute": 77,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": null,
-    "goalMinutes": [],
-    "timestamp": "2026-10-17T17:07:51.735Z",
-    "alertTimestamp": "2026-10-17T15:18:05.425Z"
-  },
-  {
     "match": "Estrasburgo vs PSG",
     "league": "Ligue 1",
     "tier": "AVISO",
@@ -22528,5 +22496,53 @@
     ],
     "timestamp": "2026-12-05T00:53:16.735Z",
     "alertTimestamp": "2026-12-04T23:03:15.966Z"
+  },
+  {
+    "match": "Mons Calpe vs St Joseph's",
+    "league": "Premier Division",
+    "tier": "AVISO",
+    "probability": 0.4985368683937082,
+    "minute": 80,
+    "scoreAtAlert": "0-2",
+    "finalScore": "0-2",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado a cero en recta final, probabilidad alta de gol segun el modelo estadistico.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-05T20:29:12.836Z",
+    "alertTimestamp": "2026-12-05T20:09:16.252Z"
+  },
+  {
+    "match": "Manta vs Mushuc Runa",
+    "league": "Liga Pro - Hexagonal del Descenso",
+    "tier": "AVISO",
+    "probability": 0.49135439681796894,
+    "minute": 79,
+    "scoreAtAlert": "3-3",
+    "finalScore": "3-4",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido muy abierto con 5 goles, llegadas constantes y alta probabilidad de otro gol.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      21,
+      25,
+      30,
+      66,
+      73,
+      88,
+      94
+    ],
+    "timestamp": "2026-12-05T20:59:12.294Z",
+    "alertTimestamp": "2026-12-05T20:09:16.252Z"
   }
 ]
