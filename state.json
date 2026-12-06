@@ -41,16 +41,21 @@
       "tier": "AVISO"
     },
     "4905756_AVISO": {
-      "timestamp": 1796593182975,
-      "minute": 23,
+      "timestamp": 1796597379648,
+      "minute": 78,
+      "tier": "AVISO"
+    },
+    "4902855_AVISO": {
+      "timestamp": 1796595580436,
+      "minute": 20,
       "tier": "AVISO"
     }
   },
   "counters": {
-    "total": 10948,
-    "verified": 10926,
-    "withGoalTimeline": 8110,
+    "total": 10951,
+    "verified": 10933,
+    "withGoalTimeline": 8115,
     "modelVersion": 5
   },
-  "lastUpdated": "2026-12-06T21:59:41.340Z"
+  "lastUpdated": "2026-12-06T22:59:40.117Z"
 }
