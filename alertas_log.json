@@ -1,120 +1,5 @@
 [
   {
-    "match": "Spartak Trnava vs Slovan Bratislava",
-    "league": "Niké liga",
-    "tier": "AVISO",
-    "probability": 0.528583336438069,
-    "minute": 76,
-    "scoreAtAlert": "0-3",
-    "finalScore": "0-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      19,
-      34,
-      80
-    ],
-    "timestamp": "2026-10-17T17:57:51.115Z",
-    "alertTimestamp": "2026-10-17T16:08:08.408Z"
-  },
-  {
-    "match": "Fenerbahce vs Alanyaspor",
-    "league": "Superliga",
-    "tier": "AVISO",
-    "probability": 0.527339691496931,
-    "minute": 77,
-    "scoreAtAlert": "2-0",
-    "finalScore": "3-0",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      40,
-      71,
-      87
-    ],
-    "timestamp": "2026-10-17T17:57:51.483Z",
-    "alertTimestamp": "2026-10-17T16:08:08.408Z"
-  },
-  {
-    "match": "Star Sport Academy vs RSB Berkane",
-    "league": "CAF Champions League - Clasificación",
-    "tier": "AVISO",
-    "probability": 0.8952519273233351,
-    "minute": 23,
-    "scoreAtAlert": "0-2",
-    "finalScore": "0-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      14,
-      45
-    ],
-    "timestamp": "2026-10-17T18:07:53.839Z",
-    "alertTimestamp": "2026-10-17T16:08:08.408Z"
-  },
-  {
-    "match": "Orduspor 1967 vs Karadeniz Eregli",
-    "league": "3. Lig",
-    "tier": "AVISO",
-    "probability": 0.8954692760671159,
-    "minute": 24,
-    "scoreAtAlert": "1-2",
-    "finalScore": "1-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido con alta probabilidad de gol según el modelo, sin datos que contradigan.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      11,
-      43,
-      47
-    ],
-    "timestamp": "2026-10-17T18:07:53.867Z",
-    "alertTimestamp": "2026-10-17T16:08:08.408Z"
-  },
-  {
-    "match": "Menemen Belediye vs Guzide Gebzespor",
-    "league": "2. Lig",
-    "tier": "AVISO",
-    "probability": 0.8910524922138195,
-    "minute": 26,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      26
-    ],
-    "timestamp": "2026-10-17T18:07:53.934Z",
-    "alertTimestamp": "2026-10-17T16:08:08.408Z"
-  },
-  {
-    "match": "Bnei Sakhnin vs Hapoel Petah Tikva",
-    "league": "Premier League",
-    "tier": "AVISO",
-    "probability": 0.8977905480427206,
-    "minute": 23,
-    "scoreAtAlert": "2-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      30,
-      74
-    ],
-    "timestamp": "2026-10-17T18:17:51.781Z",
-    "alertTimestamp": "2026-10-17T16:17:56.035Z"
-  },
-  {
     "match": "Bayern Munich vs RB Leipzig",
     "league": "Bundesliga",
     "tier": "AVISO",
@@ -22571,5 +22456,138 @@
     ],
     "timestamp": "2026-12-06T20:09:46.225Z",
     "alertTimestamp": "2026-12-05T23:39:10.442Z"
+  },
+  {
+    "match": "Real Hope FA vs Racing Des Gônaïves",
+    "league": "Ligue Haitienne",
+    "tier": "AVISO",
+    "probability": 0.5500908000752464,
+    "minute": 78,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado a 15 del final con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-06T21:49:40.808Z",
+    "alertTimestamp": "2026-12-06T20:29:43.354Z"
+  },
+  {
+    "match": "Ouanaminthe vs AS Capoise",
+    "league": "Ligue Haitienne",
+    "tier": "AVISO",
+    "probability": 0.8874805555790307,
+    "minute": 25,
+    "scoreAtAlert": "0-1",
+    "finalScore": "0-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con ventaja minima en el minuto 25, alta probabilidad segun el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-06T21:59:38.837Z",
+    "alertTimestamp": "2026-12-06T20:09:44.917Z"
+  },
+  {
+    "match": "Tru-Juice FC vs Arnett Gardens",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8745465047633701,
+    "minute": 20,
+    "scoreAtAlert": "2-0",
+    "finalScore": "2-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido en empate temprano con alta probabilidad estimada de gol por el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-06T21:59:39.205Z",
+    "alertTimestamp": "2026-12-06T20:09:44.917Z"
+  },
+  {
+    "match": "Always Ready vs GV San Jose",
+    "league": "División Profesional",
+    "tier": "AVISO",
+    "probability": 0.8574134716853206,
+    "minute": 20,
+    "scoreAtAlert": "4-0",
+    "finalScore": "5-0",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 20 con alta probabilidad segun el modelo, sin razones de peso para rechazar.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      41,
+      62,
+      75,
+      90,
+      92
+    ],
+    "timestamp": "2026-12-06T21:59:39.369Z",
+    "alertTimestamp": "2026-12-06T20:09:44.917Z"
+  },
+  {
+    "match": "Girona FC vs Real Valladolid",
+    "league": "LaLiga 2",
+    "tier": "AVISO",
+    "probability": 0.8502177081991671,
+    "minute": 20,
+    "scoreAtAlert": "2-0",
+    "finalScore": "2-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado en fase inicial, con alta probabilidad de gol según el modelo estadístico.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      50,
+      88
+    ],
+    "timestamp": "2026-12-06T21:59:39.530Z",
+    "alertTimestamp": "2026-12-06T20:09:44.917Z"
+  },
+  {
+    "match": "Mafra vs Atletico Clube Portugal",
+    "league": "Liga 3 - Grupo B",
+    "tier": "AVISO",
+    "probability": 0.825832734210386,
+    "minute": 20,
+    "scoreAtAlert": "1-1",
+    "finalScore": "2-1",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido en fase temprana con empate a cero y estadísticas normales. Se mantiene la alerta del modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      43,
+      69,
+      93
+    ],
+    "timestamp": "2026-12-06T21:59:40.493Z",
+    "alertTimestamp": "2026-12-06T20:09:44.917Z"
   }
 ]
