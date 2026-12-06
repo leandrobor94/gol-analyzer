@@ -1,27 +1,5 @@
 [
   {
-    "match": "AFAD-Plateau vs CS Sfaxien",
-    "league": "CAF Confederation Cup - Clasificación",
-    "tier": "AVISO",
-    "probability": 0.9044584637715252,
-    "minute": 20,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido igualado, sin goles y con alta probabilidad de gol según el modelo.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      51
-    ],
-    "timestamp": "2026-10-17T17:57:50.816Z",
-    "alertTimestamp": "2026-10-17T16:08:08.408Z"
-  },
-  {
     "match": "Spartak Trnava vs Slovan Bratislava",
     "league": "Niké liga",
     "tier": "AVISO",
@@ -22568,5 +22546,30 @@
     ],
     "timestamp": "2026-12-05T23:09:11.177Z",
     "alertTimestamp": "2026-12-05T21:09:13.571Z"
+  },
+  {
+    "match": "Jamaica (F) vs Canada (F)",
+    "league": "Campeonato CONCACAF W - Final",
+    "tier": "AVISO",
+    "probability": 0.6800520840694946,
+    "minute": 62,
+    "scoreAtAlert": "0-2",
+    "finalScore": "1-3",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con alta probabilidad de gol segun el modelo y buena media de la liga.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      31,
+      49,
+      86,
+      87
+    ],
+    "timestamp": "2026-12-06T20:09:46.225Z",
+    "alertTimestamp": "2026-12-05T23:39:10.442Z"
   }
 ]
