@@ -1,23 +1,5 @@
 [
   {
-    "match": "El Nacional vs Deportivo Santo Domingo",
-    "league": "Serie B - Fase de grupos - Grupo Descenso",
-    "tier": "AVISO",
-    "probability": 0.5589426536904999,
-    "minute": 78,
-    "scoreAtAlert": "1-2",
-    "finalScore": "1-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      27,
-      59
-    ],
-    "timestamp": "2026-10-17T18:28:00.058Z",
-    "alertTimestamp": "2026-10-17T16:37:55.909Z"
-  },
-  {
     "match": "Lokomotiv Moscu vs Krasnodar",
     "league": "Premier Liga",
     "tier": "AVISO",
@@ -22596,5 +22578,25 @@
     ],
     "timestamp": "2026-12-06T22:29:40.110Z",
     "alertTimestamp": "2026-12-06T20:39:41.840Z"
+  },
+  {
+    "match": "Independiente San Vicente vs CD Olimpico Litoral",
+    "league": "Liga de Ascenso - Semifinales",
+    "tier": "AVISO",
+    "probability": 0.8929225504376094,
+    "minute": 23,
+    "scoreAtAlert": "2-1",
+    "finalScore": "2-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido en fase temprana con marcador abierto y alta probabilidad estimada de gol.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-06T23:19:40.718Z",
+    "alertTimestamp": "2026-12-06T21:19:42.435Z"
   }
 ]
