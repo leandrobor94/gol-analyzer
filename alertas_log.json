@@ -1,60 +1,5 @@
 [
   {
-    "match": "Lokomotiv Moscu vs Krasnodar",
-    "league": "Premier Liga",
-    "tier": "AVISO",
-    "probability": 0.5635415746236888,
-    "minute": 77,
-    "scoreAtAlert": "3-1",
-    "finalScore": "3-3",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido ajustado, alta probabilidad de gol en los últimos 15 minutos.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      5,
-      16,
-      71,
-      78,
-      86,
-      91
-    ],
-    "timestamp": "2026-10-17T18:28:00.099Z",
-    "alertTimestamp": "2026-10-17T16:37:55.909Z"
-  },
-  {
-    "match": "Real Betis vs FC Barcelona",
-    "league": "LaLiga",
-    "tier": "AVISO",
-    "probability": 0.885089964532643,
-    "minute": 26,
-    "scoreAtAlert": "2-5",
-    "finalScore": "2-5",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido en curso, marcador ajustado y sin razones claras para rechazar la alerta.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      10,
-      27,
-      41,
-      52,
-      53,
-      62,
-      81
-    ],
-    "timestamp": "2026-10-17T18:37:52.511Z",
-    "alertTimestamp": "2026-10-17T16:37:55.909Z"
-  },
-  {
     "match": "Génération Foot vs AS Pikine",
     "league": "Ligue 1",
     "tier": "AVISO",
@@ -22598,5 +22543,51 @@
     "goalMinutes": [],
     "timestamp": "2026-12-06T23:19:40.718Z",
     "alertTimestamp": "2026-12-06T21:19:42.435Z"
+  },
+  {
+    "match": "Atlanta vs Deportivo Madryn",
+    "league": "Primera Nacional - Reducido - Semifinales",
+    "tier": "AVISO",
+    "probability": 0.9023433178050496,
+    "minute": 20,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido en empate temprano con alta probabilidad ofensiva modelada.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      28,
+      61
+    ],
+    "timestamp": "2026-12-07T00:09:38.763Z",
+    "alertTimestamp": "2026-12-06T22:09:40.442Z"
+  },
+  {
+    "match": "Moca vs Vega Real",
+    "league": "Liga Dominicana de Fútbol - Final",
+    "tier": "AVISO",
+    "probability": 0.6262730753222875,
+    "minute": 63,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido de final con marcador ajustado y disparos al arco visitantes que justifican la alerta.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      22,
+      72
+    ],
+    "timestamp": "2026-12-07T00:09:38.916Z",
+    "alertTimestamp": "2026-12-06T22:09:40.442Z"
   }
 ]
