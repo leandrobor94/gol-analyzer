@@ -1,59 +1,5 @@
 [
   {
-    "match": "Génération Foot vs AS Pikine",
-    "league": "Ligue 1",
-    "tier": "AVISO",
-    "probability": 0.8804082192753654,
-    "minute": 23,
-    "scoreAtAlert": "2-0",
-    "finalScore": "3-0",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": null,
-    "goalMinutes": [],
-    "timestamp": "2026-10-17T18:37:52.575Z",
-    "alertTimestamp": "2026-10-17T16:37:55.909Z"
-  },
-  {
-    "match": "Extremadura UD vs Real Unión",
-    "league": "Primera División RFEF",
-    "tier": "AVISO",
-    "probability": 0.5157773290718043,
-    "minute": 76,
-    "scoreAtAlert": "2-2",
-    "finalScore": "2-2",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": null,
-    "goalMinutes": [],
-    "timestamp": "2026-10-17T18:47:51.159Z",
-    "alertTimestamp": "2026-10-17T16:47:52.538Z"
-  },
-  {
-    "match": "Old Boys vs Yverdon-Sport FC",
-    "league": "Copa Suiza - Tercera Ronda",
-    "tier": "AVISO",
-    "probability": 0.9029550421883841,
-    "minute": 23,
-    "scoreAtAlert": "1-2",
-    "finalScore": "1-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido 0-0, alta probabilidad de gol en los próximos 15 minutos según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      55,
-      67,
-      72
-    ],
-    "timestamp": "2026-10-17T18:57:50.536Z",
-    "alertTimestamp": "2026-10-17T17:07:51.216Z"
-  },
-  {
     "match": "Gorée vs ASC Linguère",
     "league": "Ligue 1",
     "tier": "AVISO",
@@ -22589,5 +22535,73 @@
     ],
     "timestamp": "2026-12-07T00:09:38.916Z",
     "alertTimestamp": "2026-12-06T22:09:40.442Z"
+  },
+  {
+    "match": "Independiente Medellín vs Atlético Nacional",
+    "league": "Liga BetPlay Dimayor - Cuadrangulares",
+    "tier": "AVISO",
+    "probability": 0.6682456051162718,
+    "minute": 63,
+    "scoreAtAlert": "1-0",
+    "finalScore": "2-0",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con expulsiones y llegadas del visitante, suficiente dinamica para mantener la alerta.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      23,
+      65
+    ],
+    "timestamp": "2026-12-08T01:41:17.209Z",
+    "alertTimestamp": "2026-12-06T23:39:38.593Z"
+  },
+  {
+    "match": "Tristan Suárez vs Colón",
+    "league": "Primera Nacional - Reducido - Semifinales",
+    "tier": "AVISO",
+    "probability": 0.8865807326849642,
+    "minute": 22,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-1",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado y temprano en semifinales, alta probabilidad de gol restante.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      28,
+      71
+    ],
+    "timestamp": "2026-12-08T01:41:17.840Z",
+    "alertTimestamp": "2026-12-06T23:59:37.798Z"
+  },
+  {
+    "match": "Diriangén FC vs Real Estelí FC",
+    "league": "Liga Primera - Semifinales",
+    "tier": "AVISO",
+    "probability": 0.8464168745553972,
+    "minute": 21,
+    "scoreAtAlert": "0-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado en semifinales con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      51
+    ],
+    "timestamp": "2026-12-08T01:41:17.957Z",
+    "alertTimestamp": "2026-12-06T23:59:37.798Z"
   }
 ]
