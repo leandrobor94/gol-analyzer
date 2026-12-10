@@ -1,58 +1,5 @@
 [
   {
-    "match": "Gorée vs ASC Linguère",
-    "league": "Ligue 1",
-    "tier": "AVISO",
-    "probability": 0.5802572129745951,
-    "minute": 77,
-    "scoreAtAlert": "1-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": null,
-    "goalMinutes": [],
-    "timestamp": "2026-10-17T18:57:50.917Z",
-    "alertTimestamp": "2026-10-17T17:17:52.072Z"
-  },
-  {
-    "match": "Iraq Sub17 vs Yemen U17",
-    "league": "GFF U17 Gulf Cup",
-    "tier": "AVISO",
-    "probability": 0.8851857301420508,
-    "minute": 26,
-    "scoreAtAlert": "0-2",
-    "finalScore": "0-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido igualado sin goles, con alta probabilidad de gol según el modelo.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      26,
-      50
-    ],
-    "timestamp": "2026-10-17T19:07:53.076Z",
-    "alertTimestamp": "2026-10-17T17:07:51.216Z"
-  },
-  {
-    "match": "Quwa Al Jawiya vs Al Karma",
-    "league": "Liga Iraquí",
-    "tier": "AVISO",
-    "probability": 0.6142916444675072,
-    "minute": 61,
-    "scoreAtAlert": "0-0",
-    "finalScore": "0-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": null,
-    "goalMinutes": [],
-    "timestamp": "2026-10-17T19:37:54.954Z",
-    "alertTimestamp": "2026-10-17T17:37:58.417Z"
-  },
-  {
     "match": "Juventus/Sp Youth vs Santo André/Sp Youth",
     "league": "Paulista U20 - Octavos de final",
     "tier": "AVISO",
@@ -22603,5 +22550,69 @@
     ],
     "timestamp": "2026-12-08T01:41:17.957Z",
     "alertTimestamp": "2026-12-06T23:59:37.798Z"
+  },
+  {
+    "match": "América de Cali vs Atlético Bucaramanga",
+    "league": "Liga BetPlay Dimayor - Cuadrangulares",
+    "tier": "AVISO",
+    "probability": 0.6694891126063756,
+    "minute": 60,
+    "scoreAtAlert": "0-1",
+    "finalScore": "1-2",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Local perdiendo con superioridad estadistica, llegadas claras y ventaja numerica.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      51,
+      81,
+      86
+    ],
+    "timestamp": "2026-12-10T02:42:12.478Z",
+    "alertTimestamp": "2026-12-09T01:21:49.510Z"
+  },
+  {
+    "match": "Sporting (F) vs Saprissa (F)",
+    "league": "Liga Promerica femenina - Semifinales",
+    "tier": "AVISO",
+    "probability": 0.8575313398065063,
+    "minute": 22,
+    "scoreAtAlert": "1-2",
+    "finalScore": "2-2",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido de semifinal en fase muy temprana con marcador abierto y tiempo suficiente para cambios.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-10T02:42:12.632Z",
+    "alertTimestamp": "2026-12-09T02:01:50.006Z"
+  },
+  {
+    "match": "Dimas (F) vs Alajuelense (F)",
+    "league": "Liga Promerica femenina - Semifinales",
+    "tier": "AVISO",
+    "probability": 0.8770270737413016,
+    "minute": 21,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-1",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con tarjeta roja temprana mantiene alta expectativa de gol.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-10T02:42:12.738Z",
+    "alertTimestamp": "2026-12-09T02:01:50.006Z"
   }
 ]
