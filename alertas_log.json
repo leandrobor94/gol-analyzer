@@ -1,116 +1,5 @@
 [
   {
-    "match": "Juventus/Sp Youth vs Santo André/Sp Youth",
-    "league": "Paulista U20 - Octavos de final",
-    "tier": "AVISO",
-    "probability": 0.6048956694696819,
-    "minute": 76,
-    "scoreAtAlert": "3-1",
-    "finalScore": "3-1",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": null,
-    "goalMinutes": [],
-    "timestamp": "2026-10-17T19:57:49.063Z",
-    "alertTimestamp": "2026-10-17T18:07:53.697Z"
-  },
-  {
-    "match": "Marruecos Sub17 (F) vs Nueva Zelanda Sub17 (F)",
-    "league": "Mundial Sub17 (F)",
-    "tier": "AVISO",
-    "probability": 0.6819321098949086,
-    "minute": 61,
-    "scoreAtAlert": "4-0",
-    "finalScore": "4-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      57,
-      70,
-      76,
-      82
-    ],
-    "timestamp": "2026-10-17T19:57:49.232Z",
-    "alertTimestamp": "2026-10-17T18:07:53.697Z"
-  },
-  {
-    "match": "Diriyah vs Al Taawoun",
-    "league": "Liga Profesional Saudí",
-    "tier": "AVISO",
-    "probability": 0.544407663083026,
-    "minute": 77,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      50,
-      65
-    ],
-    "timestamp": "2026-10-17T19:57:49.571Z",
-    "alertTimestamp": "2026-10-17T18:07:53.697Z"
-  },
-  {
-    "match": "Ibrachina/Sp Youth vs Capivariano/Sp Youth",
-    "league": "Paulista U20 - Octavos de final",
-    "tier": "AVISO",
-    "probability": 0.8409532565208749,
-    "minute": 20,
-    "scoreAtAlert": "0-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido de octavos de final, marcador ajustado y muchos minutos por delante.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-17T19:57:49.901Z",
-    "alertTimestamp": "2026-10-17T18:07:53.697Z"
-  },
-  {
-    "match": "Deportes Rancagua vs Malleco Unido",
-    "league": "Tercera División A",
-    "tier": "AVISO",
-    "probability": 0.8952519273233351,
-    "minute": 23,
-    "scoreAtAlert": "3-2",
-    "finalScore": "3-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      31,
-      41,
-      52,
-      59,
-      70
-    ],
-    "timestamp": "2026-10-18T00:58:54.742Z",
-    "alertTimestamp": "2026-10-17T18:07:53.697Z"
-  },
-  {
-    "match": "Petrolina vs Afogados",
-    "league": "Pernambucano",
-    "tier": "AVISO",
-    "probability": 0.7018974326529109,
-    "minute": 61,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      48
-    ],
-    "timestamp": "2026-10-18T00:58:55.192Z",
-    "alertTimestamp": "2026-10-17T18:07:53.697Z"
-  },
-  {
     "match": "Naval vs Chimbarongo",
     "league": "Tercera División A",
     "tier": "AVISO",
@@ -22614,5 +22503,135 @@
     "goalMinutes": [],
     "timestamp": "2026-12-10T02:42:12.738Z",
     "alertTimestamp": "2026-12-09T02:01:50.006Z"
+  },
+  {
+    "match": "Tishreen SC vs Foutoua",
+    "league": "Premier League siria",
+    "tier": "AVISO",
+    "probability": 0.8979904475023378,
+    "minute": 21,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 21 con empate a cero y buena probabilidad del modelo. Sin motivos para rechazar.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-11T14:01:24.884Z",
+    "alertTimestamp": "2026-12-11T12:01:21.465Z"
+  },
+  {
+    "match": "Al Karamah vs Al Taliya Hama",
+    "league": "Premier League siria",
+    "tier": "AVISO",
+    "probability": 0.8979904475023378,
+    "minute": 21,
+    "scoreAtAlert": "4-1",
+    "finalScore": "4-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 21, empate sin goles y alta probabilidad estimada por el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-11T14:01:25.054Z",
+    "alertTimestamp": "2026-12-11T12:01:21.465Z"
+  },
+  {
+    "match": "FC Shfaram vs Hapoel Bnei Ba'ana",
+    "league": "Division 4 - Regular Season",
+    "tier": "AVISO",
+    "probability": 0.8911551485210057,
+    "minute": 21,
+    "scoreAtAlert": "4-0",
+    "finalScore": "4-0",
+    "goalAfterAlert": false,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido temprano con ventaja minima y alta probabilidad modelada de gol.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      5,
+      52,
+      69,
+      92
+    ],
+    "timestamp": "2026-12-11T14:01:25.189Z",
+    "alertTimestamp": "2026-12-11T12:01:21.465Z"
+  },
+  {
+    "match": "Karkh SC vs Mina'a Basra",
+    "league": "Liga Iraquí",
+    "tier": "AVISO",
+    "probability": 0.8456591911757051,
+    "minute": 22,
+    "scoreAtAlert": "0-2",
+    "finalScore": "0-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido en fase temprana con marcador abierto y actividad ofensiva inicial normal.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      70,
+      83
+    ],
+    "timestamp": "2026-12-11T14:01:25.476Z",
+    "alertTimestamp": "2026-12-11T12:01:21.465Z"
+  },
+  {
+    "match": "Bnei Mejar vs Ahva Kfar Manda",
+    "league": "Division 4 - Regular Season",
+    "tier": "AVISO",
+    "probability": 0.8831551595787497,
+    "minute": 24,
+    "scoreAtAlert": "2-2",
+    "finalScore": "3-2",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido abierto en minuto 24 con alta probabilidad del modelo sin motivos de rechazo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-11T14:11:22.425Z",
+    "alertTimestamp": "2026-12-11T12:31:21.174Z"
+  },
+  {
+    "match": "FK Gabala vs FC Kapaz",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8519373905199983,
+    "minute": 21,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 21 con empate a cero y buena probabilidad del modelo. Sin motivos para rechazar.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      71
+    ],
+    "timestamp": "2026-12-11T14:21:30.410Z",
+    "alertTimestamp": "2026-12-11T12:31:21.174Z"
   }
 ]

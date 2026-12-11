@@ -46,8 +46,8 @@
       "tier": "AVISO"
     },
     "4886463_AVISO": {
-      "timestamp": 1796994085371,
-      "minute": 21,
+      "timestamp": 1796997684131,
+      "minute": 61,
       "tier": "AVISO"
     },
     "4902759_AVISO": {
@@ -59,13 +59,48 @@
       "timestamp": 1796995285618,
       "minute": 21,
       "tier": "AVISO"
+    },
+    "4908190_AVISO": {
+      "timestamp": 1796997091484,
+      "minute": 21,
+      "tier": "AVISO"
+    },
+    "4813748_AVISO": {
+      "timestamp": 1796997091484,
+      "minute": 20,
+      "tier": "AVISO"
+    },
+    "4905617_AVISO": {
+      "timestamp": 1796998889436,
+      "minute": 20,
+      "tier": "AVISO"
+    },
+    "4905607_AVISO": {
+      "timestamp": 1796998889436,
+      "minute": 21,
+      "tier": "AVISO"
+    },
+    "4906406_AVISO": {
+      "timestamp": 1796998889436,
+      "minute": 26,
+      "tier": "AVISO"
+    },
+    "4905608_AVISO": {
+      "timestamp": 1796998889436,
+      "minute": 24,
+      "tier": "AVISO"
+    },
+    "4905614_AVISO": {
+      "timestamp": 1796998889436,
+      "minute": 24,
+      "tier": "AVISO"
     }
   },
   "counters": {
-    "total": 10458,
-    "verified": 10411,
-    "withGoalTimeline": 7712,
+    "total": 10474,
+    "verified": 10428,
+    "withGoalTimeline": 7723,
     "modelVersion": 5
   },
-  "lastUpdated": "2026-12-11T13:21:27.001Z"
+  "lastUpdated": "2026-12-11T14:21:30.773Z"
 }
