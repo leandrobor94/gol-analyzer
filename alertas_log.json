@@ -1,107 +1,5 @@
 [
   {
-    "match": "Naval vs Chimbarongo",
-    "league": "Tercera División A",
-    "tier": "AVISO",
-    "probability": 0.5600187244204798,
-    "minute": 78,
-    "scoreAtAlert": "0-0",
-    "finalScore": "0-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": null,
-    "goalMinutes": [],
-    "timestamp": "2026-10-18T00:58:55.343Z",
-    "alertTimestamp": "2026-10-17T18:07:53.697Z"
-  },
-  {
-    "match": "Aguará vs Quintero Unido",
-    "league": "Tercera División A",
-    "tier": "AVISO",
-    "probability": 0.5600187244204798,
-    "minute": 78,
-    "scoreAtAlert": "0-0",
-    "finalScore": "1-1",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": null,
-    "goalMinutes": [],
-    "timestamp": "2026-10-18T00:58:55.655Z",
-    "alertTimestamp": "2026-10-17T18:07:53.697Z"
-  },
-  {
-    "match": "9 De Octubre vs Vinotinto del Ecuador FC",
-    "league": "Serie B - Fase de grupos - Grupo Ascenso",
-    "tier": "AVISO",
-    "probability": 0.6363627333759883,
-    "minute": 61,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      45
-    ],
-    "timestamp": "2026-10-18T00:58:56.780Z",
-    "alertTimestamp": "2026-10-17T18:07:53.697Z"
-  },
-  {
-    "match": "Cruz Azul Hidalgo vs Mineros De Zacatecas",
-    "league": "Liga de Expansión MX - Apertura",
-    "tier": "AVISO",
-    "probability": 0.5165341370000626,
-    "minute": 77,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      7,
-      42,
-      44
-    ],
-    "timestamp": "2026-10-18T00:58:57.089Z",
-    "alertTimestamp": "2026-10-17T18:07:53.697Z"
-  },
-  {
-    "match": "General Lamadrid vs Estrella del Sur",
-    "league": "Primera C Metropolitana - Repechaje descenso",
-    "tier": "AVISO",
-    "probability": 0.644033309006465,
-    "minute": 61,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      43,
-      57
-    ],
-    "timestamp": "2026-10-18T00:58:57.586Z",
-    "alertTimestamp": "2026-10-17T18:17:51.619Z"
-  },
-  {
-    "match": "Sligo Rovers vs Dundalk",
-    "league": "Liga de Irlanda",
-    "tier": "AVISO",
-    "probability": 0.8678369382995947,
-    "minute": 22,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-1",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": null,
-    "goalMinutes": [
-      46,
-      90
-    ],
-    "timestamp": "2026-10-18T00:58:59.090Z",
-    "alertTimestamp": "2026-10-17T18:47:51.028Z"
-  },
-  {
     "match": "Lille vs Brest",
     "league": "Ligue 1",
     "tier": "AVISO",
@@ -22633,5 +22531,138 @@
     ],
     "timestamp": "2026-12-11T14:21:30.410Z",
     "alertTimestamp": "2026-12-11T12:31:21.174Z"
+  },
+  {
+    "match": "MS Bnei Hagolan vs Hapoel Ihud Bnei Sumei FC",
+    "league": "Division 4 - Regular Season",
+    "tier": "AVISO",
+    "probability": 0.8979904475023378,
+    "minute": 21,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido en fase temprana con empate a cero y alta probabilidad estimada por el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-11T14:31:28.431Z",
+    "alertTimestamp": "2026-12-11T12:31:21.174Z"
+  },
+  {
+    "match": "Al Jazira Al Hamra vs Dubba Al Husun",
+    "league": "Division 1",
+    "tier": "AVISO",
+    "probability": 0.8979904475023378,
+    "minute": 21,
+    "scoreAtAlert": "1-2",
+    "finalScore": "1-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 21 con empate a cero, alta probabilidad estimada por el modelo sin razones concretas de rechazo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      74,
+      81,
+      85
+    ],
+    "timestamp": "2026-12-11T14:41:22.809Z",
+    "alertTimestamp": "2026-12-11T12:41:21.525Z"
+  },
+  {
+    "match": "Tanta FC vs Baladiyet El Mahallah",
+    "league": "Segunda División de Egipto",
+    "tier": "AVISO",
+    "probability": 0.8542370370626964,
+    "minute": 21,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido en fase temprana con empate a cero y ritmo inicial aceptable. El modelo muestra probabilidad favorable.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      45
+    ],
+    "timestamp": "2026-12-11T14:41:22.935Z",
+    "alertTimestamp": "2026-12-11T12:41:21.525Z"
+  },
+  {
+    "match": "Ismaily vs Kahrbaa Alasmalia",
+    "league": "Segunda División de Egipto",
+    "tier": "AVISO",
+    "probability": 0.8503719407001664,
+    "minute": 21,
+    "scoreAtAlert": "1-2",
+    "finalScore": "1-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Minuto 21, empate sin goles con probabilidad aceptable del modelo y sin motivos para rechazar.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      48,
+      67,
+      77
+    ],
+    "timestamp": "2026-12-11T14:41:23.211Z",
+    "alertTimestamp": "2026-12-11T12:41:21.525Z"
+  },
+  {
+    "match": "MS Kafr Qasim vs Hapoel Kfar Shalem",
+    "league": "National League",
+    "tier": "AVISO",
+    "probability": 0.8703700307869376,
+    "minute": 21,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido en fase temprana, sin factores que justifiquen anular la alerta del modelo estadístico.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-11T15:01:21.652Z",
+    "alertTimestamp": "2026-12-11T13:01:25.371Z"
+  },
+  {
+    "match": "Alfalah Atbra vs Al Hilal Omdurman",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8979904475023378,
+    "minute": 21,
+    "scoreAtAlert": "0-2",
+    "finalScore": "0-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido en empate temprano sin factores de bloqueo para la alerta de gol.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      51,
+      56
+    ],
+    "timestamp": "2026-12-11T15:01:22.525Z",
+    "alertTimestamp": "2026-12-11T13:21:25.618Z"
   }
 ]
