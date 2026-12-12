@@ -116,8 +116,8 @@
       "tier": "AVISO"
     },
     "4788797_AVISO": {
-      "timestamp": 1797082117394,
-      "minute": 25,
+      "timestamp": 1797086316055,
+      "minute": 78,
       "tier": "AVISO"
     },
     "4905616_AVISO": {
@@ -126,16 +126,86 @@
       "tier": "AVISO"
     },
     "4760080_AVISO": {
-      "timestamp": 1797082117394,
+      "timestamp": 1797085713745,
+      "minute": 68,
+      "tier": "AVISO"
+    },
+    "4799544_AVISO": {
+      "timestamp": 1797083313546,
+      "minute": 21,
+      "tier": "AVISO"
+    },
+    "4760078_AVISO": {
+      "timestamp": 1797083313546,
+      "minute": 20,
+      "tier": "AVISO"
+    },
+    "4813745_AVISO": {
+      "timestamp": 1797083920252,
+      "minute": 25,
+      "tier": "AVISO"
+    },
+    "4886466_AVISO": {
+      "timestamp": 1797083920252,
+      "minute": 61,
+      "tier": "AVISO"
+    },
+    "4803607_AVISO": {
+      "timestamp": 1797084519630,
+      "minute": 21,
+      "tier": "AVISO"
+    },
+    "4803608_AVISO": {
+      "timestamp": 1797084519630,
+      "minute": 24,
+      "tier": "AVISO"
+    },
+    "4803612_AVISO": {
+      "timestamp": 1797084519630,
+      "minute": 23,
+      "tier": "AVISO"
+    },
+    "4907234_AVISO": {
+      "timestamp": 1797084519630,
+      "minute": 76,
+      "tier": "AVISO"
+    },
+    "4894927_AVISO": {
+      "timestamp": 1797085118043,
+      "minute": 20,
+      "tier": "AVISO"
+    },
+    "4848827_AVISO": {
+      "timestamp": 1797085713745,
+      "minute": 24,
+      "tier": "AVISO"
+    },
+    "4888538_AVISO": {
+      "timestamp": 1797085713745,
+      "minute": 25,
+      "tier": "AVISO"
+    },
+    "4749093_AVISO": {
+      "timestamp": 1797085713745,
       "minute": 26,
+      "tier": "AVISO"
+    },
+    "4806901_AVISO": {
+      "timestamp": 1797086316055,
+      "minute": 21,
+      "tier": "AVISO"
+    },
+    "4769190_AVISO": {
+      "timestamp": 1797086316055,
+      "minute": 78,
       "tier": "AVISO"
     }
   },
   "counters": {
-    "total": 10119,
-    "verified": 10013,
-    "withGoalTimeline": 7411,
+    "total": 10182,
+    "verified": 10055,
+    "withGoalTimeline": 7445,
     "modelVersion": 5
   },
-  "lastUpdated": "2026-12-12T13:38:33.637Z"
+  "lastUpdated": "2026-12-12T14:38:37.037Z"
 }

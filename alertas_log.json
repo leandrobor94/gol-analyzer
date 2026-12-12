@@ -1,367 +1,5 @@
 [
   {
-    "match": "Cancún FC vs Venados",
-    "league": "Liga de Expansión MX - Apertura",
-    "tier": "AVISO",
-    "probability": 0.5093359116096324,
-    "minute": 77,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-1",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": null,
-    "goalMinutes": [
-      34,
-      92
-    ],
-    "timestamp": "2026-10-18T15:39:30.124Z",
-    "alertTimestamp": "2026-10-18T01:08:54.960Z"
-  },
-  {
-    "match": "Zenit (W) vs Chertanovo Moscow (W)",
-    "league": "Supreme Division Women",
-    "tier": "AVISO",
-    "probability": 0.5036971018207398,
-    "minute": 81,
-    "scoreAtAlert": "1-2",
-    "finalScore": "1-2",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado, minutos finales, alta probabilidad de gol según el modelo.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-18T15:59:21.380Z",
-    "alertTimestamp": "2026-10-18T15:39:29.360Z"
-  },
-  {
-    "match": "Celta de Vigo vs Alavés",
-    "league": "LaLiga",
-    "tier": "AVISO",
-    "probability": 0.5798831892280973,
-    "minute": 77,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 70,
-      "reason": "Aunque el marcador es 2-0, el xG estimado del Alavés es alto y el partido aún no está resuelto.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      53,
-      71,
-      87
-    ],
-    "timestamp": "2026-10-18T16:09:25.378Z",
-    "alertTimestamp": "2026-10-18T15:39:29.360Z"
-  },
-  {
-    "match": "Oman Club vs Bahla Club",
-    "league": "Professional League",
-    "tier": "AVISO",
-    "probability": 0.5922923742631576,
-    "minute": 77,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido ajustado, Bahla Club ganando por la mínima. Alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      22
-    ],
-    "timestamp": "2026-10-18T16:09:25.407Z",
-    "alertTimestamp": "2026-10-18T15:39:29.360Z"
-  },
-  {
-    "match": "FC Luanda vs Desportivo Huila",
-    "league": "Liga Unitel Girabola",
-    "tier": "AVISO",
-    "probability": 0.524220231506655,
-    "minute": 78,
-    "scoreAtAlert": "0-2",
-    "finalScore": "0-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido con un gol de diferencia y un jugador menos, lo que aumenta la probabilidad de gol.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      25,
-      81
-    ],
-    "timestamp": "2026-10-18T16:29:22.579Z",
-    "alertTimestamp": "2026-10-18T15:39:29.360Z"
-  },
-  {
-    "match": "Calamocha vs Peña Sport FC",
-    "league": "Segunda RFEF",
-    "tier": "AVISO",
-    "probability": 0.5092045842165052,
-    "minute": 78,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado, con un jugador menos y alta probabilidad de gol en los últimos minutos.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      22,
-      56
-    ],
-    "timestamp": "2026-10-18T16:29:22.609Z",
-    "alertTimestamp": "2026-10-18T15:39:29.360Z"
-  },
-  {
-    "match": "Panathinaikos vs Asteras Aktor",
-    "league": "Superliga Griega",
-    "tier": "AVISO",
-    "probability": 0.6541404281205501,
-    "minute": 62,
-    "scoreAtAlert": "4-1",
-    "finalScore": "5-1",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido no resuelto, Panathinaikos sigue generando ocasiones claras.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      27,
-      31,
-      60,
-      62,
-      72,
-      83
-    ],
-    "timestamp": "2026-10-18T16:29:22.642Z",
-    "alertTimestamp": "2026-10-18T15:39:29.360Z"
-  },
-  {
-    "match": "CD Arnedo vs Tudelano",
-    "league": "Segunda RFEF",
-    "tier": "AVISO",
-    "probability": 0.5655392368406844,
-    "minute": 78,
-    "scoreAtAlert": "1-2",
-    "finalScore": "2-2",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido no resuelto, Tudelano ganando por la mínima. Alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-18T16:59:21.637Z",
-    "alertTimestamp": "2026-10-18T15:39:29.360Z"
-  },
-  {
-    "match": "Apejes Academy vs Unisport Bafang",
-    "league": "Premier Division",
-    "tier": "AVISO",
-    "probability": 0.649673529098662,
-    "minute": 60,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado, xG estimado no es fiable, pero 5 tiros a puerta del visitante indican peligro.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      24,
-      43
-    ],
-    "timestamp": "2026-10-18T16:59:22.256Z",
-    "alertTimestamp": "2026-10-18T15:39:29.360Z"
-  },
-  {
-    "match": "Ihud Umm al-Fahm vs SC Tira",
-    "league": "Division 3",
-    "tier": "AVISO",
-    "probability": 0.507932267045344,
-    "minute": 77,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido ajustado, alta probabilidad de gol en los últimos minutos.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      23
-    ],
-    "timestamp": "2026-10-18T16:59:23.015Z",
-    "alertTimestamp": "2026-10-18T15:39:29.360Z"
-  },
-  {
-    "match": "Lorient vs Monaco",
-    "league": "Ligue 1",
-    "tier": "AVISO",
-    "probability": 0.8834445674120821,
-    "minute": 25,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido 0-0, sin remates a puerta ni grandes ocasiones. El xG es estimado y no fiable.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      61
-    ],
-    "timestamp": "2026-10-18T17:09:22.947Z",
-    "alertTimestamp": "2026-10-18T15:39:29.360Z"
-  },
-  {
-    "match": "Le Havre vs Auxerre",
-    "league": "Ligue 1",
-    "tier": "AVISO",
-    "probability": 0.877557946041068,
-    "minute": 24,
-    "scoreAtAlert": "1-3",
-    "finalScore": "1-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido igualado, sin goles, y con xG estimado que no es fiable para rechazar.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      40,
-      61,
-      66,
-      80
-    ],
-    "timestamp": "2026-10-18T17:09:22.993Z",
-    "alertTimestamp": "2026-10-18T15:39:29.360Z"
-  },
-  {
-    "match": "Japón Sub17 (F) vs Zambia Sub17 (F)",
-    "league": "Mundial Sub17 (F)",
-    "tier": "AVISO",
-    "probability": 0.5273414222465389,
-    "minute": 79,
-    "scoreAtAlert": "2-0",
-    "finalScore": "5-0",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 70,
-      "reason": "Partido no resuelto, Japón busca asegurar la victoria. xG estimado no es fiable.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      9,
-      13,
-      72,
-      88,
-      96
-    ],
-    "timestamp": "2026-10-18T17:09:23.101Z",
-    "alertTimestamp": "2026-10-18T15:39:29.360Z"
-  },
-  {
-    "match": "Omonia Aradippou vs A.E.L.",
-    "league": "Cyta Championship",
-    "tier": "AVISO",
-    "probability": 0.6423374284118882,
-    "minute": 62,
-    "scoreAtAlert": "0-2",
-    "finalScore": "0-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado sin goles, con un equipo mostrando más iniciativa y remates a puerta.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      61,
-      63
-    ],
-    "timestamp": "2026-10-18T17:09:23.166Z",
-    "alertTimestamp": "2026-10-18T15:39:29.360Z"
-  },
-  {
-    "match": "Samartex vs Medeama SC",
-    "league": "Premier League",
-    "tier": "AVISO",
-    "probability": 0.5038801307942115,
-    "minute": 81,
-    "scoreAtAlert": "1-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido apretado, alta probabilidad de gol en los últimos minutos.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-18T17:19:26.269Z",
-    "alertTimestamp": "2026-10-18T15:39:29.360Z"
-  },
-  {
-    "match": "Borussia Mönchengladbach vs Hoffenheim",
-    "league": "Bundesliga",
-    "tier": "AVISO",
-    "probability": 0.7064247677184731,
-    "minute": 60,
-    "scoreAtAlert": "1-2",
-    "finalScore": "1-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido abierto con goles, xG estimado no es fiable, y el modelo ya considera el tiempo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      11,
-      49,
-      54
-    ],
-    "timestamp": "2026-10-18T17:29:20.391Z",
-    "alertTimestamp": "2026-10-18T15:39:29.360Z"
-  },
-  {
     "match": "Nottingham Forest vs Arsenal",
     "league": "Premier League",
     "tier": "AVISO",
@@ -22693,5 +22331,360 @@
     "goalMinutes": [],
     "timestamp": "2026-12-12T12:58:31.556Z",
     "alertTimestamp": "2026-12-12T12:08:32.152Z"
+  },
+  {
+    "match": "Galata Sk vs İnkılapspor",
+    "league": "3. Lig",
+    "tier": "AVISO",
+    "probability": 0.8847069287065682,
+    "minute": 25,
+    "scoreAtAlert": "1-1",
+    "finalScore": "2-1",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido temprano sin motivos para bloquear la alerta",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      56,
+      78,
+      86
+    ],
+    "timestamp": "2026-12-12T13:58:40.616Z",
+    "alertTimestamp": "2026-12-12T12:08:32.152Z"
+  },
+  {
+    "match": "Negele Arsi Ketema vs Bahir Dar Kenema",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8847069287065682,
+    "minute": 25,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado en minuto 25 con alta probabilidad de gol estimada por el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-12T13:58:40.662Z",
+    "alertTimestamp": "2026-12-12T12:08:32.152Z"
+  },
+  {
+    "match": "Juventus Sub19 vs Roma Sub19",
+    "league": "Campeonato Italiano Sub-19",
+    "tier": "AVISO",
+    "probability": 0.8811350678964796,
+    "minute": 26,
+    "scoreAtAlert": "0-1",
+    "finalScore": "0-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido temprano sin motivos para descartar, alta probabilidad estimada por el modelo.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      54
+    ],
+    "timestamp": "2026-12-12T13:58:40.690Z",
+    "alertTimestamp": "2026-12-12T12:08:32.152Z"
+  },
+  {
+    "match": "Cartagena vs Atlético Madrileño",
+    "league": "Primera División RFEF",
+    "tier": "AVISO",
+    "probability": 0.8631790280806434,
+    "minute": 21,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Minuto 21, empate sin goles, alta probabilidad estimada por el modelo sin razones concretas para rechazar.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-12T13:58:40.827Z",
+    "alertTimestamp": "2026-12-12T12:08:32.152Z"
+  },
+  {
+    "match": "FC Struga Trim & Lum vs Bashkimi",
+    "league": "First League - Regular Season",
+    "tier": "AVISO",
+    "probability": 0.8693290894932274,
+    "minute": 21,
+    "scoreAtAlert": "4-1",
+    "finalScore": "4-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado temprano con alta probabilidad de gol restante según el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      23
+    ],
+    "timestamp": "2026-12-12T13:58:40.936Z",
+    "alertTimestamp": "2026-12-12T12:08:32.152Z"
+  },
+  {
+    "match": "KF Ballkani vs Llapi",
+    "league": "Superliga de Kosovo - Regular Season",
+    "tier": "AVISO",
+    "probability": 0.8481556482916304,
+    "minute": 21,
+    "scoreAtAlert": "4-0",
+    "finalScore": "4-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado en fase temprana con buena actividad ofensiva y tiros a puerta.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      45,
+      63,
+      75,
+      79
+    ],
+    "timestamp": "2026-12-12T13:58:40.969Z",
+    "alertTimestamp": "2026-12-12T12:08:32.152Z"
+  },
+  {
+    "match": "Ulinzi Stars vs KCB",
+    "league": "SportPesa Premier League - Regular Season",
+    "tier": "AVISO",
+    "probability": 0.8469700152726467,
+    "minute": 21,
+    "scoreAtAlert": "0-3",
+    "finalScore": "0-3",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido en fase temprana con alta probabilidad de gol estimada por el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      51,
+      69,
+      89
+    ],
+    "timestamp": "2026-12-12T13:58:41.055Z",
+    "alertTimestamp": "2026-12-12T12:08:32.152Z"
+  },
+  {
+    "match": "Adama Kenema vs Welwalo Adigrat Uni",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8687569088986323,
+    "minute": 21,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto temprano, empate sin goles y probabilidad alta del modelo para el resto del partido.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-12T14:08:39.947Z",
+    "alertTimestamp": "2026-12-12T12:08:32.152Z"
+  },
+  {
+    "match": "KS Burreli vs Kf Oriku",
+    "league": "Kategoria e Parë",
+    "tier": "AVISO",
+    "probability": 0.8560649364316385,
+    "minute": 21,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido en empate temprano con suficiente tiempo y probabilidad del modelo para justificar la alerta.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-12T14:28:34.152Z",
+    "alertTimestamp": "2026-12-12T12:28:31.665Z"
+  },
+  {
+    "match": "Kastrioti Kruje vs Sopoti Librazhd",
+    "league": "Kategoria e Parë",
+    "tier": "AVISO",
+    "probability": 0.8979904475023378,
+    "minute": 21,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 21, empate sin goles, suficiente tiempo y probabilidad del modelo para mantenerse alerta.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      83
+    ],
+    "timestamp": "2026-12-12T14:28:34.195Z",
+    "alertTimestamp": "2026-12-12T12:28:31.665Z"
+  },
+  {
+    "match": "Bylis Ballsh vs Iliria Fushë-Krujë",
+    "league": "Kategoria e Parë",
+    "tier": "AVISO",
+    "probability": 0.8413782629495494,
+    "minute": 21,
+    "scoreAtAlert": "3-1",
+    "finalScore": "4-2",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido temprano con ventaja minima visitante, margen amplio para revertir y alta probabilidad modelada.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      8,
+      65,
+      68,
+      73,
+      91
+    ],
+    "timestamp": "2026-12-12T14:28:34.230Z",
+    "alertTimestamp": "2026-12-12T12:28:31.665Z"
+  },
+  {
+    "match": "Defence Force SC vs Welayta Dicha",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8429931213950966,
+    "minute": 21,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 21, empate sin goles con inicio de actividad ofensiva. El modelo indica alta probabilidad.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      49,
+      56
+    ],
+    "timestamp": "2026-12-12T14:28:34.279Z",
+    "alertTimestamp": "2026-12-12T12:28:31.665Z"
+  },
+  {
+    "match": "Orduspor 1967 vs Pazarspor",
+    "league": "3. Lig",
+    "tier": "AVISO",
+    "probability": 0.8811350678964796,
+    "minute": 26,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado en primera mitad con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-12T14:28:34.309Z",
+    "alertTimestamp": "2026-12-12T12:38:30.886Z"
+  },
+  {
+    "match": "Altay vs Ayvalıkgücü BS",
+    "league": "3. Lig",
+    "tier": "AVISO",
+    "probability": 0.87713854757971,
+    "minute": 26,
+    "scoreAtAlert": "1-2",
+    "finalScore": "1-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 26 con marcador abierto y alta probabilidad estimada por el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      11,
+      52,
+      79
+    ],
+    "timestamp": "2026-12-12T14:28:34.335Z",
+    "alertTimestamp": "2026-12-12T12:38:30.886Z"
+  },
+  {
+    "match": "KF Laci vs KF Tirana",
+    "league": "Abissnet Superiore",
+    "tier": "AVISO",
+    "probability": 0.8396004349342014,
+    "minute": 20,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido en empate temprano con probabilidad normal del modelo, sin razones para rechazar.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      28,
+      77
+    ],
+    "timestamp": "2026-12-12T14:28:34.520Z",
+    "alertTimestamp": "2026-12-12T12:38:30.886Z"
+  },
+  {
+    "match": "Sur vs Ibri",
+    "league": "Professional League",
+    "tier": "AVISO",
+    "probability": 0.49346698583226967,
+    "minute": 76,
+    "scoreAtAlert": "0-1",
+    "finalScore": "0-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con un gol de diferencia y suficiente tiempo restante para buscar el empate.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-12T14:38:36.574Z",
+    "alertTimestamp": "2026-12-12T12:38:30.886Z"
   }
 ]
