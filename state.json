@@ -1,35 +1,5 @@
 {
   "alertedMatches": {
-    "4908175_AVISO": {
-      "timestamp": 1797077912180,
-      "minute": 21,
-      "tier": "AVISO"
-    },
-    "4736076_AVISO": {
-      "timestamp": 1797077912180,
-      "minute": 21,
-      "tier": "AVISO"
-    },
-    "4908202_AVISO": {
-      "timestamp": 1797077912180,
-      "minute": 21,
-      "tier": "AVISO"
-    },
-    "4752143_AVISO": {
-      "timestamp": 1797077912180,
-      "minute": 21,
-      "tier": "AVISO"
-    },
-    "4823675_AVISO": {
-      "timestamp": 1797077912180,
-      "minute": 21,
-      "tier": "AVISO"
-    },
-    "4772163_AVISO": {
-      "timestamp": 1797078511665,
-      "minute": 25,
-      "tier": "AVISO"
-    },
     "4911773_AVISO": {
       "timestamp": 1797082713088,
       "minute": 80,
@@ -38,11 +8,6 @@
     "4749089_AVISO": {
       "timestamp": 1797082713088,
       "minute": 79,
-      "tier": "AVISO"
-    },
-    "4903368_AVISO": {
-      "timestamp": 1797079110886,
-      "minute": 78,
       "tier": "AVISO"
     },
     "4815722_AVISO": {
@@ -141,8 +106,8 @@
       "tier": "AVISO"
     },
     "4813745_AVISO": {
-      "timestamp": 1797083920252,
-      "minute": 25,
+      "timestamp": 1797088120783,
+      "minute": 78,
       "tier": "AVISO"
     },
     "4886466_AVISO": {
@@ -199,13 +164,93 @@
       "timestamp": 1797086316055,
       "minute": 78,
       "tier": "AVISO"
+    },
+    "4742521_AVISO": {
+      "timestamp": 1797086913874,
+      "minute": 20,
+      "tier": "AVISO"
+    },
+    "4902433_AVISO": {
+      "timestamp": 1797086913874,
+      "minute": 21,
+      "tier": "AVISO"
+    },
+    "4760077_AVISO": {
+      "timestamp": 1797086913874,
+      "minute": 61,
+      "tier": "AVISO"
+    },
+    "4813743_AVISO": {
+      "timestamp": 1797088120783,
+      "minute": 78,
+      "tier": "AVISO"
+    },
+    "4883982_AVISO": {
+      "timestamp": 1797088120783,
+      "minute": 78,
+      "tier": "AVISO"
+    },
+    "4780602_AVISO": {
+      "timestamp": 1797088741230,
+      "minute": 21,
+      "tier": "AVISO"
+    },
+    "4783073_AVISO": {
+      "timestamp": 1797088741230,
+      "minute": 21,
+      "tier": "AVISO"
+    },
+    "4780614_AVISO": {
+      "timestamp": 1797088741230,
+      "minute": 21,
+      "tier": "AVISO"
+    },
+    "4777202_AVISO": {
+      "timestamp": 1797088741230,
+      "minute": 20,
+      "tier": "AVISO"
+    },
+    "4780615_AVISO": {
+      "timestamp": 1797088741230,
+      "minute": 21,
+      "tier": "AVISO"
+    },
+    "4780611_AVISO": {
+      "timestamp": 1797089323784,
+      "minute": 26,
+      "tier": "AVISO"
+    },
+    "4894818_AVISO": {
+      "timestamp": 1797089323784,
+      "minute": 25,
+      "tier": "AVISO"
+    },
+    "4894835_AVISO": {
+      "timestamp": 1797089323784,
+      "minute": 25,
+      "tier": "AVISO"
+    },
+    "4780598_AVISO": {
+      "timestamp": 1797089323784,
+      "minute": 26,
+      "tier": "AVISO"
+    },
+    "4780600_AVISO": {
+      "timestamp": 1797089323784,
+      "minute": 26,
+      "tier": "AVISO"
+    },
+    "4888540_AVISO": {
+      "timestamp": 1797089915497,
+      "minute": 78,
+      "tier": "AVISO"
     }
   },
   "counters": {
-    "total": 10182,
-    "verified": 10055,
-    "withGoalTimeline": 7445,
+    "total": 10348,
+    "verified": 10114,
+    "withGoalTimeline": 7487,
     "modelVersion": 5
   },
-  "lastUpdated": "2026-12-12T14:38:37.037Z"
+  "lastUpdated": "2026-12-12T15:38:37.397Z"
 }
