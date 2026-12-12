@@ -1,83 +1,5 @@
 [
   {
-    "match": "Boise vs Alta",
-    "league": "USL League One - Temporada Regular",
-    "tier": "AVISO",
-    "probability": 0.6875309073296602,
-    "minute": 62,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido abierto, marcador ajustado y xG estimado no es fiable para rechazar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      16,
-      74,
-      78
-    ],
-    "timestamp": "2026-10-18T15:39:29.609Z",
-    "alertTimestamp": "2026-10-18T01:08:54.960Z"
-  },
-  {
-    "match": "Lobos Ulmx vs Cordobes FC",
-    "league": "Primera Premier - Grupo A",
-    "tier": "AVISO",
-    "probability": 0.6344902299368129,
-    "minute": 62,
-    "scoreAtAlert": "1-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": null,
-    "goalMinutes": [],
-    "timestamp": "2026-10-18T15:39:29.661Z",
-    "alertTimestamp": "2026-10-18T01:08:54.960Z"
-  },
-  {
-    "match": "Atlético Morelia vs Jaiba Brava",
-    "league": "Liga de Expansión MX - Apertura",
-    "tier": "AVISO",
-    "probability": 0.6444924981775567,
-    "minute": 62,
-    "scoreAtAlert": "1-2",
-    "finalScore": "1-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido con un gol de diferencia, xG estimado no es concluyente.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      44,
-      73,
-      83
-    ],
-    "timestamp": "2026-10-18T15:39:29.841Z",
-    "alertTimestamp": "2026-10-18T01:08:54.960Z"
-  },
-  {
-    "match": "Irapuato vs Zacatepec",
-    "league": "Primera Premier - Grupo A",
-    "tier": "AVISO",
-    "probability": 0.6353586437859005,
-    "minute": 62,
-    "scoreAtAlert": "2-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": null,
-    "goalMinutes": [],
-    "timestamp": "2026-10-18T15:39:29.949Z",
-    "alertTimestamp": "2026-10-18T01:08:54.960Z"
-  },
-  {
     "match": "Monterrey (F) vs Cruz Azul (F)",
     "league": "Liga Femenil - Apertura",
     "tier": "AVISO",
@@ -22673,5 +22595,98 @@
     "goalMinutes": [],
     "timestamp": "2026-12-11T16:11:46.915Z",
     "alertTimestamp": "2026-12-11T14:01:24.131Z"
+  },
+  {
+    "match": "Hajer vs Al Oruba",
+    "league": "First Division",
+    "tier": "AVISO",
+    "probability": 0.49806646888102946,
+    "minute": 77,
+    "scoreAtAlert": "0-1",
+    "finalScore": "0-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Probabilidad de gol viable en el tramo final con marcador abierto.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      62
+    ],
+    "timestamp": "2026-12-12T12:08:32.543Z",
+    "alertTimestamp": "2026-12-11T14:41:21.931Z"
+  },
+  {
+    "match": "Al-Kholood vs Al Hilal Riyadh",
+    "league": "Liga Profesional Saudí",
+    "tier": "AVISO",
+    "probability": 0.6079578494994313,
+    "minute": 64,
+    "scoreAtAlert": "1-0",
+    "finalScore": "2-2",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Al Hilal perdiendo domina con 7 tiros al arco y busca remontar con alta probabilidad estadistica.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      33,
+      65,
+      83,
+      92
+    ],
+    "timestamp": "2026-12-12T12:08:32.705Z",
+    "alertTimestamp": "2026-12-11T15:01:20.537Z"
+  },
+  {
+    "match": "Ali Csc vs Al Ahli Manama",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8630233429907718,
+    "minute": 20,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-2",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 20 con empate inicial y llegadas claras del visitante, condicion ideal para el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      35,
+      82,
+      92
+    ],
+    "timestamp": "2026-12-12T12:08:32.743Z",
+    "alertTimestamp": "2026-12-11T15:11:20.312Z"
+  },
+  {
+    "match": "Interclube Luanda vs FC Cabinda",
+    "league": "Liga Unitel Girabola",
+    "tier": "AVISO",
+    "probability": 0.8979904475023378,
+    "minute": 21,
+    "scoreAtAlert": "0-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 21, empate sin goles y alta probabilidad estimada por el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      51
+    ],
+    "timestamp": "2026-12-12T12:08:32.800Z",
+    "alertTimestamp": "2026-12-11T15:21:49.925Z"
   }
 ]
