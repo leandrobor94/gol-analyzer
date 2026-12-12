@@ -1,20 +1,5 @@
 [
   {
-    "match": "Monterrey (F) vs Cruz Azul (F)",
-    "league": "Liga Femenil - Apertura",
-    "tier": "AVISO",
-    "probability": 0.5199795850924901,
-    "minute": 77,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": null,
-    "goalMinutes": [],
-    "timestamp": "2026-10-18T15:39:30.044Z",
-    "alertTimestamp": "2026-10-18T01:08:54.960Z"
-  },
-  {
     "match": "Cancún FC vs Venados",
     "league": "Liga de Expansión MX - Apertura",
     "tier": "AVISO",
@@ -22688,5 +22673,25 @@
     ],
     "timestamp": "2026-12-12T12:08:32.800Z",
     "alertTimestamp": "2026-12-11T15:21:49.925Z"
+  },
+  {
+    "match": "Al Nawaeir vs Horriya",
+    "league": "Premier League siria",
+    "tier": "AVISO",
+    "probability": 0.5255720487004625,
+    "minute": 78,
+    "scoreAtAlert": "0-1",
+    "finalScore": "0-2",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Alta probabilidad estimada por el modelo en los minutos finales con marcador ajustado.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-12T12:58:31.556Z",
+    "alertTimestamp": "2026-12-12T12:08:32.152Z"
   }
 ]
