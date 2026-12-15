@@ -1,28 +1,5 @@
 [
   {
-    "match": "Getafe CF vs Rayo Vallecano",
-    "league": "LaLiga",
-    "tier": "AVISO",
-    "probability": 0.8929660906495139,
-    "minute": 24,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido en curso, marcador ajustado y una gran ocasión para el equipo visitante.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      11,
-      56
-    ],
-    "timestamp": "2026-10-19T21:04:14.498Z",
-    "alertTimestamp": "2026-10-19T19:04:22.035Z"
-  },
-  {
     "match": "Deportivo Cali (F) vs Nacional (F)",
     "league": "CONMEBOL Libertadores Femenina - Fase de grupos",
     "tier": "AVISO",
@@ -22681,5 +22658,27 @@
     ],
     "timestamp": "2026-12-15T16:55:03.678Z",
     "alertTimestamp": "2026-12-15T15:05:18.331Z"
+  },
+  {
+    "match": "Chaves vs FC Porto B",
+    "league": "Segunda división de Portugal",
+    "tier": "AVISO",
+    "probability": 0.6262117961290538,
+    "minute": 61,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-1",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado y abierto con tiempo suficiente para romper la igualdad.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      94
+    ],
+    "timestamp": "2026-12-15T17:15:00.036Z",
+    "alertTimestamp": "2026-12-15T16:24:59.913Z"
   }
 ]
