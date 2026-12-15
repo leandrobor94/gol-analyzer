@@ -1,13 +1,13 @@
 {
   "version": 5,
   "horizon": null,
-  "trainedAt": "2026-12-07T21:41:21.392Z",
-  "n": 10062,
+  "trainedAt": "2026-12-15T04:48:07.668Z",
+  "n": 9200,
   "dataRange": [
-    "2026-09-08",
-    "2026-12-06"
+    "2026-09-13",
+    "2026-12-12"
   ],
-  "baseRate": 0.3123,
+  "baseRate": 0.3135,
   "features": [
     "xgRate",
     "sotRate",
@@ -24,34 +24,34 @@
     "early",
     "leagueRate"
   ],
-  "b0": -3.01457,
+  "b0": -3.014807,
   "b": [
-    -0.000013,
-    -0.015105,
-    -0.019679,
-    0.024998,
-    -0.01243,
-    -0.149916,
-    -0.0437,
-    -0.034243,
-    -0.032772,
-    -0.07418,
-    0.092736,
-    0.195058,
-    -0.140088,
-    0.01915
+    0.002477,
+    -0.017461,
+    -0.043376,
+    0.041831,
+    -0.00605,
+    -0.146972,
+    -0.032204,
+    -0.062404,
+    -0.035292,
+    -0.063143,
+    0.097756,
+    0.187699,
+    -0.158265,
+    0.023621
   ],
   "calibration": {
-    "a": 0.814653,
-    "b": -0.133582
+    "a": 0.815019,
+    "b": -0.132537
   },
   "eval": {
     "method": "rolling-origin 5 cortes, calibracion fuera de pliegue",
-    "nTest": 5031,
-    "auc": 0.6449,
-    "brier": 0.1867,
-    "brierBase": 0.2151,
-    "skillScore": 0.132
+    "nTest": 4600,
+    "auc": 0.6434,
+    "brier": 0.1881,
+    "brierBase": 0.2167,
+    "skillScore": 0.1317
   },
   "gates": [
     {
@@ -60,14 +60,14 @@
       "minMinute": 0,
       "maxMinute": 20,
       "threshold": 0.8,
-      "measuredPrecision": 0.9483,
+      "measuredPrecision": 0.9355,
       "ci95": [
-        0.8586,
-        0.9823
+        0.8455,
+        0.9746
       ],
-      "n": 58,
-      "hits": 55,
-      "volumePct": 0.0115,
+      "n": 62,
+      "hits": 58,
+      "volumePct": 0.0135,
       "meetsTarget": true,
       "requiresAi": false
     },
@@ -77,14 +77,14 @@
       "minMinute": 35,
       "maxMinute": 60,
       "threshold": 0.8,
-      "measuredPrecision": 0.8222,
+      "measuredPrecision": 0.8367,
       "ci95": [
-        0.6867,
-        0.9071
+        0.7096,
+        0.9149
       ],
-      "n": 45,
-      "hits": 37,
-      "volumePct": 0.0089,
+      "n": 49,
+      "hits": 41,
+      "volumePct": 0.0107,
       "meetsTarget": true,
       "requiresAi": true
     }
@@ -92,117 +92,112 @@
   "curve": [
     {
       "threshold": 0.5,
-      "n": 564,
-      "precision": 0.7837
+      "n": 539,
+      "precision": 0.7774
     },
     {
       "threshold": 0.52,
-      "n": 534,
-      "precision": 0.7921
+      "n": 522,
+      "precision": 0.7835
     },
     {
       "threshold": 0.54,
-      "n": 513,
-      "precision": 0.7973
+      "n": 496,
+      "precision": 0.7903
     },
     {
       "threshold": 0.56,
-      "n": 498,
-      "precision": 0.8012
+      "n": 476,
+      "precision": 0.7983
     },
     {
       "threshold": 0.58,
-      "n": 486,
-      "precision": 0.8066
+      "n": 468,
+      "precision": 0.8034
     },
     {
       "threshold": 0.6,
-      "n": 458,
-      "precision": 0.8231
+      "n": 438,
+      "precision": 0.8174
     },
     {
       "threshold": 0.62,
-      "n": 433,
-      "precision": 0.8245
+      "n": 413,
+      "precision": 0.8257
     },
     {
       "threshold": 0.64,
-      "n": 416,
-      "precision": 0.8293
-    },
-    {
-      "threshold": 0.66,
-      "n": 407,
-      "precision": 0.8305
-    },
-    {
-      "threshold": 0.68,
-      "n": 389,
-      "precision": 0.8303
-    },
-    {
-      "threshold": 0.7,
-      "n": 373,
-      "precision": 0.8284
-    },
-    {
-      "threshold": 0.72,
-      "n": 356,
+      "n": 396,
       "precision": 0.8258
     },
     {
+      "threshold": 0.66,
+      "n": 384,
+      "precision": 0.8255
+    },
+    {
+      "threshold": 0.68,
+      "n": 370,
+      "precision": 0.8243
+    },
+    {
+      "threshold": 0.7,
+      "n": 353,
+      "precision": 0.8244
+    },
+    {
+      "threshold": 0.72,
+      "n": 339,
+      "precision": 0.8289
+    },
+    {
       "threshold": 0.74,
-      "n": 319,
-      "precision": 0.8307
+      "n": 310,
+      "precision": 0.829
     },
     {
       "threshold": 0.76,
-      "n": 276,
-      "precision": 0.8551
+      "n": 278,
+      "precision": 0.8525
     },
     {
       "threshold": 0.78,
-      "n": 240,
-      "precision": 0.8708
+      "n": 246,
+      "precision": 0.8577
     },
     {
       "threshold": 0.8,
-      "n": 210,
-      "precision": 0.8667
+      "n": 208,
+      "precision": 0.8702
     },
     {
       "threshold": 0.82,
-      "n": 163,
-      "precision": 0.8528
+      "n": 164,
+      "precision": 0.8537
     },
     {
       "threshold": 0.84,
-      "n": 90,
-      "precision": 0.9
+      "n": 101,
+      "precision": 0.8614
     },
     {
       "threshold": 0.86,
-      "n": 59,
-      "precision": 0.8644
+      "n": 60,
+      "precision": 0.8667
     },
     {
       "threshold": 0.88,
-      "n": 34,
-      "precision": 0.8824
+      "n": 32,
+      "precision": 0.8438
     },
     {
       "threshold": 0.9,
-      "n": 11,
-      "precision": 0.7273
+      "n": 12,
+      "precision": 0.8333
     },
     {
       "threshold": 0.92,
-      "n": 3,
-      "precision": 0.6667
-    },
-    {
-      "threshold": 0.94,
-      "n": 1,
+      "n": 4,
       "precision": 1
     }
   ]
