@@ -1,30 +1,5 @@
 [
   {
-    "match": "Tottenham vs Coventry",
-    "league": "Premier League",
-    "tier": "AVISO",
-    "probability": 0.8697240574576992,
-    "minute": 24,
-    "scoreAtAlert": "2-1",
-    "finalScore": "3-1",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido en fase inicial, marcador ajustado, sin razones claras para rechazar la alerta.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      14,
-      50,
-      58,
-      96
-    ],
-    "timestamp": "2026-10-19T21:04:14.460Z",
-    "alertTimestamp": "2026-10-19T19:04:22.035Z"
-  },
-  {
     "match": "Getafe CF vs Rayo Vallecano",
     "league": "LaLiga",
     "tier": "AVISO",
@@ -22682,5 +22657,29 @@
     "goalMinutes": [],
     "timestamp": "2026-12-15T15:14:58.566Z",
     "alertTimestamp": "2026-12-15T13:14:59.185Z"
+  },
+  {
+    "match": "Vizela Sub23 vs Moreirense FC U23",
+    "league": "Liga de Portugal Sub23",
+    "tier": "AVISO",
+    "probability": 0.5084218726304341,
+    "minute": 78,
+    "scoreAtAlert": "1-2",
+    "finalScore": "1-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con marcador ajustado y alta probabilidad modelada para el tramo final.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      27,
+      36,
+      47
+    ],
+    "timestamp": "2026-12-15T16:55:03.678Z",
+    "alertTimestamp": "2026-12-15T15:05:18.331Z"
   }
 ]
