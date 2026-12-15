@@ -1,27 +1,5 @@
 [
   {
-    "match": "Derry City vs St. Patricks",
-    "league": "Liga de Irlanda",
-    "tier": "AVISO",
-    "probability": 0.5540206433917131,
-    "minute": 78,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido abierto, xG estimado no es fiable, y el modelo ya considera el tiempo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      62
-    ],
-    "timestamp": "2026-10-19T20:54:15.812Z",
-    "alertTimestamp": "2026-10-19T19:04:22.035Z"
-  },
-  {
     "match": "Tottenham vs Coventry",
     "league": "Premier League",
     "tier": "AVISO",
@@ -22683,6 +22661,26 @@
     },
     "goalMinutes": [],
     "timestamp": "2026-12-15T15:05:18.990Z",
+    "alertTimestamp": "2026-12-15T13:14:59.185Z"
+  },
+  {
+    "match": "Olympique du Kef vs Jendouba Sport",
+    "league": "Division 2 - Temporada Regular",
+    "tier": "AVISO",
+    "probability": 0.8424005071998864,
+    "minute": 20,
+    "scoreAtAlert": "0-1",
+    "finalScore": "0-2",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido en empate temprano con actividad ofensiva inicial y alta probabilidad estimada por el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-15T15:14:58.566Z",
     "alertTimestamp": "2026-12-15T13:14:59.185Z"
   }
 ]
