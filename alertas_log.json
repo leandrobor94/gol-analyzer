@@ -1,73 +1,5 @@
 [
   {
-    "match": "San Telmo vs Defensores de Belgrano",
-    "league": "Primera Nacional",
-    "tier": "AVISO",
-    "probability": 0.8907443978653993,
-    "minute": 23,
-    "scoreAtAlert": "0-0",
-    "finalScore": "0-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido 0-0, xG estimado no es real, sin remates a puerta. No hay razón concreta para rechazar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-19T20:24:16.269Z",
-    "alertTimestamp": "2026-10-19T18:34:21.348Z"
-  },
-  {
-    "match": "AS Giana Erminio vs Union Brescia",
-    "league": "Serie C italiana - Regular Season",
-    "tier": "AVISO",
-    "probability": 0.518325955381049,
-    "minute": 76,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido apretado, marcador mínimo y tiempo restante considerable. No hay razones claras para rechazar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      26,
-      86,
-      94
-    ],
-    "timestamp": "2026-10-19T20:34:16.816Z",
-    "alertTimestamp": "2026-10-19T18:34:21.348Z"
-  },
-  {
-    "match": "Parma vs Torino",
-    "league": "Serie A",
-    "tier": "AVISO",
-    "probability": 0.6764122530399647,
-    "minute": 62,
-    "scoreAtAlert": "0-3",
-    "finalScore": "0-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Parma down 0-2 at home, will push for a goal despite estimated xG. High shots on target.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      4,
-      24,
-      69
-    ],
-    "timestamp": "2026-10-19T20:44:14.713Z",
-    "alertTimestamp": "2026-10-19T18:54:17.309Z"
-  },
-  {
     "match": "Derry City vs St. Patricks",
     "league": "Liga de Irlanda",
     "tier": "AVISO",
@@ -22687,5 +22619,70 @@
     "goalMinutes": [],
     "timestamp": "2026-12-15T13:15:20.364Z",
     "alertTimestamp": "2026-12-12T15:58:32.355Z"
+  },
+  {
+    "match": "AS KASserine vs Us Ksour Essef",
+    "league": "Division 2 - Temporada Regular",
+    "tier": "AVISO",
+    "probability": 0.8757750378739012,
+    "minute": 24,
+    "scoreAtAlert": "3-0",
+    "finalScore": "3-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con un gol temprano y alta probabilidad estimada de gol restante.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-15T14:54:57.227Z",
+    "alertTimestamp": "2026-12-15T13:14:59.185Z"
+  },
+  {
+    "match": "Monza Sub19 vs Empoli Sub19",
+    "league": "Campeonato Italiano Sub-19",
+    "tier": "AVISO",
+    "probability": 0.8774966699400628,
+    "minute": 25,
+    "scoreAtAlert": "3-2",
+    "finalScore": "3-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado tempano con alta probabilidad de gol segun el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      15,
+      17,
+      35,
+      68
+    ],
+    "timestamp": "2026-12-15T14:54:57.315Z",
+    "alertTimestamp": "2026-12-15T13:14:59.185Z"
+  },
+  {
+    "match": "JS Kairouan vs Redeyef",
+    "league": "Division 2 - Temporada Regular",
+    "tier": "AVISO",
+    "probability": 0.8866077767740093,
+    "minute": 24,
+    "scoreAtAlert": "2-0",
+    "finalScore": "2-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido en empate temprano con alta probabilidad estimada, sin razones concretas para rechazar.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-15T15:05:18.990Z",
+    "alertTimestamp": "2026-12-15T13:14:59.185Z"
   }
 ]
