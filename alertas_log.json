@@ -1,92 +1,5 @@
 [
   {
-    "match": "Diriyah vs Al Riyadh SC",
-    "league": "Liga Profesional Saudí",
-    "tier": "AVISO",
-    "probability": 0.5291418727943168,
-    "minute": 76,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido ajustado, xG estimado no es fiable, pero hay chances claras y tiros a puerta.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      13
-    ],
-    "timestamp": "2026-10-20T17:07:30.121Z",
-    "alertTimestamp": "2026-10-20T16:37:43.416Z"
-  },
-  {
-    "match": "Chivas Sub21 vs Necaxa Sub21",
-    "league": "Liga MX Sub21 - Apertura",
-    "tier": "AVISO",
-    "probability": 0.5161912274942829,
-    "minute": 80,
-    "scoreAtAlert": "0-0",
-    "finalScore": "0-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado sin goles, alta probabilidad de gol en los últimos minutos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-20T17:07:30.405Z",
-    "alertTimestamp": "2026-10-20T16:37:43.416Z"
-  },
-  {
-    "match": "Atlético San Luis Sub21 vs Querétaro Sub21",
-    "league": "Liga MX Sub21 - Apertura",
-    "tier": "AVISO",
-    "probability": 0.5183047426599988,
-    "minute": 80,
-    "scoreAtAlert": "1-2",
-    "finalScore": "3-2",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido de alta probabilidad de gol en los próximos 15 minutos y hasta el final.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-20T17:17:28.953Z",
-    "alertTimestamp": "2026-10-20T16:37:43.416Z"
-  },
-  {
-    "match": "Fenerbahce vs Slavia Praga",
-    "league": "UEFA Champions League",
-    "tier": "AVISO",
-    "probability": 0.8901726835914195,
-    "minute": 22,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-2",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido con goles, marcador ajustado y alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      4,
-      11,
-      15,
-      90
-    ],
-    "timestamp": "2026-10-20T18:37:32.358Z",
-    "alertTimestamp": "2026-10-20T16:47:28.093Z"
-  },
-  {
     "match": "Sabah vs Borussia Dortmund",
     "league": "UEFA Champions League",
     "tier": "AVISO",
@@ -22682,5 +22595,106 @@
     ],
     "timestamp": "2026-12-16T20:55:26.557Z",
     "alertTimestamp": "2026-12-15T17:35:06.864Z"
+  },
+  {
+    "match": "Manchester City (F) vs Austria Wien (W)",
+    "league": "Liga de Campeones Femenina",
+    "tier": "AVISO",
+    "probability": 0.617845077618074,
+    "minute": 66,
+    "scoreAtAlert": "2-0",
+    "finalScore": "3-0",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "El favorito domina claramente con alto volumen ofensivo y ocasiones claras.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      19,
+      59,
+      92
+    ],
+    "timestamp": "2026-12-16T21:55:18.229Z",
+    "alertTimestamp": "2026-12-16T20:55:22.276Z"
+  },
+  {
+    "match": "CD Mirandés vs RC Deportivo",
+    "league": "Copa del Rey - Tercera Ronda",
+    "tier": "AVISO",
+    "probability": 0.5231787072924686,
+    "minute": 76,
+    "scoreAtAlert": "1-2",
+    "finalScore": "1-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Empate a uno en eliminatoria directa con alta generacion de ocasiones y remates a puerta.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      67,
+      73,
+      91
+    ],
+    "timestamp": "2026-12-16T22:05:17.334Z",
+    "alertTimestamp": "2026-12-16T20:55:22.276Z"
+  },
+  {
+    "match": "Sant Andreu vs Valencia CF",
+    "league": "Copa del Rey - Tercera Ronda",
+    "tier": "AVISO",
+    "probability": 0.5054102586628594,
+    "minute": 76,
+    "scoreAtAlert": "1-2",
+    "finalScore": "1-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Empate abierto en recta final con llegadas y xG parejo, partido competitivo.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      31,
+      58,
+      91
+    ],
+    "timestamp": "2026-12-16T22:05:17.561Z",
+    "alertTimestamp": "2026-12-16T20:55:22.276Z"
+  },
+  {
+    "match": "Sporting CP vs Atletico Clube Portugal",
+    "league": "Copa de Portugal - 5ta Ronda",
+    "tier": "AVISO",
+    "probability": 0.8514289942245913,
+    "minute": 22,
+    "scoreAtAlert": "5-1",
+    "finalScore": "7-1",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido temprano con ventaja minima, alta probabilidad de gol restante y superioridad clara del local.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      4,
+      22,
+      46,
+      54,
+      56,
+      66,
+      86,
+      88
+    ],
+    "timestamp": "2026-12-16T22:45:16.180Z",
+    "alertTimestamp": "2026-12-16T20:55:22.276Z"
   }
 ]
