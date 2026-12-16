@@ -1,92 +1,5 @@
 [
   {
-    "match": "Deportivo Cali (F) vs Nacional (F)",
-    "league": "CONMEBOL Libertadores Femenina - Fase de grupos",
-    "tier": "AVISO",
-    "probability": 0.5500459491185519,
-    "minute": 77,
-    "scoreAtAlert": "0-0",
-    "finalScore": "0-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado sin goles, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-19T21:44:14.380Z",
-    "alertTimestamp": "2026-10-19T20:04:43.777Z"
-  },
-  {
-    "match": "Cruzeiro (F) vs Bolívar (F)",
-    "league": "CONMEBOL Libertadores Femenina - Fase de grupos",
-    "tier": "AVISO",
-    "probability": 0.8791823373873676,
-    "minute": 25,
-    "scoreAtAlert": "2-0",
-    "finalScore": "3-0",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido 0-0, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      51,
-      75,
-      89
-    ],
-    "timestamp": "2026-10-19T21:54:14.786Z",
-    "alertTimestamp": "2026-10-19T20:04:43.777Z"
-  },
-  {
-    "match": "Mushuc Runa vs Orense SC",
-    "league": "Liga Pro - Hexagonal del Descenso",
-    "tier": "AVISO",
-    "probability": 0.8618405198891478,
-    "minute": 20,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido con marcador ajustado y alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      5,
-      22
-    ],
-    "timestamp": "2026-10-19T22:34:14.637Z",
-    "alertTimestamp": "2026-10-19T20:44:14.463Z"
-  },
-  {
-    "match": "Potros del Este vs Tauro FC Sub20",
-    "league": "Liga Prom - Apertura - Conferencia Este - Zona Sur",
-    "tier": "AVISO",
-    "probability": 0.8960531732788751,
-    "minute": 22,
-    "scoreAtAlert": "2-3",
-    "finalScore": "2-3",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado sin goles, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-19T22:54:14.731Z",
-    "alertTimestamp": "2026-10-19T21:04:14.322Z"
-  },
-  {
     "match": "Diriyah vs Al Riyadh SC",
     "league": "Liga Profesional Saudí",
     "tier": "AVISO",
@@ -22680,5 +22593,94 @@
     ],
     "timestamp": "2026-12-15T17:15:00.036Z",
     "alertTimestamp": "2026-12-15T16:24:59.913Z"
+  },
+  {
+    "match": "Ahva Kfar Manda vs Hapoel Dir Khana",
+    "league": "Division 4 - Regular Season",
+    "tier": "AVISO",
+    "probability": 0.8866077767740093,
+    "minute": 24,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido en empate temprano con alta probabilidad modelada de gol. No hay motivos para rechazar.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-16T20:55:24.197Z",
+    "alertTimestamp": "2026-12-15T16:35:12.232Z"
+  },
+  {
+    "match": "Maccabi Yavne vs FC Tzeiri Tira",
+    "league": "Division 3",
+    "tier": "AVISO",
+    "probability": 0.8541865173567402,
+    "minute": 20,
+    "scoreAtAlert": "2-0",
+    "finalScore": "2-1",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 20 con alta probabilidad del modelo, no hay razones concretas para rechazar.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      46,
+      56,
+      76
+    ],
+    "timestamp": "2026-12-16T20:55:24.415Z",
+    "alertTimestamp": "2026-12-15T16:44:58.880Z"
+  },
+  {
+    "match": "FC Penafiel U23 vs Torreense Sub23",
+    "league": "Liga de Portugal Sub23",
+    "tier": "AVISO",
+    "probability": 0.8831164763062829,
+    "minute": 25,
+    "scoreAtAlert": "0-0",
+    "finalScore": "1-1",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido en empate temprano con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      56,
+      74
+    ],
+    "timestamp": "2026-12-16T20:55:24.827Z",
+    "alertTimestamp": "2026-12-15T17:04:59.088Z"
+  },
+  {
+    "match": "Chippa United vs AmaZulu",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8895806936465288,
+    "minute": 24,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-1",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido en empate temprano con alta probabilidad estadistica de gol restante.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      48
+    ],
+    "timestamp": "2026-12-16T20:55:26.557Z",
+    "alertTimestamp": "2026-12-15T17:35:06.864Z"
   }
 ]
