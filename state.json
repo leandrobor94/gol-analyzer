@@ -1,10 +1,16 @@
 {
-  "alertedMatches": {},
+  "alertedMatches": {
+    "4828851_AVISO": {
+      "timestamp": 1797543515665,
+      "minute": 77,
+      "tier": "AVISO"
+    }
+  },
   "counters": {
-    "total": 9547,
-    "verified": 9513,
-    "withGoalTimeline": 7009,
+    "total": 9548,
+    "verified": 9516,
+    "withGoalTimeline": 7013,
     "modelVersion": 5
   },
-  "lastUpdated": "2026-12-17T20:38:27.179Z"
+  "lastUpdated": "2026-12-17T21:38:36.295Z"
 }
