@@ -1,29 +1,5 @@
 [
   {
-    "match": "Sabah vs Borussia Dortmund",
-    "league": "UEFA Champions League",
-    "tier": "AVISO",
-    "probability": 0.9046654908862073,
-    "minute": 23,
-    "scoreAtAlert": "1-2",
-    "finalScore": "1-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido con goles, Dortmund domina y crea ocasiones claras. xG estimado no es factor.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      10,
-      39,
-      53
-    ],
-    "timestamp": "2026-10-20T18:37:32.489Z",
-    "alertTimestamp": "2026-10-20T16:47:28.093Z"
-  },
-  {
     "match": "Yemen U17 vs Arabia Saudita Sub17",
     "league": "GFF U17 Gulf Cup",
     "tier": "AVISO",
@@ -22696,5 +22672,29 @@
     ],
     "timestamp": "2026-12-16T22:45:16.180Z",
     "alertTimestamp": "2026-12-16T20:55:22.276Z"
+  },
+  {
+    "match": "Ajax vs Getafe CF",
+    "league": "UEFA Conference League",
+    "tier": "AVISO",
+    "probability": 0.4959575701388497,
+    "minute": 77,
+    "scoreAtAlert": "1-2",
+    "finalScore": "1-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con alta actividad ofensiva y expulsión, margen estrecho y alta probabilidad modelada.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      21,
+      83,
+      87
+    ],
+    "timestamp": "2026-12-17T21:58:25.851Z",
+    "alertTimestamp": "2026-12-17T20:08:25.931Z"
   }
 ]
