@@ -1,28 +1,5 @@
 [
   {
-    "match": "Nigeria Sub17 (F) vs Puerto Rico Sub17 (F)",
-    "league": "Mundial Sub17 (F)",
-    "tier": "AVISO",
-    "probability": 0.6815016677677088,
-    "minute": 61,
-    "scoreAtAlert": "1-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido con marcador ajustado y xG estimado, sin evidencia clara de esterilidad.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      25,
-      93
-    ],
-    "timestamp": "2026-10-20T19:57:33.558Z",
-    "alertTimestamp": "2026-10-20T18:07:29.120Z"
-  },
-  {
     "match": "Newell's Old Boys (Reserva) vs Platense (Reserva)",
     "league": "Liga Profesional - Reserva - Clausura",
     "tier": "AVISO",
@@ -22694,6 +22671,35 @@
     },
     "goalMinutes": [],
     "timestamp": "2026-12-18T18:13:00.423Z",
+    "alertTimestamp": "2026-12-18T17:33:05.849Z"
+  },
+  {
+    "match": "Frosinone vs Lazio",
+    "league": "Serie A",
+    "tier": "AVISO",
+    "probability": 0.8620982996751,
+    "minute": 21,
+    "scoreAtAlert": "1-6",
+    "finalScore": "2-6",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido temprano empatado con buen ritmo inicial y llegadas.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      29,
+      44,
+      46,
+      55,
+      63,
+      64,
+      82,
+      86
+    ],
+    "timestamp": "2026-12-18T19:23:03.893Z",
     "alertTimestamp": "2026-12-18T17:33:05.849Z"
   }
 ]
