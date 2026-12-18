@@ -1,71 +1,5 @@
 [
   {
-    "match": "Newell's Old Boys (Reserva) vs Platense (Reserva)",
-    "league": "Liga Profesional - Reserva - Clausura",
-    "tier": "AVISO",
-    "probability": 0.506823698506463,
-    "minute": 77,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido no resuelto, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-20T19:57:33.888Z",
-    "alertTimestamp": "2026-10-20T18:07:29.120Z"
-  },
-  {
-    "match": "América-PE vs Ibis",
-    "league": "Pernambucano",
-    "tier": "AVISO",
-    "probability": 0.5077096110587128,
-    "minute": 80,
-    "scoreAtAlert": "0-0",
-    "finalScore": "1-1",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado sin goles, alta probabilidad de gol en los últimos minutos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      82,
-      93
-    ],
-    "timestamp": "2026-10-20T20:17:46.463Z",
-    "alertTimestamp": "2026-10-20T18:07:29.120Z"
-  },
-  {
-    "match": "York vs Accrington",
-    "league": "League Two",
-    "tier": "AVISO",
-    "probability": 0.5066389160690667,
-    "minute": 77,
-    "scoreAtAlert": "0-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido abierto, xG estimado no es fiable, y el modelo ya considera minutos y marcador.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      61,
-      90
-    ],
-    "timestamp": "2026-10-20T20:37:37.004Z",
-    "alertTimestamp": "2026-10-20T18:47:34.932Z"
-  },
-  {
     "match": "Three Bridges vs Eastbourne Borough",
     "league": "7ª División",
     "tier": "AVISO",
@@ -22701,5 +22635,77 @@
     ],
     "timestamp": "2026-12-18T19:23:03.893Z",
     "alertTimestamp": "2026-12-18T17:33:05.849Z"
+  },
+  {
+    "match": "Energie Cottbus vs Holstein Kiel",
+    "league": "2. Bundesliga",
+    "tier": "AVISO",
+    "probability": 0.857765901586118,
+    "minute": 23,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido temprano con alta probabilidad de gol según el modelo estadístico.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      86
+    ],
+    "timestamp": "2026-12-18T19:33:04.303Z",
+    "alertTimestamp": "2026-12-18T17:33:05.849Z"
+  },
+  {
+    "match": "Eintracht Frankfurt (F) vs SC Freiburg (F)",
+    "league": "Frauen Bundesliga",
+    "tier": "AVISO",
+    "probability": 0.5768868950168842,
+    "minute": 65,
+    "scoreAtAlert": "3-0",
+    "finalScore": "3-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Alta cantidad de remates al arco (10-0) indica que el local sigue buscando ampliar la ventaja.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      6,
+      38,
+      41
+    ],
+    "timestamp": "2026-12-18T19:33:04.482Z",
+    "alertTimestamp": "2026-12-18T17:33:05.849Z"
+  },
+  {
+    "match": "MVV Maastricht vs TOP Oss",
+    "league": "Eerste Divisie",
+    "tier": "AVISO",
+    "probability": 0.8307722047753086,
+    "minute": 20,
+    "scoreAtAlert": "1-3",
+    "finalScore": "1-4",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido temprano con buen ritmo y llegadas visitantes, contexto favorable para mas goles.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      2,
+      21,
+      27,
+      53,
+      59
+    ],
+    "timestamp": "2026-12-18T20:23:16.119Z",
+    "alertTimestamp": "2026-12-18T19:13:17.059Z"
   }
 ]
