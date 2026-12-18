@@ -1,51 +1,5 @@
 [
   {
-    "match": "Yemen U17 vs Arabia Saudita Sub17",
-    "league": "GFF U17 Gulf Cup",
-    "tier": "AVISO",
-    "probability": 0.5451980007144541,
-    "minute": 79,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-1",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido con marcador ajustado y minutos restantes, sin datos que sugieran juego estéril.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      32
-    ],
-    "timestamp": "2026-10-20T19:07:42.971Z",
-    "alertTimestamp": "2026-10-20T17:07:29.063Z"
-  },
-  {
-    "match": "Amishav Petah Tikva vs Beitar Ramat Gan",
-    "league": "Division 4 - Regular Season",
-    "tier": "AVISO",
-    "probability": 0.533914016908357,
-    "minute": 77,
-    "scoreAtAlert": "1-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado en los minutos finales, sin datos de xG reales para desestimar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      10,
-      31,
-      88
-    ],
-    "timestamp": "2026-10-20T19:07:43.422Z",
-    "alertTimestamp": "2026-10-20T17:17:28.042Z"
-  },
-  {
     "match": "Nigeria Sub17 (F) vs Puerto Rico Sub17 (F)",
     "league": "Mundial Sub17 (F)",
     "tier": "AVISO",
@@ -22696,5 +22650,50 @@
     ],
     "timestamp": "2026-12-17T21:58:25.851Z",
     "alertTimestamp": "2026-12-17T20:08:25.931Z"
+  },
+  {
+    "match": "Benfica vs Tondela",
+    "league": "Copa de Portugal - 5ta Ronda",
+    "tier": "AVISO",
+    "probability": 0.6280315249599842,
+    "minute": 63,
+    "scoreAtAlert": "3-1",
+    "finalScore": "3-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Empate avanzado con alta superioridad en remates al arco de Benfica.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      10,
+      52,
+      70,
+      81
+    ],
+    "timestamp": "2026-12-18T17:33:07.063Z",
+    "alertTimestamp": "2026-12-17T20:48:26.934Z"
+  },
+  {
+    "match": "Al Shorta Damascus vs Jaish",
+    "league": "Premier League siria",
+    "tier": "AVISO",
+    "probability": 0.5587199561558309,
+    "minute": 76,
+    "scoreAtAlert": "0-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Probabilidad de gol alta segun modelo en tramo final, sin factores invalidantes claros.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-18T18:13:00.423Z",
+    "alertTimestamp": "2026-12-18T17:33:05.849Z"
   }
 ]
