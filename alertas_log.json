@@ -1,310 +1,5 @@
 [
   {
-    "match": "Crawley Town vs Shrewsbury",
-    "league": "League Two",
-    "tier": "AVISO",
-    "probability": 0.5375380703633621,
-    "minute": 76,
-    "scoreAtAlert": "2-3",
-    "finalScore": "2-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado, alta probabilidad de gol en los próximos 15 minutos y big chances para ambos.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      4,
-      62,
-      82,
-      85,
-      94
-    ],
-    "timestamp": "2026-10-20T20:47:31.434Z",
-    "alertTimestamp": "2026-10-20T18:47:34.932Z"
-  },
-  {
-    "match": "Worcester vs Chorley FC",
-    "league": "Copa de Inglaterra - Preliminar - 4ta ronda de clasificación",
-    "tier": "AVISO",
-    "probability": 0.9021868197522941,
-    "minute": 20,
-    "scoreAtAlert": "0-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido 0-0, minuto 20, alta probabilidad de gol según el modelo.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-20T20:47:33.425Z",
-    "alertTimestamp": "2026-10-20T18:57:33.196Z"
-  },
-  {
-    "match": "Ramsgate vs Stanway Rovers",
-    "league": "7ª División",
-    "tier": "AVISO",
-    "probability": 0.9021868197522941,
-    "minute": 20,
-    "scoreAtAlert": "2-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido en 7ª División, 0-0 en el minuto 20, alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-20T20:47:33.712Z",
-    "alertTimestamp": "2026-10-20T18:57:33.196Z"
-  },
-  {
-    "match": "Brentwood Town vs Dartford",
-    "league": "7ª División",
-    "tier": "AVISO",
-    "probability": 0.9021790355710909,
-    "minute": 20,
-    "scoreAtAlert": "2-0",
-    "finalScore": "3-0",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido en 7ª División, marcador ajustado y muchos minutos por delante.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-20T20:47:33.947Z",
-    "alertTimestamp": "2026-10-20T18:57:33.196Z"
-  },
-  {
-    "match": "Liverpool vs Villarreal CF",
-    "league": "UEFA Champions League",
-    "tier": "AVISO",
-    "probability": 0.5330271367612951,
-    "minute": 79,
-    "scoreAtAlert": "4-3",
-    "finalScore": "4-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido con muchos goles y xG alto, a pesar de ser estimado. No hay razón para rechazar.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      4,
-      29,
-      36,
-      47,
-      65,
-      68,
-      87
-    ],
-    "timestamp": "2026-10-20T20:57:26.734Z",
-    "alertTimestamp": "2026-10-20T19:07:42.385Z"
-  },
-  {
-    "match": "FC Porto vs PSV Eindhoven",
-    "league": "UEFA Champions League",
-    "tier": "AVISO",
-    "probability": 0.7236584222235735,
-    "minute": 61,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "PSV lidera 0-1, con 4 grandes ocasiones y 10 en el área. Hay urgencia y volumen de juego.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      57
-    ],
-    "timestamp": "2026-10-20T20:57:26.880Z",
-    "alertTimestamp": "2026-10-20T19:07:42.385Z"
-  },
-  {
-    "match": "Manchester City vs AEK Atenas",
-    "league": "UEFA Champions League",
-    "tier": "AVISO",
-    "probability": 0.6170744680949223,
-    "minute": 69,
-    "scoreAtAlert": "5-1",
-    "finalScore": "5-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido con muchos goles y ocasiones, el marcador no está completamente resuelto.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      12,
-      34,
-      52,
-      57,
-      65,
-      76
-    ],
-    "timestamp": "2026-10-20T20:57:27.195Z",
-    "alertTimestamp": "2026-10-20T19:07:42.385Z"
-  },
-  {
-    "match": "PSG vs FC Barcelona",
-    "league": "UEFA Champions League",
-    "tier": "AVISO",
-    "probability": 0.8831210263800641,
-    "minute": 25,
-    "scoreAtAlert": "3-2",
-    "finalScore": "4-2",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido parejo, sin goles, y con chances claras. El xG es estimado, no se considera.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      38,
-      55,
-      72,
-      79,
-      81,
-      86
-    ],
-    "timestamp": "2026-10-20T20:57:27.395Z",
-    "alertTimestamp": "2026-10-20T19:07:42.385Z"
-  },
-  {
-    "match": "Nápoles vs Bodo Glimt",
-    "league": "UEFA Champions League",
-    "tier": "AVISO",
-    "probability": 0.5653272989157151,
-    "minute": 78,
-    "scoreAtAlert": "3-2",
-    "finalScore": "4-3",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido con muchos goles, xG alto (aunque estimado) y muchas ocasiones. No hay razón para rechazar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      1,
-      27,
-      41,
-      62,
-      75,
-      88,
-      94
-    ],
-    "timestamp": "2026-10-20T20:57:27.676Z",
-    "alertTimestamp": "2026-10-20T19:07:42.385Z"
-  },
-  {
-    "match": "Gillingham vs Port Vale",
-    "league": "League Two",
-    "tier": "AVISO",
-    "probability": 0.6639387889693223,
-    "minute": 60,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido abierto, Gillingham con más llegadas y xG, aunque estimado. No hay razón para rechazar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      42,
-      66
-    ],
-    "timestamp": "2026-10-20T20:57:27.939Z",
-    "alertTimestamp": "2026-10-20T19:07:42.385Z"
-  },
-  {
-    "match": "Juárez vs Atlante",
-    "league": "Liga MX - Apertura",
-    "tier": "AVISO",
-    "probability": 0.5085755785737542,
-    "minute": 77,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido abierto, Atlante con ventaja mínima y oportunidades claras. xG estimado no es fiable.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      76
-    ],
-    "timestamp": "2026-10-21T02:58:40.889Z",
-    "alertTimestamp": "2026-10-21T02:18:40.991Z"
-  },
-  {
-    "match": "Cherno More Varna vs Lokomotiv Plovdiv",
-    "league": "Pro Cup - Cuartos de Final",
-    "tier": "AVISO",
-    "probability": 0.5056343056588454,
-    "minute": 78,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido ajustado en cuartos de final, con alta probabilidad de gol en los últimos 15 minutos.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      12
-    ],
-    "timestamp": "2026-10-21T17:25:59.242Z",
-    "alertTimestamp": "2026-10-21T16:55:58.944Z"
-  },
-  {
-    "match": "Hapoel Lod vs Beitar Petah Tikva",
-    "league": "Division 4 - Regular Season",
-    "tier": "AVISO",
-    "probability": 0.5402179556347079,
-    "minute": 79,
-    "scoreAtAlert": "1-4",
-    "finalScore": "2-4",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 70,
-      "reason": "Partido no resuelto, con alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-21T18:06:01.742Z",
-    "alertTimestamp": "2026-10-21T16:55:58.944Z"
-  },
-  {
     "match": "Lille vs Galatasaray",
     "league": "UEFA Champions League",
     "tier": "AVISO",
@@ -22711,5 +22406,311 @@
     "goalMinutes": [],
     "timestamp": "2026-12-18T21:23:06.359Z",
     "alertTimestamp": "2026-12-18T19:33:03.236Z"
+  },
+  {
+    "match": "Altamura vs Salernitana",
+    "league": "Serie C italiana",
+    "tier": "AVISO",
+    "probability": 0.8652226043554694,
+    "minute": 22,
+    "scoreAtAlert": "0-2",
+    "finalScore": "0-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 22 con probabilidad alta de gol segun modelo, no hay razones para rechazar.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      36,
+      60
+    ],
+    "timestamp": "2026-12-18T21:33:02.393Z",
+    "alertTimestamp": "2026-12-18T19:33:03.236Z"
+  },
+  {
+    "match": "Queens Park vs Raith Rovers",
+    "league": "Championship",
+    "tier": "AVISO",
+    "probability": 0.8508032866531515,
+    "minute": 23,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido empatado en minuto 23 con buena probabilidad estimada por el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      42,
+      85
+    ],
+    "timestamp": "2026-12-18T21:33:03.024Z",
+    "alertTimestamp": "2026-12-18T19:33:03.236Z"
+  },
+  {
+    "match": "Oberlauterbach vs Estrasburgo",
+    "league": "Copa de Francia - 32avos de final",
+    "tier": "AVISO",
+    "probability": 0.8656260175242272,
+    "minute": 20,
+    "scoreAtAlert": "0-7",
+    "finalScore": "0-8",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido igualado en copa de Francia con dominio visitante temprano; hay margen y probabilidad suficiente.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      19,
+      23,
+      29,
+      36,
+      55,
+      60,
+      67,
+      85
+    ],
+    "timestamp": "2026-12-18T21:33:03.577Z",
+    "alertTimestamp": "2026-12-18T19:53:51.354Z"
+  },
+  {
+    "match": "FC Badalona (F) vs Sevilla FC (F)",
+    "league": "Copa De La Reina",
+    "tier": "AVISO",
+    "probability": 0.8872985289830818,
+    "minute": 21,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado temprano con alta probabilidad de gol restante segun el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      4,
+      14,
+      121,
+      122,
+      122,
+      125,
+      126
+    ],
+    "timestamp": "2026-12-18T21:42:57.734Z",
+    "alertTimestamp": "2026-12-18T19:33:03.236Z"
+  },
+  {
+    "match": "Newington YC vs Strabane Athletic",
+    "league": "NIFL Championship",
+    "tier": "AVISO",
+    "probability": 0.8866077767740093,
+    "minute": 24,
+    "scoreAtAlert": "0-2",
+    "finalScore": "1-2",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado temprano con alta probabilidad de gol segun el modelo estadistico.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-18T21:42:57.903Z",
+    "alertTimestamp": "2026-12-18T19:53:51.354Z"
+  },
+  {
+    "match": "Glenavon FC vs Ballinamallard United",
+    "league": "NIFL Championship",
+    "tier": "AVISO",
+    "probability": 0.8866077767740093,
+    "minute": 24,
+    "scoreAtAlert": "2-0",
+    "finalScore": "2-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Minuto 24 con empate a cero, alta probabilidad estimada por el modelo sin razones concretas para rechazar.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-18T21:42:58.073Z",
+    "alertTimestamp": "2026-12-18T19:53:51.354Z"
+  },
+  {
+    "match": "Airbus UK vs Llandudno FC",
+    "league": "Cymru Premier",
+    "tier": "AVISO",
+    "probability": 0.4959191147668069,
+    "minute": 76,
+    "scoreAtAlert": "2-0",
+    "finalScore": "2-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Alta actividad con 10 tiros a puerta y xG estimado; partido abierto y competitivo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      21,
+      23
+    ],
+    "timestamp": "2026-12-18T21:42:58.419Z",
+    "alertTimestamp": "2026-12-18T19:53:51.354Z"
+  },
+  {
+    "match": "Bayonne vs Angers",
+    "league": "Copa de Francia - 32avos de final",
+    "tier": "AVISO",
+    "probability": 0.8519461275450397,
+    "minute": 20,
+    "scoreAtAlert": "2-0",
+    "finalScore": "3-0",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado en fase temprana con actividad ofensiva inicial, sin motivos para anular la alerta.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      50,
+      78,
+      88
+    ],
+    "timestamp": "2026-12-18T21:42:58.789Z",
+    "alertTimestamp": "2026-12-18T19:53:51.354Z"
+  },
+  {
+    "match": "Stade Bordelais vs Lorient",
+    "league": "Copa de Francia - 32avos de final",
+    "tier": "AVISO",
+    "probability": 0.8635289572235533,
+    "minute": 20,
+    "scoreAtAlert": "1-5",
+    "finalScore": "1-5",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 20 con empate inicial, tiempo suficiente para que el modelo proyecte goles.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      22,
+      30,
+      42,
+      62,
+      68,
+      70
+    ],
+    "timestamp": "2026-12-18T21:42:59.154Z",
+    "alertTimestamp": "2026-12-18T19:53:51.354Z"
+  },
+  {
+    "match": "Avro vs Warrington Rylands",
+    "league": "7ª División",
+    "tier": "AVISO",
+    "probability": 0.839111336146822,
+    "minute": 20,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Minuto 20 con empate inicial, modelo muestra alta probabilidad de gol restante.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      29,
+      40
+    ],
+    "timestamp": "2026-12-18T21:43:00.090Z",
+    "alertTimestamp": "2026-12-18T19:53:51.354Z"
+  },
+  {
+    "match": "Versailles 78 vs Nantes",
+    "league": "Copa de Francia - 32avos de final",
+    "tier": "AVISO",
+    "probability": 0.829768149560903,
+    "minute": 20,
+    "scoreAtAlert": "3-0",
+    "finalScore": "3-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido abierto con marcador ajustado y tiempo suficiente para cambios.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      11,
+      41,
+      64
+    ],
+    "timestamp": "2026-12-18T21:43:00.463Z",
+    "alertTimestamp": "2026-12-18T19:53:51.354Z"
+  },
+  {
+    "match": "Marseille (W) vs Montpellier HSC (F)",
+    "league": "Campeonato Francés (F)",
+    "tier": "AVISO",
+    "probability": 0.8964907931269843,
+    "minute": 21,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-1",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 21 con alta probabilidad del modelo, no hay razones concretas para bloquear la alerta.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      90
+    ],
+    "timestamp": "2026-12-18T21:52:57.165Z",
+    "alertTimestamp": "2026-12-18T20:03:30.197Z"
+  },
+  {
+    "match": "Hound Dogs vs Magpies",
+    "league": "Premier Division",
+    "tier": "AVISO",
+    "probability": 0.8899988020907724,
+    "minute": 23,
+    "scoreAtAlert": "1-6",
+    "finalScore": "1-6",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado en minuto 23 con alta probabilidad estimada de gol restante.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-18T22:02:56.314Z",
+    "alertTimestamp": "2026-12-18T20:03:30.197Z"
   }
 ]
