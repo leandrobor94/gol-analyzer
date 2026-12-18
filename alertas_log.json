@@ -1,72 +1,5 @@
 [
   {
-    "match": "Three Bridges vs Eastbourne Borough",
-    "league": "7ª División",
-    "tier": "AVISO",
-    "probability": 0.9021790355710909,
-    "minute": 20,
-    "scoreAtAlert": "0-2",
-    "finalScore": "0-2",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido en fase inicial, marcador ajustado, sin datos de xG reales para descartar.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-20T20:37:39.376Z",
-    "alertTimestamp": "2026-10-20T18:57:33.196Z"
-  },
-  {
-    "match": "Luton vs Barnsley",
-    "league": "League One",
-    "tier": "AVISO",
-    "probability": 0.8837191735747563,
-    "minute": 21,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido con alta probabilidad de gol en los próximos 15 minutos y muchas ocasiones de gol.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      2,
-      41,
-      58
-    ],
-    "timestamp": "2026-10-20T20:47:28.997Z",
-    "alertTimestamp": "2026-10-20T18:47:34.932Z"
-  },
-  {
-    "match": "Doncaster vs Stockport",
-    "league": "League One",
-    "tier": "AVISO",
-    "probability": 0.629535150563899,
-    "minute": 61,
-    "scoreAtAlert": "0-2",
-    "finalScore": "0-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Stockport tiene 3 grandes ocasiones y 8 tiros en el área, lo que indica un ataque fuerte.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      53,
-      59
-    ],
-    "timestamp": "2026-10-20T20:47:30.282Z",
-    "alertTimestamp": "2026-10-20T18:47:34.932Z"
-  },
-  {
     "match": "Crawley Town vs Shrewsbury",
     "league": "League Two",
     "tier": "AVISO",
@@ -22707,5 +22640,76 @@
     ],
     "timestamp": "2026-12-18T20:23:16.119Z",
     "alertTimestamp": "2026-12-18T19:13:17.059Z"
+  },
+  {
+    "match": "FC Dordrecht vs Den Bosch",
+    "league": "Eerste Divisie",
+    "tier": "AVISO",
+    "probability": 0.49352841529912433,
+    "minute": 76,
+    "scoreAtAlert": "2-2",
+    "finalScore": "2-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Empate a dos y alto volumen ofensivo con llegadas constantes en ambos equipos.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      30,
+      45,
+      58,
+      73
+    ],
+    "timestamp": "2026-12-18T20:53:09.714Z",
+    "alertTimestamp": "2026-12-18T19:03:00.789Z"
+  },
+  {
+    "match": "Mosta FC vs Santa Lucia",
+    "league": "FA Trophy - 16avos de final",
+    "tier": "AVISO",
+    "probability": 0.8721444796661564,
+    "minute": 22,
+    "scoreAtAlert": "4-0",
+    "finalScore": "5-0",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 22 con 1-0 y 4 tiros al arco locales. Buen volumen ofensivo temprano.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      9,
+      40,
+      72,
+      82,
+      86
+    ],
+    "timestamp": "2026-12-18T21:23:06.189Z",
+    "alertTimestamp": "2026-12-18T19:33:03.236Z"
+  },
+  {
+    "match": "Qormi FC vs Melita FC Saint Julian",
+    "league": "FA Trophy - 16avos de final",
+    "tier": "AVISO",
+    "probability": 0.8932922606912183,
+    "minute": 22,
+    "scoreAtAlert": "0-2",
+    "finalScore": "2-5",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado en fase inicial con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-18T21:23:06.359Z",
+    "alertTimestamp": "2026-12-18T19:33:03.236Z"
   }
 ]
