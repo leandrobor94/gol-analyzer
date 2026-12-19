@@ -1,70 +1,5 @@
 [
   {
-    "match": "Norwich Sub21 vs Bristol City U21",
-    "league": "Premier League Cup",
-    "tier": "AVISO",
-    "probability": 0.5466891755677498,
-    "minute": 76,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-21T19:56:02.516Z",
-    "alertTimestamp": "2026-10-21T18:06:00.859Z"
-  },
-  {
-    "match": "1º de Maio vs Salgueiro",
-    "league": "Pernambucano",
-    "tier": "AVISO",
-    "probability": 0.899165303639716,
-    "minute": 21,
-    "scoreAtAlert": "0-0",
-    "finalScore": "0-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado sin goles, con alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-21T20:06:00.702Z",
-    "alertTimestamp": "2026-10-21T18:06:00.859Z"
-  },
-  {
-    "match": "Levante UD vs Athletic Club",
-    "league": "LaLiga",
-    "tier": "AVISO",
-    "probability": 0.8706371374375474,
-    "minute": 23,
-    "scoreAtAlert": "2-1",
-    "finalScore": "3-1",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido no resuelto, Athletic Club puede reaccionar. xG estimado no es fiable.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      20,
-      22,
-      67,
-      98
-    ],
-    "timestamp": "2026-10-21T20:06:00.913Z",
-    "alertTimestamp": "2026-10-21T18:06:00.859Z"
-  },
-  {
     "match": "Venezuela Sub17 (F) vs Zambia Sub17 (F)",
     "league": "Mundial Sub17 (F)",
     "tier": "AVISO",
@@ -22705,6 +22640,78 @@
     },
     "goalMinutes": [],
     "timestamp": "2026-12-19T17:38:19.136Z",
+    "alertTimestamp": "2026-12-19T16:48:42.133Z"
+  },
+  {
+    "match": "Hibernians Paola vs Xewkija",
+    "league": "FA Trophy - 16avos de final",
+    "tier": "AVISO",
+    "probability": 0.629544399662403,
+    "minute": 61,
+    "scoreAtAlert": "4-0",
+    "finalScore": "4-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con ventaja amplia y llegadas constantes, existe potencial de más goles.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      6,
+      18,
+      29,
+      52
+    ],
+    "timestamp": "2026-12-19T17:48:32.024Z",
+    "alertTimestamp": "2026-12-19T16:48:42.133Z"
+  },
+  {
+    "match": "Campobasso vs Reggiana",
+    "league": "Serie C italiana",
+    "tier": "AVISO",
+    "probability": 0.8797917595554006,
+    "minute": 20,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto inicial con llegadas y disparos a puerta, partido abierto.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      34
+    ],
+    "timestamp": "2026-12-19T18:28:12.363Z",
+    "alertTimestamp": "2026-12-19T16:48:42.133Z"
+  },
+  {
+    "match": "ASC Linguère vs Ajel",
+    "league": "Ligue 1",
+    "tier": "AVISO",
+    "probability": 0.8899988020907724,
+    "minute": 23,
+    "scoreAtAlert": "1-2",
+    "finalScore": "1-3",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Minuto 23 con empate a cero, alta probabilidad estimada por el modelo sin razones concretas para rechazar.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      46,
+      62,
+      69,
+      86
+    ],
+    "timestamp": "2026-12-19T18:38:13.738Z",
     "alertTimestamp": "2026-12-19T16:48:42.133Z"
   }
 ]
