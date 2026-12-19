@@ -1,100 +1,5 @@
 [
   {
-    "match": "Lille vs Galatasaray",
-    "league": "UEFA Champions League",
-    "tier": "AVISO",
-    "probability": 0.9344894206015277,
-    "minute": 21,
-    "scoreAtAlert": "2-4",
-    "finalScore": "2-4",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado, muchas chances de gol y xG estimado no es real.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      2,
-      7,
-      39,
-      44,
-      52,
-      61
-    ],
-    "timestamp": "2026-10-21T18:46:03.104Z",
-    "alertTimestamp": "2026-10-21T16:55:58.944Z"
-  },
-  {
-    "match": "Como vs Manchester United",
-    "league": "UEFA Champions League",
-    "tier": "AVISO",
-    "probability": 0.8916011096860796,
-    "minute": 20,
-    "scoreAtAlert": "4-1",
-    "finalScore": "4-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido en fase inicial, marcador ajustado y alta probabilidad de gol según el modelo.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      2,
-      49,
-      57,
-      76,
-      91
-    ],
-    "timestamp": "2026-10-21T18:46:03.314Z",
-    "alertTimestamp": "2026-10-21T16:55:58.944Z"
-  },
-  {
-    "match": "Jeddah Club vs Al Jabalain",
-    "league": "First Division",
-    "tier": "AVISO",
-    "probability": 0.5106616088813786,
-    "minute": 76,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido ajustado, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      27
-    ],
-    "timestamp": "2026-10-21T18:56:02.528Z",
-    "alertTimestamp": "2026-10-21T16:55:58.944Z"
-  },
-  {
-    "match": "Santos Laguna Sub21 vs Pumas Sub21",
-    "league": "Liga MX Sub21 - Apertura",
-    "tier": "AVISO",
-    "probability": 0.5045511531848558,
-    "minute": 79,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado, muchos minutos por jugar, alta probabilidad de gol.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-21T19:16:03.388Z",
-    "alertTimestamp": "2026-10-21T17:06:01.946Z"
-  },
-  {
     "match": "Norwich Sub21 vs Bristol City U21",
     "league": "Premier League Cup",
     "tier": "AVISO",
@@ -22712,5 +22617,94 @@
     "goalMinutes": [],
     "timestamp": "2026-12-18T22:02:56.314Z",
     "alertTimestamp": "2026-12-18T20:03:30.197Z"
+  },
+  {
+    "match": "UD Ibiza vs Real Murcia",
+    "league": "Primera División RFEF",
+    "tier": "AVISO",
+    "probability": 0.8306532353981918,
+    "minute": 20,
+    "scoreAtAlert": "0-2",
+    "finalScore": "1-2",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 20 con empate a cero, alta probabilidad estimada por el modelo sin razones concretas para rechazar.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-19T16:48:44.098Z",
+    "alertTimestamp": "2026-12-18T20:23:14.574Z"
+  },
+  {
+    "match": "Ceuta vs SD Eibar",
+    "league": "LaLiga 2",
+    "tier": "AVISO",
+    "probability": 0.491070672929237,
+    "minute": 76,
+    "scoreAtAlert": "0-2",
+    "finalScore": "0-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Probabilidad de gol alta y tiempo suficiente para cambios en el marcador.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      23,
+      65
+    ],
+    "timestamp": "2026-12-19T17:18:18.021Z",
+    "alertTimestamp": "2026-12-19T16:48:42.133Z"
+  },
+  {
+    "match": "Floriana FC vs Sirens",
+    "league": "FA Trophy - 16avos de final",
+    "tier": "AVISO",
+    "probability": 0.6627461150576976,
+    "minute": 60,
+    "scoreAtAlert": "5-0",
+    "finalScore": "5-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido abierto con 8 tiros al arco y claro dominio local, alta probabilidad de gol.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      6,
+      58,
+      65,
+      76,
+      79
+    ],
+    "timestamp": "2026-12-19T17:28:12.787Z",
+    "alertTimestamp": "2026-12-19T16:48:42.133Z"
+  },
+  {
+    "match": "Europa FC vs St Joseph's",
+    "league": "Premier Division",
+    "tier": "AVISO",
+    "probability": 0.5000427512992712,
+    "minute": 79,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado a cero en recta final, probabilidad alta del modelo sin factores de rechazo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-19T17:38:19.136Z",
+    "alertTimestamp": "2026-12-19T16:48:42.133Z"
   }
 ]
