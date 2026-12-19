@@ -1,127 +1,5 @@
 [
   {
-    "match": "Venezuela Sub17 (F) vs Zambia Sub17 (F)",
-    "league": "Mundial Sub17 (F)",
-    "tier": "AVISO",
-    "probability": 0.5420072742962857,
-    "minute": 78,
-    "scoreAtAlert": "2-2",
-    "finalScore": "3-2",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      4,
-      13,
-      54,
-      63,
-      100
-    ],
-    "timestamp": "2026-10-21T20:06:01.358Z",
-    "alertTimestamp": "2026-10-21T18:06:00.859Z"
-  },
-  {
-    "match": "Hapoel Segev Shalom vs Maccabi Ashkelon",
-    "league": "Division 4 - Regular Season",
-    "tier": "AVISO",
-    "probability": 0.8861466968298437,
-    "minute": 25,
-    "scoreAtAlert": "0-0",
-    "finalScore": "2-1",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido 0-0, minuto 25, alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-21T20:26:02.021Z",
-    "alertTimestamp": "2026-10-21T18:36:19.897Z"
-  },
-  {
-    "match": "Aston Villa vs Viking",
-    "league": "UEFA Champions League",
-    "tier": "AVISO",
-    "probability": 0.9125788191010632,
-    "minute": 26,
-    "scoreAtAlert": "3-0",
-    "finalScore": "3-1",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido no resuelto, xG estimado alto, y muchas llegadas al área.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      23,
-      37,
-      62,
-      84
-    ],
-    "timestamp": "2026-10-21T20:55:56.441Z",
-    "alertTimestamp": "2026-10-21T19:06:02.308Z"
-  },
-  {
-    "match": "Real Madrid vs RB Leipzig",
-    "league": "UEFA Champions League",
-    "tier": "AVISO",
-    "probability": 0.8843940309366861,
-    "minute": 25,
-    "scoreAtAlert": "3-1",
-    "finalScore": "4-1",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido parejo, sin goles, y con alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      44,
-      52,
-      83,
-      85,
-      87
-    ],
-    "timestamp": "2026-10-21T20:55:56.656Z",
-    "alertTimestamp": "2026-10-21T19:06:02.308Z"
-  },
-  {
-    "match": "Bayern Munich vs Arsenal",
-    "league": "UEFA Champions League",
-    "tier": "AVISO",
-    "probability": 0.8947489410830585,
-    "minute": 26,
-    "scoreAtAlert": "2-2",
-    "finalScore": "2-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido abierto, marcador ajustado, y el xG estimado no es fiable para rechazar.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      25,
-      35,
-      61,
-      82
-    ],
-    "timestamp": "2026-10-21T20:55:57.094Z",
-    "alertTimestamp": "2026-10-21T19:06:02.308Z"
-  },
-  {
     "match": "Real Betis vs Feyenoord",
     "league": "UEFA Champions League",
     "tier": "AVISO",
@@ -22713,5 +22591,123 @@
     ],
     "timestamp": "2026-12-19T18:38:13.738Z",
     "alertTimestamp": "2026-12-19T16:48:42.133Z"
+  },
+  {
+    "match": "Racing Club De France vs Le Havre",
+    "league": "Copa de Francia - 32avos de final",
+    "tier": "AVISO",
+    "probability": 0.846357275995163,
+    "minute": 20,
+    "scoreAtAlert": "1-2",
+    "finalScore": "1-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado al minuto 20 con buen ritmo ofensivo inicial y xG estimado favorable.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      60,
+      61,
+      89
+    ],
+    "timestamp": "2026-12-19T18:58:11.107Z",
+    "alertTimestamp": "2026-12-19T17:08:16.648Z"
+  },
+  {
+    "match": "Chateaubriant vs Brest",
+    "league": "Copa de Francia - 32avos de final",
+    "tier": "AVISO",
+    "probability": 0.8669574935921229,
+    "minute": 20,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-1",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado tempranero con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      91
+    ],
+    "timestamp": "2026-12-19T18:58:11.317Z",
+    "alertTimestamp": "2026-12-19T17:08:16.648Z"
+  },
+  {
+    "match": "Lannion vs Le Mans",
+    "league": "Copa de Francia - 32avos de final",
+    "tier": "AVISO",
+    "probability": 0.8288215632849851,
+    "minute": 20,
+    "scoreAtAlert": "0-2",
+    "finalScore": "0-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado y temprano con dominio visitante, sin motivos para bloquear la alerta.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      52,
+      78
+    ],
+    "timestamp": "2026-12-19T18:58:11.514Z",
+    "alertTimestamp": "2026-12-19T17:08:16.648Z"
+  },
+  {
+    "match": "Ikorodu United vs Nasarawa United",
+    "league": "NPFL - Temporada Regular",
+    "tier": "AVISO",
+    "probability": 0.694727707242786,
+    "minute": 61,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado con ritmo aceptable de remates al arco y sin motivos para bloquear la alerta.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      69
+    ],
+    "timestamp": "2026-12-19T19:08:10.586Z",
+    "alertTimestamp": "2026-12-19T17:08:16.648Z"
+  },
+  {
+    "match": "Cercle Brugge vs Zulte Waregem",
+    "league": "Jupiler Pro League",
+    "tier": "AVISO",
+    "probability": 0.8541484925185946,
+    "minute": 22,
+    "scoreAtAlert": "3-3",
+    "finalScore": "3-3",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido disputado con llegada visitante, buen volumen ofensivo temprano y alta probabilidad según el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      32,
+      45,
+      48,
+      54,
+      56,
+      93
+    ],
+    "timestamp": "2026-12-19T19:18:12.010Z",
+    "alertTimestamp": "2026-12-19T17:18:14.606Z"
   }
 ]
