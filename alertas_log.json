@@ -1,183 +1,5 @@
 [
   {
-    "match": "Real Betis vs Feyenoord",
-    "league": "UEFA Champions League",
-    "tier": "AVISO",
-    "probability": 0.5380803388686682,
-    "minute": 79,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido no resuelto, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      59
-    ],
-    "timestamp": "2026-10-21T20:55:57.370Z",
-    "alertTimestamp": "2026-10-21T19:06:02.308Z"
-  },
-  {
-    "match": "Inter Milan vs Shakhtar Donetsk",
-    "league": "UEFA Champions League",
-    "tier": "AVISO",
-    "probability": 0.5913594359036543,
-    "minute": 76,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado sin goles, un equipo con 10 jugadores y alta probabilidad de gol.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      77
-    ],
-    "timestamp": "2026-10-21T20:55:57.586Z",
-    "alertTimestamp": "2026-10-21T19:06:02.308Z"
-  },
-  {
-    "match": "Sporting CP vs LASK Linz",
-    "league": "UEFA Champions League",
-    "tier": "AVISO",
-    "probability": 0.8975687235778504,
-    "minute": 25,
-    "scoreAtAlert": "2-3",
-    "finalScore": "2-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido igualado, alta probabilidad de gol según el modelo, sin razones claras para rechazar.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      5,
-      15,
-      63,
-      68,
-      89
-    ],
-    "timestamp": "2026-10-21T21:05:57.544Z",
-    "alertTimestamp": "2026-10-21T19:06:02.308Z"
-  },
-  {
-    "match": "Colo Colo (F) vs Caracas (F)",
-    "league": "CONMEBOL Libertadores Femenina - Fase de grupos",
-    "tier": "AVISO",
-    "probability": 0.5487888252231649,
-    "minute": 79,
-    "scoreAtAlert": "1-0",
-    "finalScore": "3-0",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido con marcador ajustado y tiempo restante, sin datos de xG reales para desestimar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      37,
-      46,
-      92
-    ],
-    "timestamp": "2026-10-22T02:43:56.793Z",
-    "alertTimestamp": "2026-10-21T20:55:55.370Z"
-  },
-  {
-    "match": "Deportivo Mixco vs CSD Municipal",
-    "league": "Liga Nacional - Apertura",
-    "tier": "AVISO",
-    "probability": 0.899165303639716,
-    "minute": 21,
-    "scoreAtAlert": "0-0",
-    "finalScore": "0-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado sin goles, con alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-22T02:43:56.824Z",
-    "alertTimestamp": "2026-10-21T21:05:56.409Z"
-  },
-  {
-    "match": "Independiente Santa Fe vs Jaguares de Córdoba",
-    "league": "Liga BetPlay Dimayor - Clausura",
-    "tier": "AVISO",
-    "probability": 0.5161681253540937,
-    "minute": 76,
-    "scoreAtAlert": "1-0",
-    "finalScore": "2-1",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido abierto, xG estimado no confiable, y modelo indica alta probabilidad de gol.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      5,
-      81,
-      92
-    ],
-    "timestamp": "2026-10-22T16:55:42.456Z",
-    "alertTimestamp": "2026-10-22T02:43:56.632Z"
-  },
-  {
-    "match": "SC Arad vs Hapoel Yeruham",
-    "league": "Division 4 - Regular Season",
-    "tier": "AVISO",
-    "probability": 0.5407934682908642,
-    "minute": 79,
-    "scoreAtAlert": "2-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido no resuelto, alta probabilidad de gol según el modelo.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-22T18:15:41.264Z",
-    "alertTimestamp": "2026-10-22T16:55:40.784Z"
-  },
-  {
-    "match": "Ironi Ashkelon vs Sekzia Nes Ziona",
-    "league": "Division 4 - Regular Season",
-    "tier": "AVISO",
-    "probability": 0.5387179043156706,
-    "minute": 79,
-    "scoreAtAlert": "0-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado sin goles, con alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-22T18:15:41.446Z",
-    "alertTimestamp": "2026-10-22T16:55:40.784Z"
-  },
-  {
     "match": "Inter Escaldes vs CS Universitatea Craiova",
     "league": "UEFA Conference League",
     "tier": "AVISO",
@@ -22709,5 +22531,186 @@
     ],
     "timestamp": "2026-12-19T19:18:12.010Z",
     "alertTimestamp": "2026-12-19T17:18:14.606Z"
+  },
+  {
+    "match": "Fortuna Sittard vs Sparta Rotterdam",
+    "league": "Eredivisie",
+    "tier": "AVISO",
+    "probability": 0.851621481250784,
+    "minute": 21,
+    "scoreAtAlert": "1-2",
+    "finalScore": "1-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado en fase temprana con llegadas visitantes y alta probabilidad estimada de gol.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      36,
+      64,
+      78
+    ],
+    "timestamp": "2026-12-19T19:48:06.210Z",
+    "alertTimestamp": "2026-12-19T17:48:29.434Z"
+  },
+  {
+    "match": "Birzebbuga St. Peters vs Saint Andrews",
+    "league": "FA Trophy - 16avos de final",
+    "tier": "AVISO",
+    "probability": 0.8539878693119878,
+    "minute": 20,
+    "scoreAtAlert": "3-0",
+    "finalScore": "3-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Minuto 20 con empate a cero, alta probabilidad estimada por el modelo sin razones concretas para rechazar.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      26,
+      31,
+      64
+    ],
+    "timestamp": "2026-12-19T19:48:06.791Z",
+    "alertTimestamp": "2026-12-19T18:08:14.019Z"
+  },
+  {
+    "match": "Real Jaén vs Juventud Torremolinos",
+    "league": "Primera División RFEF",
+    "tier": "AVISO",
+    "probability": 0.8676616335062075,
+    "minute": 25,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-2",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con ventaja mínima, alta probabilidad del modelo y tiempo suficiente.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-19T19:58:03.768Z",
+    "alertTimestamp": "2026-12-19T17:48:29.434Z"
+  },
+  {
+    "match": "Conquense vs Atlético Tordesillas",
+    "league": "Segunda RFEF",
+    "tier": "AVISO",
+    "probability": 0.8866077767740093,
+    "minute": 24,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Alta probabilidad del modelo sin factores de rechazo concretos.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      33
+    ],
+    "timestamp": "2026-12-19T19:58:04.382Z",
+    "alertTimestamp": "2026-12-19T18:08:14.019Z"
+  },
+  {
+    "match": "Zabbar SP vs Gudja United",
+    "league": "FA Trophy - 16avos de final",
+    "tier": "AVISO",
+    "probability": 0.8547553192037234,
+    "minute": 20,
+    "scoreAtAlert": "3-0",
+    "finalScore": "3-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado en minuto 20 con alta probabilidad de gol estimada por el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-19T19:58:05.194Z",
+    "alertTimestamp": "2026-12-19T18:08:14.019Z"
+  },
+  {
+    "match": "Kifisia vs Atromitos Athinon",
+    "league": "Superliga Griega",
+    "tier": "AVISO",
+    "probability": 0.5185379849712857,
+    "minute": 76,
+    "scoreAtAlert": "2-1",
+    "finalScore": "2-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado a uno en recta final con alta probabilidad de gol y xG parejo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      36,
+      46,
+      85
+    ],
+    "timestamp": "2026-12-19T19:58:05.589Z",
+    "alertTimestamp": "2026-12-19T18:08:14.019Z"
+  },
+  {
+    "match": "Espanyol B vs CE Manresa",
+    "league": "Segunda RFEF",
+    "tier": "AVISO",
+    "probability": 0.8451460834785126,
+    "minute": 20,
+    "scoreAtAlert": "2-0",
+    "finalScore": "3-0",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido temprano y empate abierto, el modelo indica alta probabilidad de gol.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      66,
+      78,
+      95
+    ],
+    "timestamp": "2026-12-19T19:58:05.978Z",
+    "alertTimestamp": "2026-12-19T18:08:14.019Z"
+  },
+  {
+    "match": "Beitar Tel Aviv Holon F.C. vs Maccabi Ramat Hasharon",
+    "league": "Division 4 - Regular Season",
+    "tier": "AVISO",
+    "probability": 0.8932922606912183,
+    "minute": 22,
+    "scoreAtAlert": "3-0",
+    "finalScore": "3-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido en fase temprana con alta probabilidad de gol estimada por el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      51,
+      64
+    ],
+    "timestamp": "2026-12-19T20:08:06.612Z",
+    "alertTimestamp": "2026-12-19T18:18:16.146Z"
   }
 ]
