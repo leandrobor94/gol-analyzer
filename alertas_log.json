@@ -1,52 +1,5 @@
 [
   {
-    "match": "Radnicki 1923 vs Radnik Surdulica",
-    "league": "Super Liga",
-    "tier": "AVISO",
-    "probability": 0.5236215953433967,
-    "minute": 76,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido abierto, xG estimado no es real, y el modelo ya considera el tiempo.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      27
-    ],
-    "timestamp": "2026-10-23T17:57:46.103Z",
-    "alertTimestamp": "2026-10-23T16:47:48.207Z"
-  },
-  {
-    "match": "Al Khalidiyah vs Ittifaq Maqaba",
-    "league": "Premier League",
-    "tier": "AVISO",
-    "probability": 0.5440150064224453,
-    "minute": 76,
-    "scoreAtAlert": "2-2",
-    "finalScore": "2-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido no resuelto, ambos equipos sin remates a puerta, xG estimado no confiable.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      23,
-      46,
-      60,
-      80
-    ],
-    "timestamp": "2026-10-23T18:07:50.976Z",
-    "alertTimestamp": "2026-10-23T16:47:48.207Z"
-  },
-  {
     "match": "Tishreen SC vs Hottin",
     "league": "Premier League siria",
     "tier": "AVISO",
@@ -22677,5 +22630,49 @@
     ],
     "timestamp": "2026-12-20T19:33:48.071Z",
     "alertTimestamp": "2026-12-20T17:33:57.580Z"
+  },
+  {
+    "match": "Dinamo Bucuresti vs Rapid Bucuresti",
+    "league": "Liga1",
+    "tier": "AVISO",
+    "probability": 0.8757834148622674,
+    "minute": 22,
+    "scoreAtAlert": "1-2",
+    "finalScore": "1-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido parejo y temprano con llegadas al arco, buena expectativa de gol",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      35,
+      54,
+      89
+    ],
+    "timestamp": "2026-12-20T20:03:47.293Z",
+    "alertTimestamp": "2026-12-20T18:03:53.856Z"
+  },
+  {
+    "match": "Lincoln Red Imps vs Mons Calpe",
+    "league": "Premier Division",
+    "tier": "AVISO",
+    "probability": 0.8932922606912183,
+    "minute": 22,
+    "scoreAtAlert": "2-1",
+    "finalScore": "3-1",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido en empate temprano con alta probabilidad de gol segun el modelo estadistico.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-20T20:33:46.340Z",
+    "alertTimestamp": "2026-12-20T18:33:50.933Z"
   }
 ]
