@@ -1,25 +1,5 @@
 [
   {
-    "match": "Tishreen SC vs Hottin",
-    "league": "Premier League siria",
-    "tier": "AVISO",
-    "probability": 0.5803962403636023,
-    "minute": 77,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-1",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado sin goles, con minutos restantes y alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-23T18:17:47.879Z",
-    "alertTimestamp": "2026-10-23T16:47:48.207Z"
-  },
-  {
     "match": "Akhmat Grozny vs FC Orenburg",
     "league": "Premier Liga",
     "tier": "AVISO",
@@ -22674,5 +22654,25 @@
     "goalMinutes": [],
     "timestamp": "2026-12-20T20:33:46.340Z",
     "alertTimestamp": "2026-12-20T18:33:50.933Z"
+  },
+  {
+    "match": "Villarreal B vs Sant Andreu",
+    "league": "Primera División RFEF",
+    "tier": "AVISO",
+    "probability": 0.49246216724215974,
+    "minute": 77,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado a 11 minutos del final, alta probabilidad de gol según el modelo estadístico.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-20T21:33:52.540Z",
+    "alertTimestamp": "2026-12-20T19:33:47.219Z"
   }
 ]
