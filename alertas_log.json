@@ -1,77 +1,5 @@
 [
   {
-    "match": "China U17 vs Bahrain U17",
-    "league": "GFF U17 Gulf Cup",
-    "tier": "AVISO",
-    "probability": 0.8874781917794798,
-    "minute": 25,
-    "scoreAtAlert": "3-3",
-    "finalScore": "3-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido en desarrollo, marcador ajustado, sin datos de xG o chances claras para rechazar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      19,
-      29,
-      47,
-      62,
-      70,
-      80
-    ],
-    "timestamp": "2026-10-22T18:55:37.592Z",
-    "alertTimestamp": "2026-10-22T17:05:45.869Z"
-  },
-  {
-    "match": "MS Shikun HaMizrah vs Ihud Tzerei Abu - Gosh",
-    "league": "Division 4 - Regular Season",
-    "tier": "AVISO",
-    "probability": 0.8861466968298437,
-    "minute": 25,
-    "scoreAtAlert": "0-0",
-    "finalScore": "7-1",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido en curso, marcador 0-0, alta probabilidad de gol según el modelo.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-22T19:05:41.952Z",
-    "alertTimestamp": "2026-10-22T17:05:45.869Z"
-  },
-  {
-    "match": "Hapoel Herzliya vs Hapoel Azur",
-    "league": "Division 3",
-    "tier": "AVISO",
-    "probability": 0.8663066817569698,
-    "minute": 20,
-    "scoreAtAlert": "1-3",
-    "finalScore": "1-5",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido no resuelto, xG estimado no confiable, y un gol de diferencia es remontable.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      15,
-      22,
-      30,
-      85
-    ],
-    "timestamp": "2026-10-22T19:15:40.539Z",
-    "alertTimestamp": "2026-10-22T17:25:43.412Z"
-  },
-  {
     "match": "Maccabi Bnei Abu Snan vs Ahva Kfar Manda",
     "league": "Division 4 - Regular Season",
     "tier": "AVISO",
@@ -22698,5 +22626,71 @@
     ],
     "timestamp": "2026-12-20T02:29:19.370Z",
     "alertTimestamp": "2026-12-19T21:08:03.528Z"
+  },
+  {
+    "match": "Marsaxlokk vs Luqa",
+    "league": "FA Trophy - 16avos de final",
+    "tier": "AVISO",
+    "probability": 0.5715656707898484,
+    "minute": 75,
+    "scoreAtAlert": "2-0",
+    "finalScore": "2-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Aun quedan minutos, hay diferencia de dos goles y Luqa no muestra poder ofensivo con tiros al arco.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      16,
+      73
+    ],
+    "timestamp": "2026-12-20T17:23:50.789Z",
+    "alertTimestamp": "2026-12-20T17:04:00.138Z"
+  },
+  {
+    "match": "Nacional Madeira vs Moreirense",
+    "league": "Primeira Liga",
+    "tier": "AVISO",
+    "probability": 0.5174243967126998,
+    "minute": 77,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Empate avanzado con alta probabilidad de gol restante y buen volumen ofensivo local.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      2,
+      71
+    ],
+    "timestamp": "2026-12-20T17:33:59.185Z",
+    "alertTimestamp": "2026-12-20T17:04:00.138Z"
+  },
+  {
+    "match": "CD Cieza vs Real Murcia Imperial",
+    "league": "Segunda RFEF",
+    "tier": "AVISO",
+    "probability": 0.5587199561558309,
+    "minute": 76,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Alta probabilidad estimada por el modelo en los ultimos minutos con empate abierto.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-20T17:53:58.916Z",
+    "alertTimestamp": "2026-12-20T17:04:00.138Z"
   }
 ]
