@@ -1,102 +1,5 @@
 [
   {
-    "match": "Kauno Zalgiris vs Brann",
-    "league": "UEFA Conference League",
-    "tier": "AVISO",
-    "probability": 0.8841850392428481,
-    "minute": 21,
-    "scoreAtAlert": "1-4",
-    "finalScore": "1-4",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido igualado, muchas ocasiones claras y xG alto (aunque estimado).",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      7,
-      12,
-      25,
-      40,
-      85
-    ],
-    "timestamp": "2026-10-22T18:45:39.091Z",
-    "alertTimestamp": "2026-10-22T16:55:40.784Z"
-  },
-  {
-    "match": "Pafos FC vs Riga",
-    "league": "UEFA Conference League",
-    "tier": "AVISO",
-    "probability": 0.8556941208699819,
-    "minute": 21,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido igualado, sin goles, y con chances claras. No hay razón para no alertar.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      67,
-      76
-    ],
-    "timestamp": "2026-10-22T18:45:39.311Z",
-    "alertTimestamp": "2026-10-22T16:55:40.784Z"
-  },
-  {
-    "match": "OFI Crete vs Bayer Leverkusen",
-    "league": "UEFA Europa League",
-    "tier": "AVISO",
-    "probability": 0.8566237989234144,
-    "minute": 20,
-    "scoreAtAlert": "0-2",
-    "finalScore": "0-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido en fase inicial, marcador 0-0, y alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      35,
-      37
-    ],
-    "timestamp": "2026-10-22T18:45:39.501Z",
-    "alertTimestamp": "2026-10-22T16:55:40.784Z"
-  },
-  {
-    "match": "Juventus vs Rennes",
-    "league": "UEFA Europa League",
-    "tier": "AVISO",
-    "probability": 0.8619209286197761,
-    "minute": 20,
-    "scoreAtAlert": "3-2",
-    "finalScore": "2-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido empatado, muchas chances de gol y xG estimado. No hay razón para no alertar.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      5,
-      15,
-      43,
-      67
-    ],
-    "timestamp": "2026-10-22T18:45:40.248Z",
-    "alertTimestamp": "2026-10-22T16:55:40.784Z"
-  },
-  {
     "match": "China U17 vs Bahrain U17",
     "league": "GFF U17 Gulf Cup",
     "tier": "AVISO",
@@ -22707,5 +22610,93 @@
     "goalMinutes": [],
     "timestamp": "2026-12-19T21:28:04.838Z",
     "alertTimestamp": "2026-12-19T19:18:10.767Z"
+  },
+  {
+    "match": "Racing Club (F) vs Boca Jrs (F)",
+    "league": "Trofeo de Campeonas (F) - Final",
+    "tier": "AVISO",
+    "probability": 0.8377679208408436,
+    "minute": 20,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado y temprano en la final, alta probabilidad estadistica restante.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-20T02:29:17.895Z",
+    "alertTimestamp": "2026-12-19T20:08:05.267Z"
+  },
+  {
+    "match": "CD Lugo vs Barakaldo",
+    "league": "Primera División RFEF",
+    "tier": "AVISO",
+    "probability": 0.8257809449741779,
+    "minute": 20,
+    "scoreAtAlert": "2-1",
+    "finalScore": "3-2",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado y en fase temprana con flujo ofensivo inicial normal.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-20T02:29:18.226Z",
+    "alertTimestamp": "2026-12-19T20:08:05.267Z"
+  },
+  {
+    "match": "Deportivo Madryn vs Colón",
+    "league": "Primera Nacional - Reducido - Final",
+    "tier": "AVISO",
+    "probability": 0.878836445869836,
+    "minute": 23,
+    "scoreAtAlert": "1-1",
+    "finalScore": "3-2",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido competitivo en fase inicial, alta probabilidad modelada para el resto del encuentro.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      2,
+      35,
+      52,
+      61,
+      73
+    ],
+    "timestamp": "2026-12-20T02:29:19.037Z",
+    "alertTimestamp": "2026-12-19T20:38:05.097Z"
+  },
+  {
+    "match": "Don Bosco vs America Des Cayes",
+    "league": "Ligue Haitienne",
+    "tier": "AVISO",
+    "probability": 0.878836445869836,
+    "minute": 23,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con ventaja minima en fase temprana y alta probabilidad estimada por el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      9
+    ],
+    "timestamp": "2026-12-20T02:29:19.370Z",
+    "alertTimestamp": "2026-12-19T21:08:03.528Z"
   }
 ]

@@ -1,66 +1,10 @@
 {
-  "alertedMatches": {
-    "4734488_AVISO": {
-      "timestamp": 1797707890766,
-      "minute": 76,
-      "tier": "AVISO"
-    },
-    "4752119_AVISO": {
-      "timestamp": 1797707890767,
-      "minute": 76,
-      "tier": "AVISO"
-    },
-    "4898495_AVISO": {
-      "timestamp": 1797707890767,
-      "minute": 60,
-      "tier": "AVISO"
-    },
-    "4754714_AVISO": {
-      "timestamp": 1797704890943,
-      "minute": 24,
-      "tier": "AVISO"
-    },
-    "4925538_AVISO": {
-      "timestamp": 1797705492539,
-      "minute": 22,
-      "tier": "AVISO"
-    },
-    "4925539_AVISO": {
-      "timestamp": 1797713287426,
-      "minute": 76,
-      "tier": "AVISO"
-    },
-    "4776030_AVISO": {
-      "timestamp": 1797709088589,
-      "minute": 76,
-      "tier": "AVISO"
-    },
-    "4922346_AVISO": {
-      "timestamp": 1797711503926,
-      "minute": 20,
-      "tier": "AVISO"
-    },
-    "4752131_AVISO": {
-      "timestamp": 1797711503926,
-      "minute": 20,
-      "tier": "AVISO"
-    },
-    "4907628_AVISO": {
-      "timestamp": 1797713884494,
-      "minute": 23,
-      "tier": "AVISO"
-    },
-    "4923876_AVISO": {
-      "timestamp": 1797715683837,
-      "minute": 23,
-      "tier": "AVISO"
-    }
-  },
+  "alertedMatches": {},
   "counters": {
-    "total": 9122,
-    "verified": 9098,
-    "withGoalTimeline": 6751,
+    "total": 9115,
+    "verified": 9104,
+    "withGoalTimeline": 6754,
     "modelVersion": 5
   },
-  "lastUpdated": "2026-12-19T21:28:05.278Z"
+  "lastUpdated": "2026-12-20T02:59:15.354Z"
 }
