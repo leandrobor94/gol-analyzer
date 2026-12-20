@@ -1,113 +1,5 @@
 [
   {
-    "match": "Maccabi Bnei Abu Snan vs Ahva Kfar Manda",
-    "league": "Division 4 - Regular Season",
-    "tier": "AVISO",
-    "probability": 0.545603316700951,
-    "minute": 76,
-    "scoreAtAlert": "1-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido no resuelto, alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      7,
-      92
-    ],
-    "timestamp": "2026-10-22T19:25:40.810Z",
-    "alertTimestamp": "2026-10-22T17:35:42.646Z"
-  },
-  {
-    "match": "Ironi Kfar Yona vs Hapoel Bnei Arara",
-    "league": "Division 4 - Regular Season",
-    "tier": "AVISO",
-    "probability": 0.8861466968298437,
-    "minute": 25,
-    "scoreAtAlert": "0-0",
-    "finalScore": "4-0",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido igualado sin goles, con alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-22T19:36:00.350Z",
-    "alertTimestamp": "2026-10-22T16:55:40.784Z"
-  },
-  {
-    "match": "Deportivo Riestra (Reserva) vs Central Córdoba (Reserva)",
-    "league": "Liga Profesional - Reserva - Clausura",
-    "tier": "AVISO",
-    "probability": 0.5645788390767627,
-    "minute": 76,
-    "scoreAtAlert": "2-1",
-    "finalScore": "3-1",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido de reserva con 2 rojas, marcador ajustado y xG estimado no confiable. ",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-22T19:55:40.617Z",
-    "alertTimestamp": "2026-10-22T18:05:42.624Z"
-  },
-  {
-    "match": "Chile Sub17 (F) vs México Sub17 (F)",
-    "league": "Mundial Sub17 (F)",
-    "tier": "AVISO",
-    "probability": 0.883071295570785,
-    "minute": 25,
-    "scoreAtAlert": "1-3",
-    "finalScore": "1-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido no resuelto, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      12,
-      35,
-      65,
-      83
-    ],
-    "timestamp": "2026-10-22T20:05:41.946Z",
-    "alertTimestamp": "2026-10-22T18:05:42.624Z"
-  },
-  {
-    "match": "Huracán (Reserva) vs Boca Juniors (Reserva)",
-    "league": "Liga Profesional - Reserva - Clausura",
-    "tier": "AVISO",
-    "probability": 0.5232120264844868,
-    "minute": 77,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido de reserva con marcador ajustado y xG estimado, no hay razón para rechazar.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-22T20:05:42.125Z",
-    "alertTimestamp": "2026-10-22T18:05:42.624Z"
-  },
-  {
     "match": "Hibernians Paola vs Gzira United",
     "league": "Premier League",
     "tier": "AVISO",
@@ -22691,6 +22583,116 @@
     },
     "goalMinutes": [],
     "timestamp": "2026-12-20T17:53:58.916Z",
+    "alertTimestamp": "2026-12-20T17:04:00.138Z"
+  },
+  {
+    "match": "Yamoussoukro FC vs Tchologo",
+    "league": "Ligue 1",
+    "tier": "AVISO",
+    "probability": 0.550868180708397,
+    "minute": 77,
+    "scoreAtAlert": "1-1",
+    "finalScore": "3-1",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Probabilidad alta del modelo con marcador empatado a falta de pocos minutos.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      2,
+      43,
+      48
+    ],
+    "timestamp": "2026-12-20T18:03:56.223Z",
+    "alertTimestamp": "2026-12-20T17:04:00.138Z"
+  },
+  {
+    "match": "Puskas FC Academy vs Zalaegerszegi TE",
+    "league": "OTP Bank Liga",
+    "tier": "AVISO",
+    "probability": 0.49032606755473856,
+    "minute": 77,
+    "scoreAtAlert": "0-2",
+    "finalScore": "0-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Alta probabilidad de gol restante y marcador ajustado favorable para alerta.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      48
+    ],
+    "timestamp": "2026-12-20T18:23:53.074Z",
+    "alertTimestamp": "2026-12-20T17:04:00.138Z"
+  },
+  {
+    "match": "Marseille Endoume vs Bourg-Péronnas",
+    "league": "Copa de Francia - 32avos de final",
+    "tier": "AVISO",
+    "probability": 0.6840185274063656,
+    "minute": 63,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado y eliminatoria abierta en copa, juego activo con llegadas.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      90
+    ],
+    "timestamp": "2026-12-20T18:33:51.580Z",
+    "alertTimestamp": "2026-12-20T17:04:00.138Z"
+  },
+  {
+    "match": "Ciudad De Lucena vs Atlético Central",
+    "league": "Segunda RFEF",
+    "tier": "AVISO",
+    "probability": 0.5400401363438023,
+    "minute": 77,
+    "scoreAtAlert": "0-1",
+    "finalScore": "0-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado a cero en recta final con alta probabilidad de gol estimada por el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      78
+    ],
+    "timestamp": "2026-12-20T18:33:51.686Z",
+    "alertTimestamp": "2026-12-20T17:04:00.138Z"
+  },
+  {
+    "match": "Al Shomooa SC vs Al-Khmes",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.5400401363438023,
+    "minute": 77,
+    "scoreAtAlert": "1-0",
+    "finalScore": "3-0",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Probabilidad de gol alta segun modelo en tramo final sin restricciones concretas.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-20T18:43:48.816Z",
     "alertTimestamp": "2026-12-20T17:04:00.138Z"
   }
 ]
