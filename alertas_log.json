@@ -1,152 +1,5 @@
 [
   {
-    "match": "Hibernians Paola vs Gzira United",
-    "league": "Premier League",
-    "tier": "AVISO",
-    "probability": 0.536564176465058,
-    "minute": 76,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado, con un jugador menos y alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      28,
-      41,
-      86
-    ],
-    "timestamp": "2026-10-22T20:35:39.598Z",
-    "alertTimestamp": "2026-10-22T18:35:40.652Z"
-  },
-  {
-    "match": "Bournemouth vs AC Milan",
-    "league": "UEFA Europa League",
-    "tier": "AVISO",
-    "probability": 0.636479441407531,
-    "minute": 64,
-    "scoreAtAlert": "3-0",
-    "finalScore": "3-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido no resuelto, a pesar del 2-0 y la expulsión, el xG es estimado y no confiable.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      8,
-      32,
-      84
-    ],
-    "timestamp": "2026-10-22T20:55:37.122Z",
-    "alertTimestamp": "2026-10-22T19:05:40.330Z"
-  },
-  {
-    "match": "Universidad de Chile (F) vs Deportivo Cali (F)",
-    "league": "CONMEBOL Libertadores Femenina - Fase de grupos",
-    "tier": "AVISO",
-    "probability": 0.5090819472056537,
-    "minute": 76,
-    "scoreAtAlert": "2-3",
-    "finalScore": "2-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido con alta probabilidad de gol, marcador ajustado y tiempo suficiente para cambios.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      7,
-      17,
-      35,
-      38,
-      39
-    ],
-    "timestamp": "2026-10-23T02:36:46.334Z",
-    "alertTimestamp": "2026-10-22T20:05:40.983Z"
-  },
-  {
-    "match": "Libertad (F) vs Nacional (F)",
-    "league": "CONMEBOL Libertadores Femenina - Fase de grupos",
-    "tier": "AVISO",
-    "probability": 0.5040061620312382,
-    "minute": 79,
-    "scoreAtAlert": "2-0",
-    "finalScore": "2-2",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "El marcador 2-0 no es definitivo y el modelo predice alta probabilidad de gol.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      14,
-      28,
-      67,
-      76
-    ],
-    "timestamp": "2026-10-23T02:36:46.415Z",
-    "alertTimestamp": "2026-10-22T20:05:40.983Z"
-  },
-  {
-    "match": "SD Atlético Nacional vs Universidad De Panamá Fc",
-    "league": "Liga Prom - Apertura - Conferencia Oeste - Zona Sur",
-    "tier": "AVISO",
-    "probability": 0.5100405735064436,
-    "minute": 79,
-    "scoreAtAlert": "1-2",
-    "finalScore": "1-3",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado, con un jugador menos y xG estimado. No hay razón concreta para no avisar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      32,
-      70,
-      87,
-      90
-    ],
-    "timestamp": "2026-10-23T02:56:45.441Z",
-    "alertTimestamp": "2026-10-23T02:36:45.706Z"
-  },
-  {
-    "match": "Ittihad Jeddah vs Diriyah",
-    "league": "Liga Profesional Saudí",
-    "tier": "AVISO",
-    "probability": 0.526592945243631,
-    "minute": 76,
-    "scoreAtAlert": "2-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido no resuelto, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      30,
-      77
-    ],
-    "timestamp": "2026-10-23T17:27:47.654Z",
-    "alertTimestamp": "2026-10-23T16:47:48.207Z"
-  },
-  {
     "match": "Radnicki 1923 vs Radnik Surdulica",
     "league": "Super Liga",
     "tier": "AVISO",
@@ -22694,5 +22547,135 @@
     "goalMinutes": [],
     "timestamp": "2026-12-20T18:43:48.816Z",
     "alertTimestamp": "2026-12-20T17:04:00.138Z"
+  },
+  {
+    "match": "Sporting Lagos vs Shooting Stars",
+    "league": "NPFL - Temporada Regular",
+    "tier": "AVISO",
+    "probability": 0.4956850174594909,
+    "minute": 77,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado a falta de 13 minutos, alta probabilidad de gol del modelo estadistico.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      32,
+      50
+    ],
+    "timestamp": "2026-12-20T19:03:49.130Z",
+    "alertTimestamp": "2026-12-20T17:04:00.138Z"
+  },
+  {
+    "match": "Pontevedra vs CD Mirandés",
+    "league": "Primera División RFEF",
+    "tier": "AVISO",
+    "probability": 0.8577347518014319,
+    "minute": 21,
+    "scoreAtAlert": "2-0",
+    "finalScore": "2-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido en empate temprano con alta probabilidad de gol según el modelo estadístico.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-20T19:13:47.406Z",
+    "alertTimestamp": "2026-12-20T17:13:51.519Z"
+  },
+  {
+    "match": "Mérida vs Extremadura UD",
+    "league": "Primera División RFEF",
+    "tier": "AVISO",
+    "probability": 0.8469256582771361,
+    "minute": 21,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-2",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Minuto 21, empate sin goles, alta probabilidad estimada por el modelo para el resto del partido.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-20T19:23:47.947Z",
+    "alertTimestamp": "2026-12-20T17:13:51.519Z"
+  },
+  {
+    "match": "Andorra CF vs Cádiz",
+    "league": "LaLiga 2",
+    "tier": "AVISO",
+    "probability": 0.8430361191692012,
+    "minute": 22,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido en empate temprano con probabilidad estadística favorable para la alerta de gol.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      64
+    ],
+    "timestamp": "2026-12-20T19:23:48.229Z",
+    "alertTimestamp": "2026-12-20T17:33:57.580Z"
+  },
+  {
+    "match": "Alavés vs Elche CF",
+    "league": "LaLiga",
+    "tier": "AVISO",
+    "probability": 0.847756220294975,
+    "minute": 23,
+    "scoreAtAlert": "2-0",
+    "finalScore": "2-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado temprano con llegadas locales y tiros a puerta.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      59,
+      71
+    ],
+    "timestamp": "2026-12-20T19:23:48.328Z",
+    "alertTimestamp": "2026-12-20T17:33:57.580Z"
+  },
+  {
+    "match": "Getafe CF vs Levante UD",
+    "league": "LaLiga",
+    "tier": "AVISO",
+    "probability": 0.8627495157243729,
+    "minute": 22,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado y temprano, alta probabilidad segun el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      91
+    ],
+    "timestamp": "2026-12-20T19:33:48.071Z",
+    "alertTimestamp": "2026-12-20T17:33:57.580Z"
   }
 ]

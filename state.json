@@ -82,10 +82,10 @@
     }
   },
   "counters": {
-    "total": 9177,
-    "verified": 9136,
-    "withGoalTimeline": 6793,
+    "total": 9178,
+    "verified": 9152,
+    "withGoalTimeline": 6806,
     "modelVersion": 5
   },
-  "lastUpdated": "2026-12-20T18:53:50.061Z"
+  "lastUpdated": "2026-12-20T19:53:46.620Z"
 }
