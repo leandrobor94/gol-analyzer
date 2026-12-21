@@ -1,131 +1,5 @@
 [
   {
-    "match": "Akhmat Grozny vs FC Orenburg",
-    "league": "Premier Liga",
-    "tier": "AVISO",
-    "probability": 0.5487127529754118,
-    "minute": 78,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido abierto, marcador ajustado y xG estimado no es fiable para rechazar.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      38
-    ],
-    "timestamp": "2026-10-23T18:27:47.104Z",
-    "alertTimestamp": "2026-10-23T16:47:48.207Z"
-  },
-  {
-    "match": "Al Jazeera vs Al Faisaly",
-    "league": "Pro League",
-    "tier": "AVISO",
-    "probability": 0.6472513928250386,
-    "minute": 62,
-    "scoreAtAlert": "2-2",
-    "finalScore": "2-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado, muchos tiros a puerta del visitante, y el modelo da alta probabilidad.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      1,
-      7,
-      29,
-      35
-    ],
-    "timestamp": "2026-10-23T18:27:48.621Z",
-    "alertTimestamp": "2026-10-23T16:47:48.207Z"
-  },
-  {
-    "match": "Al Sailiya vs Al Rayyan",
-    "league": "Liga de Catar",
-    "tier": "AVISO",
-    "probability": 0.8761450923125442,
-    "minute": 21,
-    "scoreAtAlert": "1-6",
-    "finalScore": "1-6",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido abierto, muchas chances de gol, xG estimado no es real.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      20,
-      22,
-      43,
-      51,
-      58,
-      67,
-      70
-    ],
-    "timestamp": "2026-10-23T18:47:50.554Z",
-    "alertTimestamp": "2026-10-23T16:47:48.207Z"
-  },
-  {
-    "match": "Egipto Sub17 vs Yemen U17",
-    "league": "GFF U17 Gulf Cup",
-    "tier": "AVISO",
-    "probability": 0.8895465828662441,
-    "minute": 24,
-    "scoreAtAlert": "4-1",
-    "finalScore": "5-1",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido igualado sin goles, con alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      23,
-      43,
-      73,
-      79,
-      81
-    ],
-    "timestamp": "2026-10-23T18:57:45.444Z",
-    "alertTimestamp": "2026-10-23T17:07:49.778Z"
-  },
-  {
-    "match": "Randers FC vs Brondby IF",
-    "league": "Superliga",
-    "tier": "AVISO",
-    "probability": 0.5175526346460141,
-    "minute": 77,
-    "scoreAtAlert": "1-3",
-    "finalScore": "1-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido no resuelto, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      15,
-      45,
-      60,
-      64
-    ],
-    "timestamp": "2026-10-23T18:57:46.690Z",
-    "alertTimestamp": "2026-10-23T17:07:49.778Z"
-  },
-  {
     "match": "FC Gutersloh vs SC Wiedenbrück",
     "league": "Regionalliga - West",
     "tier": "AVISO",
@@ -22674,5 +22548,108 @@
     "goalMinutes": [],
     "timestamp": "2026-12-20T21:33:52.540Z",
     "alertTimestamp": "2026-12-20T19:33:47.219Z"
+  },
+  {
+    "match": "Ouanaminthe vs Racing Des Gônaïves",
+    "league": "Ligue Haitienne",
+    "tier": "AVISO",
+    "probability": 0.8831164763062829,
+    "minute": 25,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado en primera mitad con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-21T02:45:02.581Z",
+    "alertTimestamp": "2026-12-20T20:03:46.441Z"
+  },
+  {
+    "match": "Mount Pleasant vs Tru-Juice FC",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8506491340426489,
+    "minute": 21,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Minuto 21 con empate a cero, alta probabilidad estimada por el modelo sin razones concretas para rechazar.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-21T02:45:02.678Z",
+    "alertTimestamp": "2026-12-20T20:03:46.441Z"
+  },
+  {
+    "match": "Humble Lions vs Tivoli Gardens",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8703204854915224,
+    "minute": 23,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-1",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 80,
+      "reason": "Partido empatado temprano con alta probabilidad de gol del modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-21T02:45:02.716Z",
+    "alertTimestamp": "2026-12-20T20:03:46.441Z"
+  },
+  {
+    "match": "Santa Clara vs Guimarães",
+    "league": "Primeira Liga",
+    "tier": "AVISO",
+    "probability": 0.8679549046822853,
+    "minute": 24,
+    "scoreAtAlert": "0-0",
+    "finalScore": "1-1",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido parejo con llegadas en el primer tiempo y alta probabilidad segun el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      63,
+      96
+    ],
+    "timestamp": "2026-12-21T02:45:02.956Z",
+    "alertTimestamp": "2026-12-20T20:33:45.493Z"
+  },
+  {
+    "match": "AS Capoise vs Tempete",
+    "league": "Ligue Haitienne",
+    "tier": "AVISO",
+    "probability": 0.550868180708397,
+    "minute": 77,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Empate tardio, partido abierto con alta probabilidad segun el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-21T02:45:02.993Z",
+    "alertTimestamp": "2026-12-20T20:33:45.493Z"
   }
 ]
