@@ -1,28 +1,5 @@
 [
   {
-    "match": "Dortmund II vs Bonner SC",
-    "league": "Regionalliga - West",
-    "tier": "AVISO",
-    "probability": 0.8852992300403595,
-    "minute": 26,
-    "scoreAtAlert": "2-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido igualado, sin goles, y con alta probabilidad de gol según el modelo.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      36,
-      84
-    ],
-    "timestamp": "2026-10-23T19:27:48.369Z",
-    "alertTimestamp": "2026-10-23T17:37:48.847Z"
-  },
-  {
     "match": "Chaves vs Vizela",
     "league": "Segunda división de Portugal",
     "tier": "AVISO",
@@ -22646,5 +22623,25 @@
     "goalMinutes": [],
     "timestamp": "2026-12-22T00:06:31.265Z",
     "alertTimestamp": "2026-12-21T22:06:31.662Z"
+  },
+  {
+    "match": "Caernarfon vs Haverfordwest",
+    "league": "Cymru Premier",
+    "tier": "AVISO",
+    "probability": 0.8695795459192082,
+    "minute": 22,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Minuto 22 con empate a cero, alta probabilidad estimada por el modelo sin razones concretas para rechazar.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-22T21:48:56.238Z",
+    "alertTimestamp": "2026-12-22T20:09:01.737Z"
   }
 ]
