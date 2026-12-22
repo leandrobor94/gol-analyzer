@@ -1,10 +1,10 @@
 {
   "alertedMatches": {},
   "counters": {
-    "total": 9075,
-    "verified": 9066,
-    "withGoalTimeline": 6747,
+    "total": 9015,
+    "verified": 8994,
+    "withGoalTimeline": 6705,
     "modelVersion": 5
   },
-  "lastUpdated": "2026-12-22T01:36:31.794Z"
+  "lastUpdated": "2026-12-22T19:48:56.657Z"
 }
