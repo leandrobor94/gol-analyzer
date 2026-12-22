@@ -1127741,12 +1127741,20 @@
     "alertMinute": null,
     "aiDecision": null,
     "bet": null,
-    "finalScore": null,
-    "goalAfterAnalysis": null,
-    "goalWithin15": null,
-    "goalMinutes": null,
+    "finalScore": {
+      "home": 3,
+      "away": 1
+    },
+    "goalAfterAnalysis": false,
+    "goalWithin15": false,
+    "goalMinutes": [
+      36,
+      49,
+      62,
+      75
+    ],
     "nextGoalMinute": null,
-    "predictionCorrect": null,
+    "predictionCorrect": true,
     "alertCorrect": null,
     "probability": 0.06247472405968426,
     "probability15": 0.042915194519437816,
@@ -1127826,6 +1127834,14 @@
     "lambda": 0.04386327548819599,
     "strength": 1.2501,
     "goalsMarket": null,
-    "lastAnalyzedAt": "2026-12-22T22:38:55.368Z"
+    "lastAnalyzedAt": "2026-12-22T22:38:55.368Z",
+    "goalSides": [
+      "away",
+      "home",
+      "home",
+      "home"
+    ],
+    "timelineConsistent": true,
+    "actualScorer": null
   }
 ]
