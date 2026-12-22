@@ -1,30 +1,5 @@
 [
   {
-    "match": "FC Gutersloh vs SC Wiedenbrück",
-    "league": "Regionalliga - West",
-    "tier": "AVISO",
-    "probability": 0.8852992300403595,
-    "minute": 26,
-    "scoreAtAlert": "3-1",
-    "finalScore": "3-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido igualado, sin goles y con alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      28,
-      45,
-      73,
-      76
-    ],
-    "timestamp": "2026-10-23T19:27:48.213Z",
-    "alertTimestamp": "2026-10-23T17:37:48.847Z"
-  },
-  {
     "match": "Dortmund II vs Bonner SC",
     "league": "Regionalliga - West",
     "tier": "AVISO",
@@ -22651,5 +22626,25 @@
     "goalMinutes": [],
     "timestamp": "2026-12-21T02:45:02.993Z",
     "alertTimestamp": "2026-12-20T20:33:45.493Z"
+  },
+  {
+    "match": "Chapelton vs Montego Bay Utd",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8590594079462605,
+    "minute": 21,
+    "scoreAtAlert": "2-1",
+    "finalScore": "2-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Empate temprano 1-1 con alta probabilidad de gol restante segun el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-22T00:06:31.265Z",
+    "alertTimestamp": "2026-12-21T22:06:31.662Z"
   }
 ]
