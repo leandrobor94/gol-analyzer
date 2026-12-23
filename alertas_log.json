@@ -1,82 +1,5 @@
 [
   {
-    "match": "Nueva Zelanda Sub17 (F) vs Alemania (F) Sub17",
-    "league": "Mundial Sub17 (F)",
-    "tier": "AVISO",
-    "probability": 0.613389530752262,
-    "minute": 68,
-    "scoreAtAlert": "0-2",
-    "finalScore": "0-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Alemania tiene 12 tiros a puerta y una tarjeta roja, lo que indica un juego abierto.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      47,
-      56
-    ],
-    "timestamp": "2026-10-23T19:57:43.922Z",
-    "alertTimestamp": "2026-10-23T18:07:49.900Z"
-  },
-  {
-    "match": "Manchester City Sub21 vs Stoke City Sub21",
-    "league": "Premier League 2 - Temporada Regular",
-    "tier": "AVISO",
-    "probability": 0.6897355543663173,
-    "minute": 61,
-    "scoreAtAlert": "3-3",
-    "finalScore": "4-3",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido con marcador ajustado, muchos minutos por jugar y alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      49,
-      62,
-      66,
-      75,
-      80,
-      90,
-      94
-    ],
-    "timestamp": "2026-10-23T19:57:44.092Z",
-    "alertTimestamp": "2026-10-23T18:07:49.900Z"
-  },
-  {
-    "match": "Qadisiya vs Al Hilal Riyadh",
-    "league": "Liga Profesional Saudí",
-    "tier": "AVISO",
-    "probability": 0.5280342319866583,
-    "minute": 77,
-    "scoreAtAlert": "2-3",
-    "finalScore": "2-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido abierto, ambos equipos generando. El xG es estimado, no es un factor para rechazar.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      21,
-      31,
-      77,
-      84,
-      87
-    ],
-    "timestamp": "2026-10-23T19:57:44.898Z",
-    "alertTimestamp": "2026-10-23T18:07:49.900Z"
-  },
-  {
     "match": "UTC Cajamarca vs FBC Melgar",
     "league": "Liga 1 - Clausura",
     "tier": "AVISO",
@@ -22634,5 +22557,70 @@
     "goalMinutes": [],
     "timestamp": "2026-12-23T21:41:14.478Z",
     "alertTimestamp": "2026-12-23T19:51:15.390Z"
+  },
+  {
+    "match": "Portmore United vs Cavalier FC",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8741921728163726,
+    "minute": 21,
+    "scoreAtAlert": "2-0",
+    "finalScore": "2-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 21 con alta probabilidad de gol estimada por el modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-23T22:01:14.181Z",
+    "alertTimestamp": "2026-12-23T20:01:14.168Z"
+  },
+  {
+    "match": "Tivoli Gardens vs Treasure Beach Fc",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8785454792864936,
+    "minute": 21,
+    "scoreAtAlert": "4-2",
+    "finalScore": "4-2",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado tempranamente con alta probabilidad de gol y buen ritmo de remates al arco.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-23T22:11:13.900Z",
+    "alertTimestamp": "2026-12-23T20:11:13.215Z"
+  },
+  {
+    "match": "Tondela vs Benfica B",
+    "league": "Segunda división de Portugal",
+    "tier": "AVISO",
+    "probability": 0.49736587186890824,
+    "minute": 76,
+    "scoreAtAlert": "2-2",
+    "finalScore": "2-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con marcador ajustado y alta probabilidad modelada para el tramo final.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      9,
+      20,
+      75,
+      87
+    ],
+    "timestamp": "2026-12-23T22:21:13.254Z",
+    "alertTimestamp": "2026-12-23T20:21:29.630Z"
   }
 ]
