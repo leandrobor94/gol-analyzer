@@ -1,29 +1,5 @@
 [
   {
-    "match": "UTC Cajamarca vs FBC Melgar",
-    "league": "Liga 1 - Clausura",
-    "tier": "AVISO",
-    "probability": 0.5113102700153608,
-    "minute": 77,
-    "scoreAtAlert": "0-2",
-    "finalScore": "1-2",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido no resuelto, ambos equipos con chances y xG estimado no confiable.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      7,
-      68,
-      87
-    ],
-    "timestamp": "2026-10-23T19:57:46.862Z",
-    "alertTimestamp": "2026-10-23T18:07:49.900Z"
-  },
-  {
     "match": "Al Ahli Jeddah vs Al Khaleej Club",
     "league": "Liga Profesional Saudí",
     "tier": "AVISO",
@@ -22622,5 +22598,27 @@
     ],
     "timestamp": "2026-12-23T22:21:13.254Z",
     "alertTimestamp": "2026-12-23T20:21:29.630Z"
+  },
+  {
+    "match": "Violette vs Racing Haitien",
+    "league": "Ligue Haitienne",
+    "tier": "AVISO",
+    "probability": 0.9052040125278158,
+    "minute": 21,
+    "scoreAtAlert": "1-2",
+    "finalScore": "1-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado tempranero, alta probabilidad de gol segun el modelo estadistico.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      14
+    ],
+    "timestamp": "2026-12-23T23:21:13.819Z",
+    "alertTimestamp": "2026-12-23T21:21:15.406Z"
   }
 ]
