@@ -1,29 +1,5 @@
 [
   {
-    "match": "Chaves vs Vizela",
-    "league": "Segunda división de Portugal",
-    "tier": "AVISO",
-    "probability": 0.5242159921618791,
-    "minute": 76,
-    "scoreAtAlert": "1-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": true,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido abierto, marcador ajustado y alta probabilidad de gol según el modelo.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      27,
-      85,
-      95
-    ],
-    "timestamp": "2026-10-23T19:57:43.052Z",
-    "alertTimestamp": "2026-10-23T17:57:44.324Z"
-  },
-  {
     "match": "Orlando Pirates vs African Stars",
     "league": "CAF Champions League - Clasificación",
     "tier": "AVISO",
@@ -22643,5 +22619,28 @@
     "goalMinutes": [],
     "timestamp": "2026-12-22T21:48:56.238Z",
     "alertTimestamp": "2026-12-22T20:09:01.737Z"
+  },
+  {
+    "match": "Vllaznia vs Fk Vora",
+    "league": "Abissnet Superiore",
+    "tier": "AVISO",
+    "probability": 0.6112099301526885,
+    "minute": 64,
+    "scoreAtAlert": "2-0",
+    "finalScore": "2-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con ventaja minima y tiempo suficiente para cambios en el marcador.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      61,
+      72
+    ],
+    "timestamp": "2026-12-23T19:21:13.700Z",
+    "alertTimestamp": "2026-12-23T18:51:20.336Z"
   }
 ]
