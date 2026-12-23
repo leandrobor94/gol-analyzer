@@ -1,53 +1,5 @@
 [
   {
-    "match": "Orlando Pirates vs African Stars",
-    "league": "CAF Champions League - Clasificación",
-    "tier": "AVISO",
-    "probability": 0.8842053437240639,
-    "minute": 26,
-    "scoreAtAlert": "4-0",
-    "finalScore": "4-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido en fase inicial, marcador ajustado, sin datos de xG reales para desestimar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      18,
-      45,
-      46,
-      77
-    ],
-    "timestamp": "2026-10-23T19:57:43.209Z",
-    "alertTimestamp": "2026-10-23T18:07:49.900Z"
-  },
-  {
-    "match": "NAC Breda vs Heracles",
-    "league": "Eerste Divisie",
-    "tier": "AVISO",
-    "probability": 0.5491970980393401,
-    "minute": 76,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado, muchos minutos restantes y chances claras para ambos equipos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      11,
-      19
-    ],
-    "timestamp": "2026-10-23T19:57:43.383Z",
-    "alertTimestamp": "2026-10-23T18:07:49.900Z"
-  },
-  {
     "match": "Nueva Zelanda Sub17 (F) vs Alemania (F) Sub17",
     "league": "Mundial Sub17 (F)",
     "tier": "AVISO",
@@ -22642,5 +22594,45 @@
     ],
     "timestamp": "2026-12-23T19:21:13.700Z",
     "alertTimestamp": "2026-12-23T18:51:20.336Z"
+  },
+  {
+    "match": "Arbroath vs Inverness CT",
+    "league": "Championship",
+    "tier": "AVISO",
+    "probability": 0.8629459127314497,
+    "minute": 21,
+    "scoreAtAlert": "0-1",
+    "finalScore": "0-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido en fase temprana con marcador abierto y suficiente tiempo restante.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-23T21:21:15.760Z",
+    "alertTimestamp": "2026-12-23T19:31:14.079Z"
+  },
+  {
+    "match": "Ross County vs Montrose",
+    "league": "League One Escocia",
+    "tier": "AVISO",
+    "probability": 0.6555900180836193,
+    "minute": 61,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado en minuto 61 con probabilidad alta de gol segun el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-23T21:41:14.478Z",
+    "alertTimestamp": "2026-12-23T19:51:15.390Z"
   }
 ]
