@@ -1,58 +1,5 @@
 [
   {
-    "match": "Al Ahli Jeddah vs Al Khaleej Club",
-    "league": "Liga Profesional Saudí",
-    "tier": "AVISO",
-    "probability": 0.6377754929822474,
-    "minute": 61,
-    "scoreAtAlert": "3-0",
-    "finalScore": "4-1",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido abierto, marcador ajustado y volumen de juego del local prometedor.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      11,
-      57,
-      61,
-      87,
-      96
-    ],
-    "timestamp": "2026-10-23T20:07:46.685Z",
-    "alertTimestamp": "2026-10-23T18:07:49.900Z"
-  },
-  {
-    "match": "Fulham Sub21 vs Brighton Sub21",
-    "league": "Premier League 2 - Temporada Regular",
-    "tier": "AVISO",
-    "probability": 0.5142250749938376,
-    "minute": 76,
-    "scoreAtAlert": "2-4",
-    "finalScore": "2-4",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado, muchos minutos por jugar y alta probabilidad de gol según el modelo.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      2,
-      11,
-      15,
-      70,
-      80,
-      83
-    ],
-    "timestamp": "2026-10-23T20:07:46.859Z",
-    "alertTimestamp": "2026-10-23T18:07:49.900Z"
-  },
-  {
     "match": "Stuttgart vs Borussia Mönchengladbach",
     "league": "Bundesliga",
     "tier": "AVISO",
@@ -22620,5 +22567,55 @@
     ],
     "timestamp": "2026-12-23T23:21:13.819Z",
     "alertTimestamp": "2026-12-23T21:21:15.406Z"
+  },
+  {
+    "match": "Hapoel Akko vs Maccabi Ahi Nazeret",
+    "league": "FA Cup - 16avos de final",
+    "tier": "AVISO",
+    "probability": 0.5012784376835095,
+    "minute": 76,
+    "scoreAtAlert": "2-1",
+    "finalScore": "2-1",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Probabilidad alta del modelo y tiempo suficiente para cambios en el marcador.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      45,
+      65,
+      84
+    ],
+    "timestamp": "2026-12-24T18:51:21.771Z",
+    "alertTimestamp": "2026-12-24T18:31:19.677Z"
+  },
+  {
+    "match": "Besiktas vs Eskisehirspor",
+    "league": "Copa de Turquía - Clasificación",
+    "tier": "AVISO",
+    "probability": 0.591805626474079,
+    "minute": 64,
+    "scoreAtAlert": "3-0",
+    "finalScore": "5-0",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido abierto con 7 remates a puerta del local y amplia superioridad ofensiva.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      25,
+      44,
+      72,
+      88,
+      89
+    ],
+    "timestamp": "2026-12-24T19:21:16.062Z",
+    "alertTimestamp": "2026-12-24T18:31:19.677Z"
   }
 ]
