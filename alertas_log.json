@@ -1,51 +1,5 @@
 [
   {
-    "match": "Stuttgart vs Borussia Mönchengladbach",
-    "league": "Bundesliga",
-    "tier": "AVISO",
-    "probability": 0.5784905024010473,
-    "minute": 77,
-    "scoreAtAlert": "2-3",
-    "finalScore": "2-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido no resuelto, alta probabilidad de gol según el modelo y volumen de juego considerable.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      5,
-      38,
-      51,
-      66,
-      83
-    ],
-    "timestamp": "2026-10-23T20:27:44.891Z",
-    "alertTimestamp": "2026-10-23T18:37:48.521Z"
-  },
-  {
-    "match": "Galway United vs St. Patricks",
-    "league": "Liga de Irlanda",
-    "tier": "AVISO",
-    "probability": 0.8859414205667234,
-    "minute": 23,
-    "scoreAtAlert": "0-0",
-    "finalScore": "0-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido igualado, sin goles, y con alta probabilidad de gol según el modelo.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-23T20:37:46.741Z",
-    "alertTimestamp": "2026-10-23T18:47:49.505Z"
-  },
-  {
     "match": "Derry City vs Dundalk",
     "league": "Liga de Irlanda",
     "tier": "AVISO",
@@ -22617,5 +22571,45 @@
     ],
     "timestamp": "2026-12-24T19:21:16.062Z",
     "alertTimestamp": "2026-12-24T18:31:19.677Z"
+  },
+  {
+    "match": "Hapoel Kafr Qasim vs Beitar Tel Aviv Holon F.C.",
+    "league": "Division 4 - Regular Season",
+    "tier": "AVISO",
+    "probability": 0.8924008342056521,
+    "minute": 25,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-1",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado en minuto 25, con alta probabilidad de gol estimada por el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-24T20:31:14.488Z",
+    "alertTimestamp": "2026-12-24T18:31:19.677Z"
+  },
+  {
+    "match": "Hapoel Segev Shalom vs Beitar Mevaseret Zion",
+    "league": "Division 4 - Regular Season",
+    "tier": "AVISO",
+    "probability": 0.9081666608442517,
+    "minute": 20,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido en empate temprano con alta probabilidad según el modelo y sin razones para rechazar.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-24T20:31:14.807Z",
+    "alertTimestamp": "2026-12-24T18:41:19.907Z"
   }
 ]
