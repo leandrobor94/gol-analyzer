@@ -1,30 +1,5 @@
 [
   {
-    "match": "Waterford FC vs Drogheda Utd",
-    "league": "Liga de Irlanda",
-    "tier": "AVISO",
-    "probability": 0.8884820904689256,
-    "minute": 21,
-    "scoreAtAlert": "3-1",
-    "finalScore": "3-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido igualado, sin goles y con tiempo. El xG es estimado, no es una razón para rechazar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      24,
-      43,
-      67,
-      83
-    ],
-    "timestamp": "2026-10-23T20:47:44.071Z",
-    "alertTimestamp": "2026-10-23T18:47:49.505Z"
-  },
-  {
     "match": "Brest vs Niza",
     "league": "Ligue 1",
     "tier": "AVISO",
@@ -22600,6 +22575,26 @@
     },
     "goalMinutes": [],
     "timestamp": "2026-12-24T22:11:24.763Z",
+    "alertTimestamp": "2026-12-24T20:21:23.265Z"
+  },
+  {
+    "match": "Racing United vs Mount Pleasant",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.9052040125278158,
+    "minute": 21,
+    "scoreAtAlert": "0-1",
+    "finalScore": "0-3",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido en empate temprano con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-24T22:41:12.526Z",
     "alertTimestamp": "2026-12-24T20:21:23.265Z"
   }
 ]
