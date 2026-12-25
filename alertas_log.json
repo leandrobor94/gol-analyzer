@@ -1,29 +1,5 @@
 [
   {
-    "match": "Brest vs Niza",
-    "league": "Ligue 1",
-    "tier": "AVISO",
-    "probability": 0.9055105399462153,
-    "minute": 23,
-    "scoreAtAlert": "1-2",
-    "finalScore": "1-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido abierto, con goles esperados y oportunidades claras a pesar del xG estimado.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      15,
-      61,
-      83
-    ],
-    "timestamp": "2026-10-23T20:47:44.484Z",
-    "alertTimestamp": "2026-10-23T18:47:49.505Z"
-  },
-  {
     "match": "Strabane Athletic vs Ballinamallard United",
     "league": "NIFL Championship",
     "tier": "AVISO",
@@ -22596,5 +22572,28 @@
     "goalMinutes": [],
     "timestamp": "2026-12-24T22:41:12.526Z",
     "alertTimestamp": "2026-12-24T20:21:23.265Z"
+  },
+  {
+    "match": "USM Alger vs MC Alger",
+    "league": "Ligue 1",
+    "tier": "AVISO",
+    "probability": 0.5246131320604058,
+    "minute": 76,
+    "scoreAtAlert": "2-0",
+    "finalScore": "2-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido abierto con ventaja y expulsión, se espera al menos un gol más.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      25,
+      57
+    ],
+    "timestamp": "2026-12-25T19:02:50.670Z",
+    "alertTimestamp": "2026-12-25T18:32:51.536Z"
   }
 ]
