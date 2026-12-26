@@ -1,27 +1,5 @@
 [
   {
-    "match": "PSG (F) vs Montpellier HSC (F)",
-    "league": "Campeonato Francés (F)",
-    "tier": "AVISO",
-    "probability": 0.889459647692067,
-    "minute": 23,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido en desarrollo, marcador ajustado y sin razones claras para rechazar la alerta.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      22
-    ],
-    "timestamp": "2026-10-23T21:07:38.220Z",
-    "alertTimestamp": "2026-10-23T19:07:54.155Z"
-  },
-  {
     "match": "Ipswich vs Nottingham Forest",
     "league": "Premier League",
     "tier": "AVISO",
@@ -22602,5 +22580,29 @@
     ],
     "timestamp": "2026-12-26T20:31:22.859Z",
     "alertTimestamp": "2026-12-26T18:41:22.345Z"
+  },
+  {
+    "match": "Standard Lieja vs Union St. Gilloise",
+    "league": "Jupiler Pro League",
+    "tier": "AVISO",
+    "probability": 0.6439804730740429,
+    "minute": 60,
+    "scoreAtAlert": "0-2",
+    "finalScore": "0-3",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado con visita dominando en area rival y buen volumen de llegadas.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      79,
+      89,
+      92
+    ],
+    "timestamp": "2026-12-26T21:41:22.075Z",
+    "alertTimestamp": "2026-12-26T19:51:22.692Z"
   }
 ]
