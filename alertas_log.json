@@ -1,30 +1,5 @@
 [
   {
-    "match": "Shamrock vs Sligo Rovers",
-    "league": "Liga de Irlanda",
-    "tier": "AVISO",
-    "probability": 0.9002858694685391,
-    "minute": 27,
-    "scoreAtAlert": "4-0",
-    "finalScore": "4-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido igualado, sin goles, y con oportunidades claras para ambos equipos.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      39,
-      41,
-      71,
-      74
-    ],
-    "timestamp": "2026-10-23T20:57:38.476Z",
-    "alertTimestamp": "2026-10-23T19:07:54.155Z"
-  },
-  {
     "match": "Europa FC vs Lynx FC",
     "league": "Premier Division",
     "tier": "AVISO",
@@ -22595,5 +22570,29 @@
     "goalMinutes": [],
     "timestamp": "2026-12-26T19:11:23.123Z",
     "alertTimestamp": "2026-12-26T17:31:24.048Z"
+  },
+  {
+    "match": "Beitar Jerusalem vs SC Ashdod",
+    "league": "FA Cup - 16avos de final",
+    "tier": "AVISO",
+    "probability": 0.9081666608442517,
+    "minute": 20,
+    "scoreAtAlert": "3-0",
+    "finalScore": "3-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado al minuto 20 en copa con alta probabilidad de gol modelada.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      22,
+      50,
+      87
+    ],
+    "timestamp": "2026-12-26T20:01:23.816Z",
+    "alertTimestamp": "2026-12-26T18:11:22.772Z"
   }
 ]
