@@ -1,25 +1,5 @@
 [
   {
-    "match": "Strabane Athletic vs Ballinamallard United",
-    "league": "NIFL Championship",
-    "tier": "AVISO",
-    "probability": 0.5238174326564279,
-    "minute": 76,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-1",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido abierto, un gol cambia todo. xG no es real.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-23T20:47:52.035Z",
-    "alertTimestamp": "2026-10-23T18:47:49.505Z"
-  },
-  {
     "match": "Shamrock vs Sligo Rovers",
     "league": "Liga de Irlanda",
     "tier": "AVISO",
@@ -22595,5 +22575,25 @@
     ],
     "timestamp": "2026-12-25T19:02:50.670Z",
     "alertTimestamp": "2026-12-25T18:32:51.536Z"
+  },
+  {
+    "match": "Oud-Heverlee Leuven vs KVC Westerlo",
+    "league": "Jupiler Pro League",
+    "tier": "AVISO",
+    "probability": 0.5061809105610233,
+    "minute": 76,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado a cero en la recta final con clara superioridad local y xG favorable",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-26T19:11:23.123Z",
+    "alertTimestamp": "2026-12-26T17:31:24.048Z"
   }
 ]
