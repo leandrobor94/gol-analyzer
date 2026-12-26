@@ -1,68 +1,5 @@
 [
   {
-    "match": "Europa FC vs Lynx FC",
-    "league": "Premier Division",
-    "tier": "AVISO",
-    "probability": 0.5446203563772335,
-    "minute": 79,
-    "scoreAtAlert": "2-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 70,
-      "reason": "Partido no resuelto, con 14 minutos restantes y alta probabilidad de gol.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-23T20:57:38.629Z",
-    "alertTimestamp": "2026-10-23T19:07:54.155Z"
-  },
-  {
-    "match": "Primeiro De Agosto vs DC Virunga",
-    "league": "CAF Confederation Cup - Clasificación",
-    "tier": "AVISO",
-    "probability": 0.5600921039314991,
-    "minute": 78,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado sin goles, con alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-23T20:57:38.783Z",
-    "alertTimestamp": "2026-10-23T19:07:54.155Z"
-  },
-  {
-    "match": "Alavés vs Málaga CF",
-    "league": "LaLiga",
-    "tier": "AVISO",
-    "probability": 0.7146183288260826,
-    "minute": 60,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido abierto, marcador ajustado y alta probabilidad de gol según el modelo.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      44,
-      89
-    ],
-    "timestamp": "2026-10-23T20:57:39.142Z",
-    "alertTimestamp": "2026-10-23T19:07:54.155Z"
-  },
-  {
     "match": "PSG (F) vs Montpellier HSC (F)",
     "league": "Campeonato Francés (F)",
     "tier": "AVISO",
@@ -22594,5 +22531,76 @@
     ],
     "timestamp": "2026-12-26T20:01:23.816Z",
     "alertTimestamp": "2026-12-26T18:11:22.772Z"
+  },
+  {
+    "match": "Ihud Umm al-Fahm vs Hapoel Tirat HaCarmel",
+    "league": "Division 3",
+    "tier": "AVISO",
+    "probability": 0.8663787548320544,
+    "minute": 22,
+    "scoreAtAlert": "2-2",
+    "finalScore": "2-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido temprano con empate y alta probabilidad del modelo, no hay razones para rechazar.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      14,
+      19,
+      33,
+      38
+    ],
+    "timestamp": "2026-12-26T20:31:22.751Z",
+    "alertTimestamp": "2026-12-26T18:31:22.505Z"
+  },
+  {
+    "match": "AS Holon vs Amishav Petah Tikva",
+    "league": "Division 4 - Regular Season",
+    "tier": "AVISO",
+    "probability": 0.8646762620720833,
+    "minute": 20,
+    "scoreAtAlert": "0-3",
+    "finalScore": "0-3",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Minuto 20 con empate inicial, el modelo muestra alta probabilidad de gol y no existen razones concretas para rechazar.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      66,
+      68,
+      71
+    ],
+    "timestamp": "2026-12-26T20:31:22.828Z",
+    "alertTimestamp": "2026-12-26T18:41:22.345Z"
+  },
+  {
+    "match": "MS Netanya vs Ironi Kfar Yona",
+    "league": "Division 4 - Regular Season",
+    "tier": "AVISO",
+    "probability": 0.8646762620720833,
+    "minute": 20,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Minuto 20 con empate a cero, partido abierto sin factores de bloqueo.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [
+      74
+    ],
+    "timestamp": "2026-12-26T20:31:22.859Z",
+    "alertTimestamp": "2026-12-26T18:41:22.345Z"
   }
 ]
