@@ -1,48 +1,5 @@
 [
   {
-    "match": "Ipswich vs Nottingham Forest",
-    "league": "Premier League",
-    "tier": "AVISO",
-    "probability": 0.5779823954332471,
-    "minute": 78,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      13,
-      41
-    ],
-    "timestamp": "2026-10-23T21:07:38.394Z",
-    "alertTimestamp": "2026-10-23T19:07:54.155Z"
-  },
-  {
-    "match": "Tre Penne vs Fiori",
-    "league": "Campionato - Temporada Regular",
-    "tier": "AVISO",
-    "probability": 0.5401656576995829,
-    "minute": 76,
-    "scoreAtAlert": "0-0",
-    "finalScore": "0-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado sin goles, con tiempo restante y sin razones concretas para rechazar.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-23T21:07:38.747Z",
-    "alertTimestamp": "2026-10-23T19:17:49.210Z"
-  },
-  {
     "match": "CE Europa vs Real Zaragoza",
     "league": "Primera División RFEF",
     "tier": "AVISO",
@@ -22604,5 +22561,54 @@
     ],
     "timestamp": "2026-12-26T21:41:22.075Z",
     "alertTimestamp": "2026-12-26T19:51:22.692Z"
+  },
+  {
+    "match": "Hapoel Tel Aviv vs Maccabi Tel Aviv",
+    "league": "FA Cup - 16avos de final",
+    "tier": "AVISO",
+    "probability": 0.8846668808695989,
+    "minute": 25,
+    "scoreAtAlert": "3-2",
+    "finalScore": "4-2",
+    "goalAfterAlert": true,
+    "goalWithin15": true,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido abierto en copa con marcador ajustado y alta probabilidad del modelo.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      24,
+      40,
+      46,
+      51,
+      80,
+      94
+    ],
+    "timestamp": "2026-12-27T20:04:51.534Z",
+    "alertTimestamp": "2026-12-27T18:14:51.923Z"
+  },
+  {
+    "match": "Yamoussoukro FC vs CO Korhogo",
+    "league": "Ligue 1",
+    "tier": "AVISO",
+    "probability": 0.8957501445966071,
+    "minute": 24,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado en primera mitad, alta probabilidad estimada por el modelo sin razones concretas para rechazar.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      31
+    ],
+    "timestamp": "2026-12-27T20:14:51.842Z",
+    "alertTimestamp": "2026-12-27T18:04:51.982Z"
   }
 ]
