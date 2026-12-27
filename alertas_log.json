@@ -1,65 +1,5 @@
 [
   {
-    "match": "CE Europa vs Real Zaragoza",
-    "league": "Primera División RFEF",
-    "tier": "AVISO",
-    "probability": 0.8788436306873347,
-    "minute": 25,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-1",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido igualado, sin goles y con xG estimado. No hay razón concreta para no avisar.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-23T21:17:39.407Z",
-    "alertTimestamp": "2026-10-23T19:17:49.210Z"
-  },
-  {
-    "match": "Binacional vs Santos FC",
-    "league": "Liga 2 - Descenso - Grupo B",
-    "tier": "AVISO",
-    "probability": 0.8907817972483305,
-    "minute": 24,
-    "scoreAtAlert": "1-2",
-    "finalScore": "1-2",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido igualado, con alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-24T02:28:47.352Z",
-    "alertTimestamp": "2026-10-23T20:07:45.205Z"
-  },
-  {
-    "match": "Marte Soyapango vs CD Vendaval",
-    "league": "Liga de Ascenso - Centro Occidente",
-    "tier": "AVISO",
-    "probability": 0.5277468424667974,
-    "minute": 80,
-    "scoreAtAlert": "1-2",
-    "finalScore": "2-2",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado en los minutos finales, ambos equipos buscarán el gol de la victoria.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-24T02:58:46.623Z",
-    "alertTimestamp": "2026-10-24T02:28:46.497Z"
-  },
-  {
     "match": "Utah Royals vs Seattle Reign",
     "league": "NWSL",
     "tier": "AVISO",
@@ -22610,5 +22550,65 @@
     ],
     "timestamp": "2026-12-27T20:14:51.842Z",
     "alertTimestamp": "2026-12-27T18:04:51.982Z"
+  },
+  {
+    "match": "Treasure Beach Fc vs Waterhouse FC",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8924008342056521,
+    "minute": 25,
+    "scoreAtAlert": "1-4",
+    "finalScore": "1-6",
+    "goalAfterAlert": true,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado en primera mitad con alta probabilidad de gol según el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-27T22:04:51.614Z",
+    "alertTimestamp": "2026-12-27T20:14:51.624Z"
+  },
+  {
+    "match": "Mount Pleasant vs Dunbeholden Fc",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8726765199553096,
+    "minute": 25,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Minuto 25 con empate a cero, buena probabilidad del modelo para los proximos minutos.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-27T22:04:51.642Z",
+    "alertTimestamp": "2026-12-27T20:14:51.624Z"
+  },
+  {
+    "match": "Chapelton vs Tivoli Gardens",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.5045943935671219,
+    "minute": 78,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Empate tardio con tarjeta roja genera contexto favorable para gol.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-27T22:04:51.705Z",
+    "alertTimestamp": "2026-12-27T20:14:51.624Z"
   }
 ]
