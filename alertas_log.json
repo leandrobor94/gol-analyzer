@@ -1,25 +1,5 @@
 [
   {
-    "match": "Utah Royals vs Seattle Reign",
-    "league": "NWSL",
-    "tier": "AVISO",
-    "probability": 0.6224191346702552,
-    "minute": 62,
-    "scoreAtAlert": "0-0",
-    "finalScore": "0-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado sin goles, con un equipo dominando los remates a puerta.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-24T15:41:29.380Z",
-    "alertTimestamp": "2026-10-24T02:28:46.497Z"
-  },
-  {
     "match": "Junior FC vs Águilas Doradas",
     "league": "Liga BetPlay Dimayor - Clausura",
     "tier": "AVISO",
@@ -22610,5 +22590,25 @@
     "goalMinutes": [],
     "timestamp": "2026-12-27T22:04:51.705Z",
     "alertTimestamp": "2026-12-27T20:14:51.624Z"
+  },
+  {
+    "match": "Arnett Gardens vs Cavalier FC",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8556174649220013,
+    "minute": 21,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido temprano en cero, alta probabilidad estimada por el modelo, sin factores de bloqueo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-29T19:46:46.747Z",
+    "alertTimestamp": "2026-12-29T01:01:40.430Z"
   }
 ]
