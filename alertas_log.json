@@ -1,177 +1,5 @@
 [
   {
-    "match": "Bourne Town vs Banbury United",
-    "league": "Trofeo FA - Segunda Ronda",
-    "tier": "AVISO",
-    "probability": 0.5532931462948801,
-    "minute": 79,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-0",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido con un gol de diferencia, 14 minutos restantes y un equipo con 10 jugadores.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-24T16:01:41.992Z",
-    "alertTimestamp": "2026-10-24T15:41:27.618Z"
-  },
-  {
-    "match": "Berkhamsted vs Cray Wanderers",
-    "league": "Trofeo FA - Segunda Ronda",
-    "tier": "AVISO",
-    "probability": 0.5451980007144541,
-    "minute": 79,
-    "scoreAtAlert": "1-1",
-    "finalScore": "1-2",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido con marcador ajustado y tiempo restante, sin datos que justifiquen rechazo.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-24T16:01:42.169Z",
-    "alertTimestamp": "2026-10-24T15:41:27.618Z"
-  },
-  {
-    "match": "Faversham Town vs Newmarket Town",
-    "league": "Trofeo FA - Segunda Ronda",
-    "tier": "AVISO",
-    "probability": 0.5225663373137884,
-    "minute": 80,
-    "scoreAtAlert": "0-1",
-    "finalScore": "0-1",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido con marcador ajustado y tiempo restante, sin datos que justifiquen rechazo.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-24T16:11:03.857Z",
-    "alertTimestamp": "2026-10-24T15:41:27.618Z"
-  },
-  {
-    "match": "Avro vs Hyde",
-    "league": "Trofeo FA - Segunda Ronda",
-    "tier": "AVISO",
-    "probability": 0.5183047426599988,
-    "minute": 80,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido ajustado en los minutos finales, con alta probabilidad de gol según el modelo.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-24T16:11:04.245Z",
-    "alertTimestamp": "2026-10-24T15:41:27.618Z"
-  },
-  {
-    "match": "Slavia Kromeriz vs Viktoria Zizkov",
-    "league": "Division 2",
-    "tier": "AVISO",
-    "probability": 0.5209255593550911,
-    "minute": 76,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido empatado, muchos minutos restantes y alta probabilidad de gol según el modelo.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      47,
-      54,
-      79
-    ],
-    "timestamp": "2026-10-24T16:21:51.235Z",
-    "alertTimestamp": "2026-10-24T15:41:27.618Z"
-  },
-  {
-    "match": "Racing de Santander vs RCD Espanyol",
-    "league": "LaLiga",
-    "tier": "AVISO",
-    "probability": 0.5749517886317951,
-    "minute": 77,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado, ambos equipos buscan la victoria. xG estimado no es fiable.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      62,
-      69,
-      84
-    ],
-    "timestamp": "2026-10-24T16:21:51.398Z",
-    "alertTimestamp": "2026-10-24T15:41:27.618Z"
-  },
-  {
-    "match": "Aigle Moungo vs Apejes Academy",
-    "league": "Premier Division",
-    "tier": "AVISO",
-    "probability": 0.6722002638186152,
-    "minute": 64,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado, con un equipo dominando en tiros a puerta y xG (aunque estimado).",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      42,
-      47,
-      88
-    ],
-    "timestamp": "2026-10-24T16:30:58.704Z",
-    "alertTimestamp": "2026-10-24T15:41:27.618Z"
-  },
-  {
-    "match": "Huesca vs Antequera CF",
-    "league": "Primera División RFEF",
-    "tier": "AVISO",
-    "probability": 0.6194754938939669,
-    "minute": 62,
-    "scoreAtAlert": "1-0",
-    "finalScore": "1-1",
-    "goalAfterAlert": true,
-    "goalWithin15": null,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido abierto, marcador ajustado y sin urgencia clara para rechazar la alerta.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [],
-    "timestamp": "2026-10-24T16:41:36.140Z",
-    "alertTimestamp": "2026-10-24T15:41:27.618Z"
-  },
-  {
     "match": "NK Turnisce vs NK Dob",
     "league": "Hervis Pokal - Tercera Ronda",
     "tier": "AVISO",
@@ -22610,5 +22438,200 @@
     ],
     "timestamp": "2026-12-29T21:36:48.086Z",
     "alertTimestamp": "2026-12-29T19:46:45.769Z"
+  },
+  {
+    "match": "West Brom vs Preston",
+    "league": "Championship",
+    "tier": "AVISO",
+    "probability": 0.8429985461104301,
+    "minute": 21,
+    "scoreAtAlert": "0-6",
+    "finalScore": "0-6",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado al minuto 21 con ocasiones claras para ambos equipos. Hay buen volumen ofensivo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      22,
+      32,
+      36,
+      42,
+      57,
+      75
+    ],
+    "timestamp": "2026-12-29T21:46:41.743Z",
+    "alertTimestamp": "2026-12-29T19:46:45.769Z"
+  },
+  {
+    "match": "Middlesbrough vs Bolton",
+    "league": "Championship",
+    "tier": "AVISO",
+    "probability": 0.8944367413692198,
+    "minute": 22,
+    "scoreAtAlert": "3-2",
+    "finalScore": "3-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado y temprano con suficiente volumen ofensivo para mantener la alerta de gol.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      32,
+      39,
+      65,
+      68,
+      81
+    ],
+    "timestamp": "2026-12-29T21:46:41.958Z",
+    "alertTimestamp": "2026-12-29T19:46:45.769Z"
+  },
+  {
+    "match": "Leyton Orient vs Leicester City",
+    "league": "League One",
+    "tier": "AVISO",
+    "probability": 0.8891396176532623,
+    "minute": 21,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-1",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Minuto 21, empate sin goles con intercambio ofensivo temprano. Partido totalmente abierto.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      46,
+      90
+    ],
+    "timestamp": "2026-12-29T21:46:42.473Z",
+    "alertTimestamp": "2026-12-29T19:46:45.769Z"
+  },
+  {
+    "match": "Millwall vs Portsmouth",
+    "league": "Championship",
+    "tier": "AVISO",
+    "probability": 0.8603619488475822,
+    "minute": 22,
+    "scoreAtAlert": "4-2",
+    "finalScore": "4-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido temprano con llegadas visitantes, ritmo normal y alta probabilidad estimada de gol restante.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      32,
+      40,
+      51,
+      80,
+      85,
+      90
+    ],
+    "timestamp": "2026-12-29T21:46:43.009Z",
+    "alertTimestamp": "2026-12-29T19:46:45.769Z"
+  },
+  {
+    "match": "Blackpool vs Bradford",
+    "league": "League One",
+    "tier": "AVISO",
+    "probability": 0.6444016313856337,
+    "minute": 62,
+    "scoreAtAlert": "0-3",
+    "finalScore": "0-3",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Ventaja clara de dos goles y superioridad visitante con expulsión local.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      22,
+      45,
+      67
+    ],
+    "timestamp": "2026-12-29T21:46:43.113Z",
+    "alertTimestamp": "2026-12-29T19:46:45.769Z"
+  },
+  {
+    "match": "Cliftonville vs Dungannon Swifts",
+    "league": "Premiership",
+    "tier": "AVISO",
+    "probability": 0.680588814180305,
+    "minute": 62,
+    "scoreAtAlert": "1-2",
+    "finalScore": "1-2",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Empate avanzado en liga con probabilidad alta de gol segun el modelo estadistico.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      46,
+      48,
+      86
+    ],
+    "timestamp": "2026-12-29T21:46:44.992Z",
+    "alertTimestamp": "2026-12-29T19:56:43.272Z"
+  },
+  {
+    "match": "Southampton vs West Ham United",
+    "league": "Championship",
+    "tier": "AVISO",
+    "probability": 0.8482095654703756,
+    "minute": 22,
+    "scoreAtAlert": "0-3",
+    "finalScore": "0-3",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado temprano con suficiente tiempo y actividad ofensiva inicial razonable.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      59,
+      81,
+      88
+    ],
+    "timestamp": "2026-12-29T22:16:41.252Z",
+    "alertTimestamp": "2026-12-29T20:17:02.138Z"
+  },
+  {
+    "match": "Everton vs Manchester City",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8681121998341991,
+    "minute": 21,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido empatado temprano en la Premier League con alta probabilidad de gol segun el modelo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-29T22:16:41.385Z",
+    "alertTimestamp": "2026-12-29T20:17:02.138Z"
   }
 ]
