@@ -1,31 +1,5 @@
 [
   {
-    "match": "NK Turnisce vs NK Dob",
-    "league": "Hervis Pokal - Tercera Ronda",
-    "tier": "AVISO",
-    "probability": 0.6089568784049108,
-    "minute": 76,
-    "scoreAtAlert": "1-4",
-    "finalScore": "1-4",
-    "goalAfterAlert": false,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido abierto, alta probabilidad de gol en los próximos 15 minutos.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      20,
-      29,
-      41,
-      78,
-      86
-    ],
-    "timestamp": "2026-10-24T16:51:04.267Z",
-    "alertTimestamp": "2026-10-24T15:41:27.618Z"
-  },
-  {
     "match": "Neftchi Baku vs Turan-Tovuz IK",
     "league": "Premier League",
     "tier": "AVISO",
@@ -22633,5 +22607,25 @@
     "goalMinutes": [],
     "timestamp": "2026-12-29T22:16:41.385Z",
     "alertTimestamp": "2026-12-29T20:17:02.138Z"
+  },
+  {
+    "match": "Maranhão-MA vs Sampaio Corrêa",
+    "league": "Partido Amistoso",
+    "tier": "AVISO",
+    "probability": 0.49724982335086587,
+    "minute": 79,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Probabilidad de gol alta y tiempo restante suficiente en partido empatado.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-30T21:05:57.976Z",
+    "alertTimestamp": "2026-12-30T19:55:44.308Z"
   }
 ]
