@@ -1,58 +1,5 @@
 [
   {
-    "match": "Pogon vs Radomiak Radom",
-    "league": "Ekstraklasa",
-    "tier": "AVISO",
-    "probability": 0.8759253054599894,
-    "minute": 21,
-    "scoreAtAlert": "4-4",
-    "finalScore": "4-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido empatado, muchas llegadas al área y chances claras. El xG es estimado, no se considera.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      10,
-      17,
-      25,
-      48,
-      49,
-      55,
-      74
-    ],
-    "timestamp": "2026-10-24T17:51:15.048Z",
-    "alertTimestamp": "2026-10-24T15:41:27.618Z"
-  },
-  {
-    "match": "Marjeta Na Dravskem Polj vs Odranci",
-    "league": "Hervis Pokal - Tercera Ronda",
-    "tier": "AVISO",
-    "probability": 0.8916475220877145,
-    "minute": 21,
-    "scoreAtAlert": "2-2",
-    "finalScore": "2-3",
-    "goalAfterAlert": true,
-    "goalWithin15": true,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido en fase inicial, marcador 0-0, alta probabilidad de gol según el modelo.",
-      "provider": "gemini#1"
-    },
-    "goalMinutes": [
-      34,
-      76,
-      85,
-      89
-    ],
-    "timestamp": "2026-10-24T17:51:15.509Z",
-    "alertTimestamp": "2026-10-24T16:11:01.510Z"
-  },
-  {
     "match": "FC Zürich vs Luzern",
     "league": "Superliga",
     "tier": "AVISO",
@@ -22631,5 +22578,58 @@
     "goalMinutes": [],
     "timestamp": "2026-12-30T22:05:42.711Z",
     "alertTimestamp": "2026-12-30T20:05:59.829Z"
+  },
+  {
+    "match": "Ipswich vs Chelsea",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.857460237944257,
+    "minute": 21,
+    "scoreAtAlert": "0-4",
+    "finalScore": "0-4",
+    "goalAfterAlert": false,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado temprano con suficiente tiempo restante y ocasiones iniciales.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [
+      37,
+      50,
+      78,
+      83
+    ],
+    "timestamp": "2026-12-30T22:15:42.682Z",
+    "alertTimestamp": "2026-12-30T20:15:44.989Z"
+  },
+  {
+    "match": "Aston Villa vs Liverpool",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8768216145808035,
+    "minute": 20,
+    "scoreAtAlert": "2-3",
+    "finalScore": "2-5",
+    "goalAfterAlert": true,
+    "goalWithin15": false,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido abierto al minuto 20 con llegadas y buen volumen ofensivo.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [
+      21,
+      26,
+      53,
+      62,
+      71,
+      87,
+      89
+    ],
+    "timestamp": "2026-12-30T22:25:42.229Z",
+    "alertTimestamp": "2026-12-30T20:25:49.096Z"
   }
 ]
