@@ -1,80 +1,5 @@
 [
   {
-    "match": "FC Zürich vs Luzern",
-    "league": "Superliga",
-    "tier": "AVISO",
-    "probability": 0.8807426338084098,
-    "minute": 21,
-    "scoreAtAlert": "2-1",
-    "finalScore": "2-1",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 90,
-      "reason": "Partido igualado, sin goles, y con un equipo mostrando más iniciativa ofensiva.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      26,
-      52,
-      71
-    ],
-    "timestamp": "2026-10-24T17:51:15.832Z",
-    "alertTimestamp": "2026-10-24T16:11:01.510Z"
-  },
-  {
-    "match": "Aarau vs Etoile Carouge",
-    "league": "Challenge League",
-    "tier": "AVISO",
-    "probability": 0.914860535022901,
-    "minute": 20,
-    "scoreAtAlert": "1-2",
-    "finalScore": "1-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido con alta probabilidad de gol, sin razones concretas para rechazar la alerta.",
-      "provider": "gemini#2"
-    },
-    "goalMinutes": [
-      2,
-      65,
-      82
-    ],
-    "timestamp": "2026-10-24T18:01:27.355Z",
-    "alertTimestamp": "2026-10-24T16:11:01.510Z"
-  },
-  {
-    "match": "Nápoles vs AS Roma",
-    "league": "Serie A",
-    "tier": "AVISO",
-    "probability": 0.8773524419232053,
-    "minute": 20,
-    "scoreAtAlert": "3-3",
-    "finalScore": "3-3",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido igualado, sin goles, y el modelo predice alta probabilidad de gol.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      28,
-      48,
-      69,
-      74,
-      83,
-      89
-    ],
-    "timestamp": "2026-10-24T18:01:29.339Z",
-    "alertTimestamp": "2026-10-24T16:11:01.510Z"
-  },
-  {
     "match": "Etzella Ettelbruck vs Progres Niedercorn",
     "league": "BGL Ligue - Regular Season",
     "tier": "AVISO",
@@ -22631,5 +22556,65 @@
     ],
     "timestamp": "2026-12-30T22:25:42.229Z",
     "alertTimestamp": "2026-12-30T20:25:49.096Z"
+  },
+  {
+    "match": "Tivoli Gardens vs Tru-Juice FC",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.841719261788861,
+    "minute": 21,
+    "scoreAtAlert": "1-1",
+    "finalScore": "1-1",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Partido en empate temprano con suficiente tiempo y modelo favorable para buscar gol.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-31T22:00:45.601Z",
+    "alertTimestamp": "2026-12-31T20:00:45.759Z"
+  },
+  {
+    "match": "Portmore United vs Arnett Gardens",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8748223853172228,
+    "minute": 20,
+    "scoreAtAlert": "1-0",
+    "finalScore": "1-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Minuto 20 con empate a cero, tiempo suficiente y sin factores excluyentes.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-31T22:00:45.898Z",
+    "alertTimestamp": "2026-12-31T20:10:45.280Z"
+  },
+  {
+    "match": "Cavalier FC vs Mount Pleasant",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.8672672807713673,
+    "minute": 21,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 90,
+      "reason": "Minuto 21 con llegadas y disparos a puerta. Partido abierto para buscar goles.",
+      "provider": "gemini#3"
+    },
+    "goalMinutes": [],
+    "timestamp": "2026-12-31T22:10:45.623Z",
+    "alertTimestamp": "2026-12-31T20:10:45.280Z"
   }
 ]
