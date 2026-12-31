@@ -1,8 +1,8 @@
 {
   "alertedMatches": {
     "4883094_AVISO": {
-      "timestamp": 1798748457308,
-      "minute": 21,
+      "timestamp": 1798752048043,
+      "minute": 64,
       "tier": "AVISO"
     },
     "4883095_AVISO": {
@@ -17,10 +17,10 @@
     }
   },
   "counters": {
-    "total": 8316,
-    "verified": 8303,
-    "withGoalTimeline": 6272,
+    "total": 8313,
+    "verified": 8300,
+    "withGoalTimeline": 6270,
     "modelVersion": 5
   },
-  "lastUpdated": "2026-12-31T20:30:46.806Z"
+  "lastUpdated": "2026-12-31T21:30:46.390Z"
 }
