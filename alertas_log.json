@@ -1,52 +1,5 @@
 [
   {
-    "match": "Etzella Ettelbruck vs Progres Niedercorn",
-    "league": "BGL Ligue - Regular Season",
-    "tier": "AVISO",
-    "probability": 0.5262689913122871,
-    "minute": 77,
-    "scoreAtAlert": "2-0",
-    "finalScore": "2-0",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 85,
-      "reason": "Partido empatado sin goles, con un jugador menos y alta probabilidad de gol.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      81,
-      91
-    ],
-    "timestamp": "2026-10-24T18:01:31.125Z",
-    "alertTimestamp": "2026-10-24T16:11:01.510Z"
-  },
-  {
-    "match": "Samsunspor vs Amed SK",
-    "league": "Superliga",
-    "tier": "AVISO",
-    "probability": 0.8517697768631973,
-    "minute": 21,
-    "scoreAtAlert": "1-2",
-    "finalScore": "1-2",
-    "goalAfterAlert": false,
-    "goalWithin15": false,
-    "ai": {
-      "pass": true,
-      "confidence": 80,
-      "reason": "Partido en desarrollo, marcador ajustado y volumen de juego prometedor.",
-      "provider": "gemini#3"
-    },
-    "goalMinutes": [
-      21,
-      73,
-      83
-    ],
-    "timestamp": "2026-10-24T18:01:32.591Z",
-    "alertTimestamp": "2026-10-24T16:11:01.510Z"
-  },
-  {
     "match": "Vikingur vs Fram Reykjavik",
     "league": "Besta-deild karla",
     "tier": "AVISO",
@@ -22616,5 +22569,45 @@
     "goalMinutes": [],
     "timestamp": "2026-12-31T22:10:45.623Z",
     "alertTimestamp": "2026-12-31T20:10:45.280Z"
+  },
+  {
+    "match": "Teungueth vs Casa Sport",
+    "league": "Ligue 1",
+    "tier": "AVISO",
+    "probability": 0.5563307118615562,
+    "minute": 76,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Probabilidad alta del modelo sin motivos concretos para rechazar la alerta.",
+      "provider": "gemini#2"
+    },
+    "goalMinutes": [],
+    "timestamp": "2027-01-02T18:32:55.031Z",
+    "alertTimestamp": "2027-01-02T18:03:11.683Z"
+  },
+  {
+    "match": "Al-Magd vs Al-Athad Misrata",
+    "league": "Premier League",
+    "tier": "AVISO",
+    "probability": 0.5563307118615562,
+    "minute": 76,
+    "scoreAtAlert": "0-0",
+    "finalScore": "0-0",
+    "goalAfterAlert": false,
+    "goalWithin15": null,
+    "ai": {
+      "pass": true,
+      "confidence": 85,
+      "reason": "Partido empatado a cero en recta final con alta probabilidad del modelo.",
+      "provider": "gemini#1"
+    },
+    "goalMinutes": [],
+    "timestamp": "2027-01-02T18:42:54.862Z",
+    "alertTimestamp": "2027-01-02T18:03:11.683Z"
   }
 ]
